@@ -1,0 +1,16 @@
+{
+    "name": "Ruta13.Juego",
+    "rootNamespace": "Ruta13.Juego",
+    "references": [
+        "Ruta13.Nucleo",
+        "Ruta13.Servicios",
+        "Ruta13.Nube",
+        "Ruta13.Sonido",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "autoReferenced": true
+}

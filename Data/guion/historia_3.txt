@@ -1,0 +1,291 @@
+# Temporada 3, «La saca del correo» (N301–N700). Capítulos 21 a 40, de 20 niveles. Veinte encomiendas que nunca se entregaron, una por capítulo.
+# La saca es de un octubre de hace más de treinta años: la noche en que se perdió el nocturno. El cartero la puso en la Ruta 13 porque en el otro
+# bus no había puesto (esto se entiende del todo en «La curva 32»).
+capitulo.21: La saca | Veinte sobres, una etiqueta y una fecha que nadie quiere decir en voz alta.
+capitulo.22: La nota de la maestra | Para un alumno que ya debe ser abuelo.
+capitulo.23: Las semillas | Un paquete de papel. Todavía suenan adentro.
+capitulo.24: El reloj | Lo mandaron a arreglar. Está arreglado desde entonces.
+capitulo.25: La foto de la boda | Salieron bien los dos. Eso fue lo último en que estuvieron de acuerdo.
+capitulo.26: El acordeón | Es de juguete. Pesa como si no.
+capitulo.27: La receta | Va dirigida a la panadería de la plaza.
+capitulo.28: La carta en blanco | Tiene firma. No tiene nada más.
+capitulo.29: Las llaves | De una casa que ya no está.
+capitulo.30: El pasaje de vuelta | Sin usar. Sin fecha. Para un hijo.
+capitulo.31: El disco | Con una dedicatoria que no se entiende.
+capitulo.32: La medalla | Segundo puesto. Letra de la maestra.
+capitulo.33: Las gafas | Vienen envueltas en un pañuelo con iniciales.
+capitulo.34: El telegrama | «Llego martes». No dice cuál.
+capitulo.35: La muñeca | Le falta un ojo. Se lo mandaron en otro sobre.
+capitulo.36: El mapa del tesoro | Dibujado por dos niños con crayola verde.
+capitulo.37: Para la enfermera de turno | Nubia reconoció la letra.
+capitulo.38: La pregunta | Una hoja con una sola línea y un signo de interrogación enorme.
+capitulo.39: El último sobre | La dirección es la de la terminal.
+capitulo.40: La saca vacía | Se entregó todo. Ahora hay que ver dónde se cuelga.
+@N301 entrada «La saca»
+hermana: Son veinte. Cartas, paquetes, un reloj. Todo con la misma fecha, de hace más de treinta años.
+tu: ¿Y por qué las llevaba la trece?
+efrain: No sé. Esa noche el correo iba en el otro bus.
+hermana: El lunes fuimos a entregar el bus. La bodega estaba cerrada. Don Efraín dijo: «Qué pena, tocará seguir».
+tu: Entonces entreguemos esto primero.
+@N306 entrada suelta
+hermana: Regla de don Efraín: se entregan en la mano. Nada de meterlas debajo de la puerta.
+@N311 entrada suelta
+tu: Puse los veinte nombres en la pared. Cuando entreguen uno, lo tacho.
+@N316 entrada suelta
+hermana: El primero no lo encontramos. Era el dueño de la tienda. La tienda sí nos recibió: está el nieto.
+@N320 llegada suelta
+tu: Uno.
+@N321 entrada «La nota de la maestra»
+hermana: «Fabio: sí pasaste el año. Discúlpame la demora. Tu maestra».
+anselmo: ¿Fabio? Fabio se salió de la escuela ese año. Creyó que lo habían rajado.
+hermana: Vive arriba. Tiene un taller. Vamos.
+@N326 entrada suelta
+hermana: Fabio leyó la nota parado. Después se sentó. Después preguntó si todavía se puede ir a la ceremonia.
+@N331 entrada suelta
+nubia: Mi mamá le cosió una toga con una cortina. Le queda mejor que a un doctor.
+@N336 entrada suelta
+hermana: Lo graduamos en la escalera del bus. Don Efraín le dio el diploma. Es un tiquete, pero está firmado.
+@N340 llegada suelta
+tu: Dos. Y felicitaciones a Fabio.
+@N341 entrada «Las semillas»
+hermana: Es un paquete de semillas. «Para la señora Berta, que dijo que aquí no pegaba nada».
+tu: ¿Y doña Berta?
+hermana: Ya no está. La hija nos llevó al patio. Es puro polvo.
+hermana: Las sembró igual. Dijo que su mamá odiaba perder una discusión.
+@N346 entrada suelta
+tu: ¿Semillas de treinta años? Eso no nace.
+@N351 entrada suelta
+hermana: Eso mismo dijo doña Berta, seguro.
+@N356 entrada suelta
+hermana: Pasamos de vuelta. Hay una matica del tamaño de un fósforo. Hay cuatro sillas alrededor, mirándola.
+@N360 llegada suelta
+tu: Tres. Retiro lo dicho.
+@N361 entrada «El reloj»
+hermana: Es un reloj de bolsillo. Tiene un papelito: «Ya quedó. Era una pelusa».
+efrain: Ese es de Baudilio. Desde esa época pregunta la hora.
+hermana: ¿Y por qué no compró otro?
+efrain: Porque ese ya lo había mandado a arreglar.
+@N366 entrada suelta
+hermana: Baudilio le dio cuerda. Anda. Marca las once y diez de no sé qué día.
+@N371 entrada suelta
+hermana: Le preguntamos si lo ponía en hora. Dijo que no. Que ya tiene demasiado con la de ahora.
+@N376 entrada suelta
+tu: Aquí el de la terminal se atrasa tres minutos. Papá nunca lo corrigió.
+@N380 llegada suelta
+tu: Cuatro.
+@N381 entrada «La foto de la boda»
+hermana: Son los novios en la puerta de la iglesia. Al respaldo: «Salieron bien los dos».
+hermana: Se separaron hace veinte años. Viven uno frente al otro.
+tu: ¿Y a quién se la entregas?
+hermana: Ahí está el problema. Los dos la quieren ver y ninguno la quiere tener.
+@N386 entrada suelta
+hermana: Nubia tuvo una idea: la pusimos en la tienda de la mitad de la cuadra.
+@N391 entrada suelta
+hermana: Hoy fueron los dos por pan a la misma hora. Anselmo vendió ocho panes y ninguna palabra.
+@N396 entrada suelta
+anselmo: Ella dijo «usted tenía pelo». Él dijo «y usted razón». Eso fue todo. Compraron leche.
+@N400 llegada suelta
+tu: Cinco. Esa la marco con los dos nombres.
+@N401 entrada «El acordeón»
+hermana: Es un acordeón de juguete. «Para Críspulo, para que practique en la silla y no en el mío».
+efrain: Críspulo era músico. Iba en el nocturno.
+tu: ¿Iba?
+efrain: Otro día le cuento. Entréguenselo al hijo.
+@N406 entrada suelta
+hermana: El hijo toca en fiestas. Dice que aprendió solo, de rabia.
+@N411 entrada suelta
+hermana: Sacó de ese juguete una canción entera. Cuatro notas, y después muchas más.
+@N416 entrada suelta
+tu: Espera. ¿Cuáles cuatro notas?
+@N417 entrada suelta
+hermana: Las de papá.
+@N420 llegada suelta
+tu: Seis.
+@N421 entrada «La receta»
+anselmo: Esta es para mi mamá. «Panadería de la Plaza». Esa soy yo.
+anselmo: Es la receta del pan de anís. La perdió y la pidió por carta. Nunca le llegó. Lo inventó de memoria.
+hermana: ¿Y?
+anselmo: Llevo treinta años haciendo el pan mal.
+@N426 entrada suelta
+anselmo: Ya hice el de verdad. Me quedó perfecto.
+@N431 entrada suelta
+hermana: Probamos los dos. Todos votamos por el malo. Anselmo se sentó en la acera a reírse.
+@N436 entrada suelta
+anselmo: Colgué las dos recetas. La correcta y la de mi mamá.
+@N440 llegada suelta
+tu: Siete. Guárdenme del malo.
+@N441 entrada «La carta en blanco»
+hermana: La abrió delante de nosotros. Está en blanco. Solo dice «Tuyo, Hernán».
+tu: ¿Y ella qué dijo?
+hermana: «Típico».
+hermana: La guardó doblada igualito, por las mismas marcas.
+@N446 entrada suelta
+nubia: Le pregunté si no le daba rabia. Me dijo que ya sabía lo que decía.
+@N451 entrada suelta
+hermana: Hoy nos dio una respuesta para Hernán. El sobre no pesa nada.
+@N456 entrada suelta
+tu: ¿La abrieron?
+@N457 entrada suelta
+hermana: No. Pero a contraluz se ve la firma.
+@N460 llegada suelta
+tu: Ocho.
+@N461 entrada «Las llaves»
+hermana: Dos llaves y una dirección. Llegamos y hay un potrero.
+tu: ¿Y el dueño?
+hermana: Estaba ahí, mirando las vacas. Dice que la casa se la llevó el río, pero que siempre le hicieron falta las llaves.
+hermana: Las colgó de un clavo en la cerca. Dijo: «Listo. Ahora sí cerré».
+@N466 entrada suelta
+hermana: Me quedé pensando en las llaves de la terminal. ¿Quién las tiene?
+@N471 entrada suelta
+tu: Yo. Desde que papá se fue. No he cerrado ni una noche.
+@N476 entrada suelta
+hermana: ¿Nunca?
+@N480 llegada suelta
+tu: Nueve. No. ¿Y si llegaba alguien?
+@N481 entrada «El pasaje de vuelta»
+hermana: Es un pasaje de vuelta. Se lo mandó una mamá al hijo que se había ido a la ciudad.
+efrain: Él volvió hace años. En flota. Pagó.
+hermana: La señora tiene noventa y uno. Dice que el pasaje todavía vale, porque lo compró ella.
+@N486 entrada suelta
+hermana: Madre e hijo están sentados atrás. Van a hacer el viaje de vuelta. Aunque ya volvió.
+@N491 entrada suelta
+efrain: Le perforé el tiquete. Llevaba treinta años sin perforar uno de esos. Sonó bonito.
+@N496 entrada suelta
+hermana: Se durmieron recostados. Vamos a dar otra vueltica para no despertarlos.
+@N500 llegada suelta
+tu: Diez. Mitad de la pared.
+@N501 entrada «El disco»
+hermana: Un disco pequeño. En la carátula dice: «Lado A para bailar, lado B para cuando no me hables».
+tu: ¿Lo pusieron?
+hermana: Nadie tiene tocadiscos.
+tu: Aquí hay uno. Pero están ustedes a siete horas.
+@N506 entrada suelta
+hermana: En el colegio del pueblo hay uno. Lo está sacando el rector, con guantes.
+@N511 entrada suelta
+hermana: Pusieron el lado A en el altavoz de la cancha. Se paró el partido.
+@N516 entrada suelta
+tu: ¿Y el lado B?
+@N520 llegada suelta
+hermana: No lo pusieron. Ya se hablan. Once.
+@N521 entrada «La medalla»
+hermana: Medalla de segundo puesto, en ortografía. Para Lucía.
+hermana: Lucía es la alcaldesa. Me dijo: «Segundo. Todavía me arde».
+tu: ¿Quién ganó?
+hermana: Adivina quién era de esa escuela y no perdona una tilde.
+@N526 entrada suelta
+nubia: Fui yo. Exhausto. Con hache intermedia.
+@N531 entrada suelta
+hermana: Se vieron. Se dieron la mano como dos boxeadoras. La alcaldesa pidió revancha.
+@N536 entrada suelta
+anselmo: Yo fui el jurado. Empataron. Perdí yo, que escribí «jurado» con ge.
+@N540 llegada suelta
+tu: Doce.
+@N541 entrada «Las gafas»
+hermana: Unas gafas gruesísimas, para la señora Trina. Murió viendo borroso, dice la nieta.
+hermana: La nieta se las midió por molestar.
+tu: ¿Y?
+hermana: Se quedó mirando la montaña. Dijo: «¿Eso siempre ha estado ahí?».
+@N546 entrada suelta
+hermana: Heredó la misma ceguera. Las mismas gafas le quedan perfectas.
+@N551 entrada suelta
+hermana: Hoy nos saludó de lejos. De muy lejos. Por primera vez sabía quiénes éramos.
+@N556 entrada suelta
+tu: Yo también tengo que hacerme ver. Las letras de la libreta de papá están cada vez más chiquitas.
+@N560 llegada suelta
+tu: Trece. La marqué dos veces.
+@N561 entrada «El telegrama»
+hermana: «LLEGO MARTES». Para Olga, de parte de Simón.
+tu: ¿Y llegó?
+hermana: Ese martes. Sin avisar. Lo encontró en la puerta y casi lo devuelve del susto.
+hermana: Llevan treinta años discutiendo si él avisó o no avisó.
+@N566 entrada suelta
+hermana: Simón enmarcó el telegrama. Olga dice que eso no prueba nada, que llegó tarde.
+@N571 entrada suelta
+efrain: Yo siempre aviso. Pito dos veces. Uno para el que espera y otro para el que no sabía que esperaba.
+@N576 entrada suelta
+tu: Cuando vuelvan, piten dos.
+@N580 llegada suelta
+tu: Catorce.
+@N581 entrada «La muñeca»
+hermana: Una muñeca de trapo sin un ojo. En otro sobre viene un botón.
+hermana: Era para una niña que se llamaba Inés.
+tu: ¿Se llamaba?
+hermana: Se llama. Tiene la niña más habladora que he conocido, que también se llama Inés.
+ines: ¿Ese radio llega hasta las estrellas o solo hasta la terminal?
+@N586 entrada suelta
+ines: Le cosí el ojo. Ahora ve. Dice que el bus es azul por dentro.
+@N591 entrada suelta
+tu: Dile que solo hasta la terminal. Pero que desde aquí se ven las estrellas.
+@N596 entrada suelta
+ines: Dice la muñeca que eso es trampa.
+@N600 llegada suelta
+tu: Quince.
+@N601 entrada «El mapa del tesoro»
+hermana: Es un mapa con crayola verde. «Veinte pasos desde el palo. No decirle a nadie».
+efrain: Eso lo escondieron Nacho y Beto. Yo los llevé ese día. Tenían nueve años.
+hermana: Tienen cuarenta y pico. No se ven desde entonces.
+@N606 entrada suelta
+hermana: Vinieron los dos. Contaron veinte pasos. No dio. Ahora tienen las piernas más largas.
+@N611 entrada suelta
+hermana: Contaron veinte pasos de niño, agachados. Ahí estaba: una lata con nueve canicas.
+@N616 entrada suelta
+hermana: Llevan dos horas jugando. Ya se hicieron trampa. Ya se perdonaron.
+@N620 llegada suelta
+tu: Dieciséis.
+@N621 entrada «Para la enfermera de turno»
+nubia: Esta es letra de mi mamá. «A la enfermera de turno: le encargo a mi niña, que tose de noche».
+nubia: Esa niña era yo. Estuve un mes en el hospital y nunca supe que había escrito.
+hermana: ¿Y a quién se la entregamos?
+nubia: A mí. Yo soy la enfermera de turno.
+@N626 entrada suelta
+nubia: Se la leí a mi mamá. Dijo que qué pena la letra. Que iba llorando y en un bus.
+@N631 entrada suelta
+hermana: Nubia la lleva doblada detrás del carné.
+@N636 entrada suelta
+nubia: Anoche tosió un niño en la última silla. Me senté con él hasta que amaneció. Ya sé de dónde lo saqué.
+@N640 llegada suelta
+tu: Diecisiete.
+@N641 entrada «La pregunta»
+hermana: «¿Te casas conmigo?». Y la dirección de una finca.
+tu: Ay, no. ¿Treinta años esperando respuesta?
+hermana: Eso pensé. Tocamos. Abrieron los dos.
+hermana: Como no le contestaba, él fue y le preguntó en persona. Llevan treinta y dos años casados.
+@N646 entrada suelta
+hermana: Ella leyó la carta, miró al señor y le dijo: «Déjame pensarlo».
+@N651 entrada suelta
+hermana: Nos tocó esperar. Hizo café. Lo pensó. Dijo que sí.
+@N656 entrada suelta
+anselmo: Yo llevé el ponqué. Uno nunca sabe.
+@N660 llegada suelta
+tu: Dieciocho.
+@N661 entrada «El último sobre»
+hermana: Quedan dos. Uno no tiene nombre. El otro dice «Terminal. Puesto de radio».
+tu: ¿Aquí?
+hermana: Es la letra de papá. Ábrelo tú. Yo te lo llevo.
+tu: Faltan seis horas para que llegues. No voy a dormir.
+@N666 entrada suelta
+hermana: Suena adentro. Es algo pequeño, de vidrio.
+@N671 entrada suelta
+tu: Si es un fusible me voy a reír.
+@N676 entrada suelta
+tu: Es un fusible. «Repuesto. Para que nunca se apague. Si lo estás cambiando tú, ya estás grande».
+@N680 llegada suelta
+tu: Diecinueve. No me reí.
+@N681 entrada «La saca vacía»
+hermana: Queda el que no tiene nombre. Adentro hay una lista. Trece renglones. El último está en blanco.
+efrain: Esa es la lista del nocturno. Guárdela. Esa no se entrega: esa se lee.
+tu: Yo sé de qué es. O voy a saber.
+efrain: La saca la dejó el cartero en mi bus porque en el otro no cabía. Se llamaba Plutarco. Me dijo: «Mañana la recojo».
+@N686 entrada suelta
+hermana: Colgamos la saca en la pared de la terminal, al lado del radio. Vacía se ve enorme.
+@N691 entrada suelta
+tu: Amaneció con una carta adentro. Nueva. Con estampilla y todo.
+@N694 entrada suelta
+tu: Ya van seis. Y una gallina, que no venía en sobre.
+@N700 llegada «Una carta para ustedes»
+tu: Llegó otra. Esta es de la empresa.
+tu: «La Ruta 13 no aparece en el sistema. Se cancela la línea, salvo que demuestre que todavía hace falta».
+hermana: ¿Y eso cómo se demuestra?
+tu: Trece paradas nuevas. Firmadas. Antes de que termine el año.
+efrain: Entonces prenda ese radio.
+postal.saca: La saca | Veinte entregas. Cero devoluciones. Firma: terminal.

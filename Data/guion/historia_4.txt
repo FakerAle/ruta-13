@@ -1,0 +1,232 @@
+# Temporada 4, «La ruta nueva» (N701–N1000). Capítulos 41 a 55, de 20 niveles.
+# La empresa cancela la línea salvo que consiga trece paradas firmadas. Hay que abrir una ruta que no sale en ningún mapa, por el desierto. Don
+# Efraín se retira, la hermana queda al timón y la parada trece eres tú: por primera vez sales de la terminal y te subes al bus.
+capitulo.41: Trece firmas | Una carta de la empresa, un plazo y una hoja con trece renglones vacíos.
+capitulo.42: La primera parada | Alguien tiene que ser el primero en decir que sí.
+capitulo.43: Tierra roja | Después del último árbol sigue habiendo gente.
+capitulo.44: Las que no se apagan | Inés dice que desde aquí se oyen las estrellas.
+capitulo.45: Varados | El bus se detuvo. El silencio sonó a motor viejo.
+capitulo.46: De memoria | Don Efraín tiene algo que decir y va a decirlo manejando.
+capitulo.47: La del timón | La hermana se sienta adelante. El asiento ya estaba a su medida.
+capitulo.48: El pozo | En la parada siete no pidieron bus. Pidieron agua.
+capitulo.49: La van blanca | Es nueva, es rápida y no espera a nadie.
+capitulo.50: La noche de los radios | No hay señal en el cañón. Hay casas.
+capitulo.51: Doce | Falta una. Nadie sabe dónde ponerla.
+capitulo.52: La que falta | Trece renglones, doce firmas y un fin de año.
+capitulo.53: La llave | La terminal nunca se ha cerrado. Nadie recuerda si cierra.
+capitulo.54: Cambio de turno | Alguien más tiene que contestar el radio.
+capitulo.55: La parada trece | No hay que guiar a nadie. Hay que esperar el bus.
+@N701 entrada «Trece firmas»
+tu: La carta dice «paradas donde no llegue otro transporte».
+hermana: Eso es en el desierto. Allá no llega nadie.
+efrain: Allá llega el que sabe que hay alguien.
+tu: No tengo mapa de eso.
+hermana: Pues empieza a dibujarlo.
+@N706 entrada suelta
+tu: Pegué una hoja en blanco en la pared. La más grande que había.
+@N711 entrada suelta
+hermana: Alma mandó la mitad de los ahorros y un termo. La nota dice: «No es préstamo. Es regaño».
+@N716 entrada suelta
+anselmo: Subí el horno pequeño. Sin pan no firma nadie.
+@N720 llegada suelta
+hermana: Se acabó el pavimento. Ahora sí empieza.
+@N721 entrada «La primera parada»
+hermana: Un rancho, un señor y un perro. Le expliqué todo. Me preguntó cuánto vale.
+tu: ¿Y qué le dijiste?
+hermana: Que una firma.
+hermana: Firmó. El perro también, con la pata. No sé si cuente.
+tu: La del perro la anoto aparte.
+@N726 entrada suelta
+hermana: Dice que el último bus que vio pasar era de circo. ¿Siempre es el mismo circo?
+@N731 entrada suelta
+efrain: Ponga la parada donde haya sombra. La gente espera mejor.
+@N736 entrada suelta
+hermana: No hay sombra. El señor está sembrando un árbol.
+@N740 llegada suelta
+tu: Una.
+@N741 entrada «Tierra roja»
+hermana: Todo es rojo. Parece que el bus hubiera aterrizado en otra parte.
+nubia: Encontré una señora con presión altísima y cero médicos. Le hice la fórmula en una bolsa de pan.
+hermana: Firmó con la condición de que volvamos el jueves.
+tu: ¿Y podemos?
+hermana: Ahora toca.
+@N746 entrada suelta
+nubia: Van once pacientes. Y una cabra.
+@N751 entrada suelta
+hermana: Los del caserío marcaron el camino con piedras blancas para que no nos perdamos de noche.
+@N756 entrada suelta
+tu: Las puse en el mapa. Una por una.
+@N760 llegada suelta
+tu: Tres. Esto va en serio.
+@N761 entrada «Las que no se apagan»
+ines: Aquí terminal dos. ¿Me copia, terminal uno?
+tu: ¿Inés? ¿Tú qué haces en el bus?
+ines: Vine a ver las estrellas. Mi abuela dio permiso. La muñeca también.
+ines: Conté hasta mil y me dormí. Después seguí por donde iba.
+hermana: Le presté el radio un minuto. Van dos horas.
+@N766 entrada suelta
+ines: Esa que se mueve no es una estrella. Es un avión. Adentro va gente que no sabe que la vi.
+@N771 entrada suelta
+tu: Desde aquí veo la misma. Salúdala.
+@N776 entrada suelta
+ines: Ya. No contestó. Pero se acuerda.
+@N780 llegada suelta
+tu: Cuatro. Firma de Inés, con corona en la i.
+@N781 entrada «Varados»
+hermana: Se apagó. Así, sin drama. Se apagó y ya.
+efrain: Es la bomba del agua. Tiene más años que usted.
+tu: ¿Y el repuesto?
+efrain: No lo hacen desde que cerraron la fábrica.
+hermana: Estamos en la mitad de la nada. Es muy bonita, eso sí.
+@N786 entrada suelta
+tu: Estoy llamando a todo el que tenga un bus viejo. Van treinta y uno. Todos dicen que no, y después preguntan para qué.
+@N791 entrada suelta
+efrain: En la finca de las luces hay un bus verde debajo de las matas. Papá de ustedes le quitaba piezas y le dejaba flores.
+@N796 entrada suelta
+hermana: Llegó Fabio, el del taller, en moto. Siete horas. Con la bomba en las piernas y la toga puesta.
+@N800 llegada suelta
+hermana: Prendió. Lloró medio desierto. Cinco.
+@N801 entrada «De memoria»
+efrain: Le voy a decir una cosa y siga mirando al frente.
+hermana: Usted es el que va manejando, don Efraín.
+efrain: Por eso. Hace dos años que no veo los letreros. Manejo de memoria.
+hermana: ¿Y aquí?
+efrain: Aquí no tengo memoria. Aquí es la primera vez que vengo.
+@N806 entrada suelta
+hermana: Paramos. Nos quedamos un rato callados los dos, mirando el timón.
+@N811 entrada suelta
+efrain: No me da tristeza. Me da hambre. Dígale a Anselmo.
+@N816 entrada suelta
+tu: Dile que le guardo la silla de la terminal. La que da a la ventana.
+@N820 llegada suelta
+efrain: Esa silla la he mirado cuarenta años desde afuera. Acepto. Seis.
+@N821 entrada «La del timón»
+hermana: Me senté. El asiento estaba a mi medida. Le pregunté a don Efraín si lo había movido.
+efrain: Hace rato lo vengo corriendo. Un dedito por semana.
+tu: ¿Cómo se ve desde ahí?
+hermana: Alto. Se ve todo lo que falta.
+@N826 entrada suelta
+hermana: Me pidieron la licencia en un retén. La foto es de cuando tenía capul.
+@N831 entrada suelta
+efrain: Maneja bien. Pero no le digan, que acelera.
+@N836 entrada suelta
+hermana: Pité dos veces, como él. Me salió un poquito torcido.
+@N840 llegada suelta
+tu: Te oí. Salió perfecto.
+@N841 entrada «El pozo»
+hermana: No quieren bus. Dicen que para qué, si de aquí nadie tiene a dónde ir.
+tu: ¿Y qué necesitan?
+hermana: Agua. El pozo queda a tres horas caminando.
+tu: ¿A cuánto en bus?
+hermana: Ya te entendí.
+@N846 entrada suelta
+hermana: Quitamos las últimas cuatro sillas y pusimos canecas. El bus ahora suena a río.
+@N851 entrada suelta
+anselmo: Con agua se hace pan. Con pan se hace fila. Con fila se hace parada.
+@N856 entrada suelta
+hermana: Una niña quiso ir al pozo solo por pasear. Era la primera vez que salía. Se puso zapatos.
+@N860 llegada suelta
+tu: Siete y ocho. Firmaron los dos lados del pozo.
+@N861 entrada «La van blanca»
+hermana: Hay una van. Nueva, blanca, con aire. Pasó y nos dejó la empolvada.
+hermana: Le ofreció a la gente la mitad del precio. Se fueron varios.
+tu: ¿Y entonces?
+hermana: Entonces nada. Seguimos a la velocidad de nosotros.
+@N866 entrada suelta
+hermana: La van no para si no hay tres personas. Donde hay una sola, paramos nosotros.
+@N871 entrada suelta
+efrain: Yo una vez esperé cuarenta minutos a un señor que estaba buscando el otro zapato.
+@N876 entrada suelta
+hermana: La van está enterrada en la arena. El conductor es jovencito. Ya lo estamos sacando.
+@N880 llegada suelta
+hermana: Firmó. Dice que su abuela vive en la nueve y que él nunca para.
+@N881 entrada «La noche de los radios»
+hermana: …al cañón… no te… oigo…
+tu: ¿Hermana?
+canal: Solo se oye viento.
+ines: Terminal uno, aquí casa de Inés. Yo sí la oigo a ella. Le voy diciendo lo que dice.
+tu: Pon a otra casa a oírte a ti. Y a otra después.
+@N886 entrada suelta
+tu: Van once radios. El de la finca, el de la panadería, el de la pareja de la loma. Cada uno repite.
+@N891 entrada suelta
+hermana: Me acaba de llegar tu voz en la boca de once personas. Una le agregó un chisme.
+@N896 entrada suelta
+canal: Alguien silba cuatro notas. Las repite una casa. Después otra.
+@N900 llegada suelta
+hermana: Salimos del cañón con todo el mundo encima. Diez.
+@N901 entrada «Doce»
+hermana: Once fue una escuela con seis niños. Doce, un cruce donde solo hay una silla y una señora.
+tu: ¿Una señora con una silla?
+hermana: Con un canasto de mangos. Dice que nos estaba esperando.
+tu: Doña Rosa.
+hermana: No le preguntes cómo.
+@N906 entrada suelta
+hermana: Doce firmas. Se acabó el desierto. No hay más casas.
+@N911 entrada suelta
+tu: Faltan tres semanas. Vuelvo a mirar el mapa.
+@N916 entrada suelta
+nubia: Dormí seis horas seguidas. Creo que es un récord mundial.
+@N920 llegada suelta
+tu: No hay más casas. Las miré todas. Dos veces.
+@N921 entrada «La que falta»
+hermana: Podemos pedirle a Alma que firme.
+tu: A Alma ya le llega otro bus. No vale. Tiene que ser un sitio al que no llegue nadie.
+efrain: ¿A dónde no ha llegado nunca la Ruta 13 a recoger a alguien?
+tu: No sé. A todos lados llegó.
+efrain: Piénselo con calma. No hay reloj.
+@N926 entrada suelta
+hermana: Doblé el mapa para guardarlo y quedó una esquina afuera.
+@N931 entrada suelta
+hermana: La esquina donde estás tú.
+@N936 entrada suelta
+tu: Yo no soy una parada. Yo soy la terminal.
+@N940 llegada suelta
+hermana: De ahí salen todos los buses. ¿Cuándo te subiste a uno?
+@N941 entrada «La llave»
+tu: Encontré la llave. Estaba en el clavo de siempre. Está nueva.
+hermana: ¿Cierra?
+tu: No sé. Nunca he cerrado. ¿Y si alguien llega y no hay nadie?
+efrain: Yo voy a estar. Me prometieron una silla.
+@N946 entrada suelta
+tu: Empaqué. Una camisa, el fusible y un pocillo.
+@N951 entrada suelta
+tu: Desempaqué. Se me había olvidado por qué.
+@N956 entrada suelta
+alma: Aló. Aquí la tía. La silla del mar la sacudí hoy. Lo digo por decir.
+@N960 llegada suelta
+tu: Volví a empacar. Dos pocillos.
+@N961 entrada «Cambio de turno»
+tu: Inés, presta atención. La perilla grande es para oír. La pequeña, para que te oigan.
+ines: ¿Y si no contesta nadie?
+tu: Contestan. A veces se demoran treinta años.
+ines: ¿Y qué digo?
+tu: Di que aquí estás.
+@N966 entrada suelta
+ines: Aquí terminal. Aquí estoy. ¿Así?
+@N971 entrada suelta
+efrain: Esta silla es más dura de lo que parece de afuera. No me pienso parar.
+@N976 entrada suelta
+hermana: Vamos bajando por la carretera vieja. Se ve tu ventana.
+@N980 llegada suelta
+ines: Terminal a Ruta 13: hay una persona en la puerta con una maleta. Está contando buses.
+@N981 entrada «La parada trece»
+hermana: ¿Estás afuera?
+tu: Estoy afuera.
+hermana: ¿Y qué se siente?
+tu: Frío. Se ve grande el cielo. No sabía que el letrero se veía desde tan lejos.
+hermana: Es el nuevo. Lo pintamos entre todos.
+@N985 entrada suelta
+ines: Le faltan diez curvas. No se mueva de ahí.
+@N989 entrada suelta
+hermana: Vienen todos de pie. Alma, Anselmo, Nubia, la mamá de Nubia, Fabio, los de las canicas. La gallina.
+@N993 entrada suelta
+efrain: Yo lo veo perfecto desde aquí. Es lo único que veo. Es azul.
+@N997 entrada suelta
+canal: Dos pitos. Uno para el que espera y otro para el que no sabía que esperaba.
+@N1000 llegada «Súbete»
+hermana: Esta vez no me dictes la ruta.
+tu: ¿Entonces qué hago?
+hermana: Firma aquí. Renglón trece. Y súbete.
+canal: Se cierra la puerta. Alguien silba cuatro notas.
+ines: Aquí terminal. Ruta 13 en camino. Va completa. Cambio y fuera.
+postal.nueva: La parada trece | Salieron bien todos. Incluido quien siempre tomaba la foto.

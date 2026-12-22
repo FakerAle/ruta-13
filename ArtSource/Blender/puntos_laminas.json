@@ -1,0 +1,182 @@
+{
+ "Inicio faro del bus derecho": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio farol 1": [
+  -0.2017,
+  0.5649
+ ],
+ "Inicio farol 2": [
+  0.2974,
+  0.5544
+ ],
+ "Inicio puerta terminal": [
+  0.0164,
+  0.476
+ ],
+ "Inicio ventana 1": [
+  -0.368,
+  0.5
+ ],
+ "Inicio ventana 2": [
+  0.3194,
+  0.5
+ ],
+ "Inicio letrero 13": [
+  0.4786,
+  0.541
+ ],
+ "Garaje tarima (centro, altura 0)": [
+  0.5,
+  0.4936
+ ],
+ "Garaje tarima borde izquierdo": [
+  0.0427,
+  0.4936
+ ],
+ "Garaje tarima borde derecho": [
+  0.9573,
+  0.4936
+ ],
+ "Garaje tarima borde de adelante": [
+  0.5,
+  0.439
+ ],
+ "Garaje tarima borde de atras": [
+  0.5,
+  0.5395
+ ],
+ "Garaje lampara 1": [
+  0.1097,
+  0.838
+ ],
+ "Garaje lampara 2": [
+  0.8903,
+  0.838
+ ],
+ "Inicio baliza del viaducto": [
+  0.8649,
+  0.6992
+ ],
+ "Radio baliza del viaducto": [
+  0.8295,
+  0.8304
+ ],
+ "Radio faro del bus derecho": [
+  0.5493,
+  0.5899
+ ],
+ "Radio faro del bus izquierdo": [
+  0.4471,
+  0.5913
+ ],
+ "Radio farol 1": [
+  0.0834,
+  0.6875
+ ],
+ "Radio farol 2": [
+  0.3798,
+  0.684
+ ],
+ "Radio pantalla de la hora (centro)": [
+  0.6946,
+  0.4618
+ ],
+ "Radio pantalla de la hora (tamano util)": [
+  0.2128,
+  0.0303
+ ],
+ "Radio led": [
+  0.8941,
+  0.4613
+ ],
+ "Radio perilla izquierda": [
+  0.6537,
+  0.3931
+ ],
+ "Radio perilla derecha": [
+  0.8508,
+  0.3931
+ ],
+ "Radio altavoz (centro)": [
+  0.4316,
+  0.425
+ ],
+ "Radio microfono": [
+  0.1819,
+  0.3788
+ ],
+ "Radio canto de la mesa": [
+  0.5,
+  0.306
+ ],
+ "Inicio faro del bus derecho Brisa": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Brisa": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Chiva": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Chiva": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Orbita": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Orbita": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Mirador": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Mirador": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Lucero": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Lucero": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Niebla": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Niebla": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Carnaval": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Carnaval": [
+  0.3671,
+  0.3961
+ ],
+ "Inicio faro del bus derecho Espanto": [
+  0.5617,
+  0.3916
+ ],
+ "Inicio faro del bus izquierdo Espanto": [
+  0.3671,
+  0.3961
+ ]
+}

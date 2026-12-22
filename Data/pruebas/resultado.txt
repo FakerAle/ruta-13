@@ -1,0 +1,28 @@
+Tableros únicos, inicio sin resolver, mínimo y trazado reproducido: 140
+Número de soluciones de trazado y cantidad de niveles: {1: 140}
+Perfil 01, saldo 18500
+Perfil 02, saldo 17200
+Perfil 03, saldo 16100
+Perfil 04, saldo 9820
+Perfil 05, saldo 11640
+Perfil 06, saldo 18920
+Perfil 07, saldo 28020
+Perfil 08, saldo 6320
+Perfil 09, saldo 1140
+Perfil 10, saldo 140
+Perfil 11, saldo 10720
+Perfil 12, saldo 36700
+140 de 140 correctos. Selección, pista, deshacer si aplica, +3, reinicio, solución y siguiente.
+Modelo de premios correcto. Kit único, repeticiones, video tardío, compra pendiente y duplicada, dúo y saldos de control.
+01_cuerdas correcto 1920000 muestras
+02_pulso correcto 1920000 muestras
+03_llamada correcto 1920000 muestras
+04_tension correcto 1920000 muestras
+giro correcto 9120 muestras
+conexion correcto 31200 muestras
+tope correcto 11040 muestras
+parada correcto 22080 muestras
+radio correcto 23520 muestras
+llegada correcto 72000 muestras
+lluvia_8s correcto 384000 muestras
+motor_8s correcto 384000 muestras

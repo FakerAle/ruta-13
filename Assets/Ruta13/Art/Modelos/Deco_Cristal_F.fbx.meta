@@ -1,0 +1,1951 @@
+fileFormatVersion: 2
+guid: 48b3562fabce44a05b4823717bc77b7f
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Adoquin
+    second: {fileID: 2100000, guid: 6e42b3f5998cc48a7b3eee9691c0947f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgCoral
+    second: {fileID: 2100000, guid: 5d621f6beeb724a5a8a659449304b2e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgEspuma
+    second: {fileID: 2100000, guid: dbbb521e1d93b476ab87eed92e3fd768, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgLuz
+    second: {fileID: 2100000, guid: 0a47a3d9351cd4afba541c0ad40ab899, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgMar
+    second: {fileID: 2100000, guid: 255786790dae54d509204f98ea31baab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgOla
+    second: {fileID: 2100000, guid: f560ce2450aeb4900b13e243cc59d01a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgPerla
+    second: {fileID: 2100000, guid: a3c458b1b82334bff9d4bb41b8286d4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AgVidrio
+    second: {fileID: 2100000, guid: 1bb253efe7ade48b2a3029ce1d2f35f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Agua
+    second: {fileID: 2100000, guid: 5935c6daa6f7640d6b5333ed9b489777, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AguaNegra
+    second: {fileID: 2100000, guid: 7513eabc410ab498a911f72a770f1c7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Aguacero
+    second: {fileID: 2100000, guid: 62ff9206909ac4406b5fd95c2d2b8f1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AmbarFuturo
+    second: {fileID: 2100000, guid: 5872e6a3c3e7349feb208507a5363669, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Arena
+    second: {fileID: 2100000, guid: 1461b3eb38d5240908b4e423a1d2c06e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AroAgujero
+    second: {fileID: 2100000, guid: c116cfbddd99340babe4dad75eaab5a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Asfalto
+    second: {fileID: 2100000, guid: 01c85394a046a4aff907584868be6314, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_AzulColonial
+    second: {fileID: 2100000, guid: 385d2bfe7b2214d708674b8dc04fff91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaAleta
+    second: {fileID: 2100000, guid: 142dc2c4739c84927af1f1f5dd701b5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaCrema
+    second: {fileID: 2100000, guid: 38805d58b78aa4882801ab481d327043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaMarino
+    second: {fileID: 2100000, guid: 70c9de8963efd4220916d7534d232522, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaPez
+    second: {fileID: 2100000, guid: aa3ea92d9f06649bdbab6276c062aa9b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaPulpo
+    second: {fileID: 2100000, guid: b5a79a46f3c144d8cb403f363cde5798, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaRojo
+    second: {fileID: 2100000, guid: 57a780aabe0be423e9ddd2bd9d2bb783, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaVentosa
+    second: {fileID: 2100000, guid: 909af33102fd44c6fa82d84cc1285a5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BaVidrio
+    second: {fileID: 2100000, guid: 654808d18ba28456491ee43d55a6a18f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BalizaRoja
+    second: {fileID: 2100000, guid: a1bcc9eaa55b94f87893b17aadbd1599, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bandera
+    second: {fileID: 2100000, guid: ec31835578a2e43bd9c79f83dd7a064b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BarbaViejo
+    second: {fileID: 2100000, guid: 0ef1453ee00094f838565b8e60eb878b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BarreraBlanca
+    second: {fileID: 2100000, guid: 72cec2df080e5421d89aed285ed6f256, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BarreraRoja
+    second: {fileID: 2100000, guid: 8fd1167208a0c493087edfba6134b4cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Barro
+    second: {fileID: 2100000, guid: 977e6219f48fa4f0cb106256929fa3a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Batiscafo
+    second: {fileID: 2100000, guid: 8b56c21b40fbe459b9978ab2d5d94699, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bombillo
+    second: {fileID: 2100000, guid: 280234dba87e44757a501c23cc35cf5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BordeParada
+    second: {fileID: 2100000, guid: ebb17cd81f84e492c8fdf16e4f47e4a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bordillo
+    second: {fileID: 2100000, guid: 79761cf5cc31b4ee6a54be1ea13332dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BrisaFrente
+    second: {fileID: 2100000, guid: 80320aa32d9d04cafb8a7a9c113f6930, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BrisaInterior
+    second: {fileID: 2100000, guid: ba9bf07f4441940f3b6a7b09b68c6599, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BrisaMarfil
+    second: {fileID: 2100000, guid: 147eaa1c5d2774433887ec9fb599550d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BrisaTecho
+    second: {fileID: 2100000, guid: 3d1e71cd26e93417c9884fabb71c2454, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BrisaTurquesa
+    second: {fileID: 2100000, guid: a684ce6743dc4469baa37757d1508a33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Brizna
+    second: {fileID: 2100000, guid: 4146f640568c3485ea775e10b86ee329, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bruma
+    second: {fileID: 2100000, guid: e122eabef05c94c0297fb28897029293, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusAmarillo
+    second: {fileID: 2100000, guid: 34ebaca1eeb9a4e4d98e21d0ed5ce476, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusFrente
+    second: {fileID: 2100000, guid: f1d62e9836b30478c9277b7352fd257c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusInterior
+    second: {fileID: 2100000, guid: f71a0e1f7471f47e4912fdf72af1b2a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusParabrisas
+    second: {fileID: 2100000, guid: 8f34c791a726e427189c4c90f7a32025, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusVerde
+    second: {fileID: 2100000, guid: f6da3afad20b34fc395d742c687606fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusVidrio
+    second: {fileID: 2100000, guid: d2b5008c3b4704c42a6739ad57453a12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusViejo
+    second: {fileID: 2100000, guid: 06da994362ed741d3a36fcf7bfebea3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BusViejoFranja
+    second: {fileID: 2100000, guid: 32e03cda1d2af46749a1c74ec34869b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaBrasa
+    second: {fileID: 2100000, guid: 0b66d1147446348848b0b05cd07cc9a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaCarbon
+    second: {fileID: 2100000, guid: 07c0fe781f26d48a5a574e66cd4e669f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaCobre
+    second: {fileID: 2100000, guid: 6d7bc7397f6054cd7821fbf933ff31ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaLlama
+    second: {fileID: 2100000, guid: 7073a6d27c2a34e4892f0eebb45c190f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaLuz
+    second: {fileID: 2100000, guid: 470fd0c9e108242eb8e9540afb587bac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CaOro
+    second: {fileID: 2100000, guid: 36a4f329b37d94478896d947b79591c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cactus
+    second: {fileID: 2100000, guid: c73acbc88aa9a4eccbf29a993303c216, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CactusClaro
+    second: {fileID: 2100000, guid: 2d02a859974024931af788d8afd13883, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cadena
+    second: {fileID: 2100000, guid: 665b43785047b493788634f6270a8944, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Canasto
+    second: {fileID: 2100000, guid: 88c76973675424aee82cee9d6767f221, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Candela
+    second: {fileID: 2100000, guid: a675e9bd949814ff0836619818c437a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Canoa
+    second: {fileID: 2100000, guid: 1feabc035a985411386a8b9759bdb956, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Caracol
+    second: {fileID: 2100000, guid: e2f6d14f86d4341029c61f3062d87f4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Carnaval
+    second: {fileID: 2100000, guid: a53d1d8041fed4b199cd15563347d603, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CarnavalFrente
+    second: {fileID: 2100000, guid: 55b8dff65a87a490c97d0a4a13e80ffc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CarnavalInterior
+    second: {fileID: 2100000, guid: a6c2e007a98774f15ad80e398cd48363, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CarnavalPluma
+    second: {fileID: 2100000, guid: 9ed58bc6c64994eaabfbd551c2c53d05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cascada
+    second: {fileID: 2100000, guid: 9db4aac720293436784833b9e096a412, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CascadaFuturo
+    second: {fileID: 2100000, guid: dbf698e2c6106404ca5cfbb2a5f06ac9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Caucho
+    second: {fileID: 2100000, guid: df25f3312cea8446aa223fa0947c5f81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeAcero
+    second: {fileID: 2100000, guid: 95503714dc0e24d56aad6c5cee28109a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeCobre
+    second: {fileID: 2100000, guid: 56fee86444da8426db1d77896f1dfc56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeEsfera
+    second: {fileID: 2100000, guid: 04c55067a75e443f1bbbb85f2cac6a60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeLuz
+    second: {fileID: 2100000, guid: 4af439fcad02e4d2d9a909425f236a00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeNoche
+    second: {fileID: 2100000, guid: 3b11e819dc97d42dba7f2b02d69f4d73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeRayo
+    second: {fileID: 2100000, guid: 66e9c55b2f7384167adb4cf67d339ec0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CeVioleta
+    second: {fileID: 2100000, guid: c680ee483d8a0463490413a80fcfad3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Centella
+    second: {fileID: 2100000, guid: 05aaf46fb2c9448148b9ca2c4cb01707, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cereza
+    second: {fileID: 2100000, guid: 7b66e82a18b094c85acad92f607212b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CerezaLuz
+    second: {fileID: 2100000, guid: 355a260b518274a85ba2533322e17167, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Charco
+    second: {fileID: 2100000, guid: 413f96e962e9e4e0987d5e7a5a3694a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Chiva
+    second: {fileID: 2100000, guid: c74f6c76b941a49f7a053a14ae95ebe4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ChivaAmarillo
+    second: {fileID: 2100000, guid: 14857c439e5334e3f98250ec227f7145, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ChivaAzul
+    second: {fileID: 2100000, guid: 0271855a1f9014e49a0e2c13a75e4bbd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ChivaBanco
+    second: {fileID: 2100000, guid: d5cf873477ce1466d90aa997ede791fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ChivaRojo
+    second: {fileID: 2100000, guid: 0b76a5a6340c84fb6b249a5a1012bacb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ChivaTecho
+    second: {fileID: 2100000, guid: 58d175d43d6394b429df4194ab937e69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Chorro
+    second: {fileID: 2100000, guid: 6e87a1562c29442f7af57bc57893cdaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cobre
+    second: {fileID: 2100000, guid: 28e75383f7e244063b603cbee180d511, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CobreClaro
+    second: {fileID: 2100000, guid: 8a51e2ae899db48bb9adf1e4adb21bb4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Coco
+    second: {fileID: 2100000, guid: e5776aefeff56403d85308322c12fc5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Concreto
+    second: {fileID: 2100000, guid: 2ddddeaf66aad449197fba1b7abcb1d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Contacto
+    second: {fileID: 2100000, guid: 8e66f263fc2254f1fa00d178763861c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Coral
+    second: {fileID: 2100000, guid: ccd275859d0874d32b16406e7ec14f2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Costal
+    second: {fileID: 2100000, guid: e55413a62e4f24aed8c6f830c8f9b236, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CristalMagenta
+    second: {fileID: 2100000, guid: f7f9827bb1f824e14a84764ed81941bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CristalTurquesa
+    second: {fileID: 2100000, guid: b9e96f414d6664f819257aa285f6e1bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cromo
+    second: {fileID: 2100000, guid: eaa65d46ea3e44a4790fb82afb899fb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cuero
+    second: {fileID: 2100000, guid: 863f0d6fc36d9456b9c816d7a8d2c5fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvAmarillo
+    second: {fileID: 2100000, guid: 729df5a8123af4da2b5e1c656e164b4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvBlanco
+    second: {fileID: 2100000, guid: 1c859061f8f4941cc9d1e133a79142be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvMorado
+    second: {fileID: 2100000, guid: 6a6803cda298c49eb9ed81cef4fb09d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvNaranja
+    second: {fileID: 2100000, guid: b94e6699e4d3647e6ba2141b806e1eaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvRosa
+    second: {fileID: 2100000, guid: 055498f3b0427402eafdb59aec22a017, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvTurquesa
+    second: {fileID: 2100000, guid: a4e63f700190e4950b983eb0fb7cc1ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_CvVerde
+    second: {fileID: 2100000, guid: 1f6f4e771964e410f80746b633e3b8db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_DiscoParada
+    second: {fileID: 2100000, guid: 3c52964db4a854461b917892c84a2feb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_DomoFuturo
+    second: {fileID: 2100000, guid: d3896ca0528244758bd40d9bfd2772ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Engrane
+    second: {fileID: 2100000, guid: acd2f7c9bd50d4679af0a4f45f96a9d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EngraneOscuro
+    second: {fileID: 2100000, guid: 381db646c42b8478ab845b47141d2ee6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoBaul
+    second: {fileID: 2100000, guid: 9d0557ce65a0e4e47ab2fac2a6c74413, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoFrente
+    second: {fileID: 2100000, guid: 5dba798ed026840038812eabd886b154, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoInterior
+    second: {fileID: 2100000, guid: b1873954738294de0bd19a3397233d76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoLuz
+    second: {fileID: 2100000, guid: 69e5b3972166d4c288ec2be9a8ed82a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoNegro
+    second: {fileID: 2100000, guid: 2bc603985629f46a39db4b0509f3372d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoNoche
+    second: {fileID: 2100000, guid: b7fbec9e002b945c7ab6209ade7afb17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoPanel
+    second: {fileID: 2100000, guid: d19860eed266a455ca2abfe919f116af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EspantoPlata
+    second: {fileID: 2100000, guid: fd9f65ed01b9f4053a8548d440558c2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Espejo
+    second: {fileID: 2100000, guid: c7cd99dcbeb224c638fedb9039b2b839, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Espina
+    second: {fileID: 2100000, guid: 28ff1a578afe846c283957b9c00f2dd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Espuma
+    second: {fileID: 2100000, guid: b4765c4f6135246369d1084c3e726f35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_EstrellaMar
+    second: {fileID: 2100000, guid: 5ced652c0ca6a4e48b9508314e52b596, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Estrellas
+    second: {fileID: 2100000, guid: 220e0a755cb5f40209a6e7a5ac7c4656, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Faro
+    second: {fileID: 2100000, guid: d2d9e2234929a4d5cb1d62cb1baa9a3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroAmbar
+    second: {fileID: 2100000, guid: cb7bf14ec6c9f415ba60f4b997e7c222, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroCentella
+    second: {fileID: 2100000, guid: 6160f2de595d44da7810b8490cc3ce8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroEspanto
+    second: {fileID: 2100000, guid: 8332c952e62cc4cdab3ee6e44f20a99e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroNaranja
+    second: {fileID: 2100000, guid: d9bc7264a19304bd88e3f5fd44d3e5f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroOrbita
+    second: {fileID: 2100000, guid: 8913d9724e9e3470d9fc35260e66ef87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroRojo
+    second: {fileID: 2100000, guid: e262b50e563614903bbb40cdf668e728, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FaroTrasnocho
+    second: {fileID: 2100000, guid: d0e0db8791b0b438986c9d430ccc8978, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FarolLuz
+    second: {fileID: 2100000, guid: 3e970aebdf6ef4d2f8315663d5b43af2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FarolRojo
+    second: {fileID: 2100000, guid: 62482076b62a64b9ba838c4a4d1d2948, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Flor
+    second: {fileID: 2100000, guid: c3e8c20eefd86450c854a2eafdadd263, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FlorCentro
+    second: {fileID: 2100000, guid: 237009c39f7ec465da21f28ad0f3b4c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FlorFuturo
+    second: {fileID: 2100000, guid: e68d38fc91ed847f58dc7f81eb7ba5a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FlorLuna
+    second: {fileID: 2100000, guid: ee051534791bf4e10bdb3896aca1f92b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Follaje
+    second: {fileID: 2100000, guid: ef89de66ac88b4ab1a1330fc5da4a471, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FollajeClaro
+    second: {fileID: 2100000, guid: cf3eef456660c4e09aa64c261f9de3d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Frailejon
+    second: {fileID: 2100000, guid: 13d6c32549e8747bcaf539c16692febf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FrailejonClaro
+    second: {fileID: 2100000, guid: e09ae2691e4f44f35ad37afef499669c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FrailejonSeco
+    second: {fileID: 2100000, guid: c23ed2f07905348108b7d088cf31dbb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Gente
+    second: {fileID: 2100000, guid: 9e28d89717e264e4bbe9ac02791385fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrCobre
+    second: {fileID: 2100000, guid: c33f3c3e7839a4188b3e8c65a586412f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrCrema
+    second: {fileID: 2100000, guid: c5f7dc1e7860e44f0b8766fc09b2ed01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrLaton
+    second: {fileID: 2100000, guid: 7d4457174979d4887a0cc2b55b92a419, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrRojo
+    second: {fileID: 2100000, guid: 51cbea5be22f54f5cb1abd922ada49cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrTinto
+    second: {fileID: 2100000, guid: acc836f16f9f54c018fde8e484b7da24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrVino
+    second: {fileID: 2100000, guid: 4e4b538508cfc46c48c234ec5e074983, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Greca
+    second: {fileID: 2100000, guid: 6c103330858ad4888885e9f23b80b25f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrecaFrente
+    second: {fileID: 2100000, guid: 79a9cf11c9bef414a8776fcd72e2d62d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrecaInterior
+    second: {fileID: 2100000, guid: 9b7f51bf28a6d4a62b1b20ed71aada60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Grietas
+    second: {fileID: 2100000, guid: d69708e3b75784354be92fea4dfc4e82, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Guitarra
+    second: {fileID: 2100000, guid: a7b986fea8348401f98ff38fb83f13be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HazFuturo
+    second: {fileID: 2100000, guid: f80be507d03fd4c9c8b6c54f87d027b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Hierba
+    second: {fileID: 2100000, guid: 0d4548811b8104a42adcfae0a17b43ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HierbaClara
+    second: {fileID: 2100000, guid: ca2b6263f2382458f8fc2934177c1aa3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HierbaSeca
+    second: {fileID: 2100000, guid: 6b4aa56820659457c915ea8add921c92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Hierro
+    second: {fileID: 2100000, guid: 278d673f74db24f65ab7d5844968a457, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Hoja
+    second: {fileID: 2100000, guid: ed44d64c77f264e61b472c5287dc610e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaAgave
+    second: {fileID: 2100000, guid: dbf8e30ae5b104ad88fd85217a574fc4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaAgaveClara
+    second: {fileID: 2100000, guid: 511c3da5ec8b54b6bb391eab841d8030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaAlmendro
+    second: {fileID: 2100000, guid: ad9929a13acc04708a73e412a22ddf11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaAlmendroClara
+    second: {fileID: 2100000, guid: a5ca0a68f887e4f71b22feed6becb672, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaCafe
+    second: {fileID: 2100000, guid: 3101ecbbb044e4d4aa810ae9b117f628, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaCafeFuturo
+    second: {fileID: 2100000, guid: 5f68cb013b1824c1bb94be4687962bec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaClara
+    second: {fileID: 2100000, guid: cca063ca2b6af49b29b9f6771d105164, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaCoco
+    second: {fileID: 2100000, guid: f555af4958e2b4b408d6fb7bfbee0af7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaCuaderno
+    second: {fileID: 2100000, guid: 5d0ea4dcd56734b16aacd7f956547699, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaFuturo
+    second: {fileID: 2100000, guid: 30193e74c71df4a0dbde9bbf9a20c7eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaFuturoClara
+    second: {fileID: 2100000, guid: 9cbae8b67ef4b4dda8d1ab9ae9292d6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaGualanday
+    second: {fileID: 2100000, guid: 6dbf1903fa2254c5fbaa3cd8fd545f1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaGualandayClara
+    second: {fileID: 2100000, guid: 2729f4c203c7e4068824a5766c3bd08a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaGuayacan
+    second: {fileID: 2100000, guid: 24397b079a2db46589a711c4a23c72cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaGuayacanClara
+    second: {fileID: 2100000, guid: f253db3da78fc4a9083af47a667676fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaLuna
+    second: {fileID: 2100000, guid: 57aca94918c7e49d9bc6a2678f29ed49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaOcobo
+    second: {fileID: 2100000, guid: 96cc3ae65c0f34336889afcf88f40249, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaOcoboClara
+    second: {fileID: 2100000, guid: 65d102f019a704ca4acd87134dadd8d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaPalma
+    second: {fileID: 2100000, guid: 17efd938a275b46b0a76bba5ec4b01c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaPlatano
+    second: {fileID: 2100000, guid: d2ee6960307614606bbd3fd28986a5bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaPlatanoClara
+    second: {fileID: 2100000, guid: 59859208698de4d88aee4eba203ba5f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaTrupillo
+    second: {fileID: 2100000, guid: ef4b99704921c4e0ba1764ff9beb3129, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HojaTrupilloClara
+    second: {fileID: 2100000, guid: 31009e12195e348328bafe1cbdfc6bd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Holograma
+    second: {fileID: 2100000, guid: 725c6beffb06d4df98d3ef1cf5bfb126, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HongoLuz
+    second: {fileID: 2100000, guid: c4c5537b204004b6fbacc316674a04b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HongoPie
+    second: {fileID: 2100000, guid: e0fb8e00dac35496389ab22e53eeb0de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ladrillo
+    second: {fileID: 2100000, guid: c2b82e02a3da54241b00f0267f29869d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Letrero13
+    second: {fileID: 2100000, guid: 1ce314c87a57140318913675b18c6b14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LetreroAlta
+    second: {fileID: 2100000, guid: 83636e04bd4e2425bb7cea58f06c3bde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LetreroEspanto
+    second: {fileID: 2100000, guid: faa773bf81e0a435ea283a7a93027ecd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LetreroHolo
+    second: {fileID: 2100000, guid: bf619c0cfbe194813a8e5b42df4ebb09, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LetreroPeaje
+    second: {fileID: 2100000, guid: 0333de1914bb249088616a86714af9d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LetreroViejo
+    second: {fileID: 2100000, guid: 0e95b828b8ae54ac4b7a4292c74c12e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LineaFuturo
+    second: {fileID: 2100000, guid: a25a4486855744275a6540656bd73557, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LineaVia
+    second: {fileID: 2100000, guid: 4d4598a50b49e46de86ac5c89deac87e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Lodo
+    second: {fileID: 2100000, guid: d96cc39d299f04c37a258c7fe6c2e4c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LosaCanto
+    second: {fileID: 2100000, guid: 7372e84819c4a445489118e1a0c61648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LosaFuturo
+    second: {fileID: 2100000, guid: a9780c29ee8564ea684170b5a0cf4f2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LosaFuturoBase
+    second: {fileID: 2100000, guid: 8fa3a1eabf60b4e2aa6e2f94fa3b85bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LosaFuturoLuz
+    second: {fileID: 2100000, guid: 12664038c59f042d38f4797e1534776d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LosaPiedra
+    second: {fileID: 2100000, guid: b16ab6e85b4e94c5683f64afb70335ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroCielo
+    second: {fileID: 2100000, guid: 9710d06d851a948ba819baaa1d6245b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroEstrella
+    second: {fileID: 2100000, guid: a52429f552cd14bacb98b42a0a0dd400, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroFrente
+    second: {fileID: 2100000, guid: 10c5a2ff6125549098d35138e314db5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroInterior
+    second: {fileID: 2100000, guid: 60c57376281ce4f8f8a9f0b8937fc048, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroNoche
+    second: {fileID: 2100000, guid: 91b8c8779779943c29eb5eb639823a39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuceroOro
+    second: {fileID: 2100000, guid: 233514241389b48e986390c5b97bd4d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuzCian
+    second: {fileID: 2100000, guid: 7862856e86eab4b5ea132ea0b42f7551, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuzOrilla
+    second: {fileID: 2100000, guid: 221b22e9801fc4ff2b1906404df696a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuzPuente
+    second: {fileID: 2100000, guid: 55cac5714de0b4e73ab555e82db6eabf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuzVia
+    second: {fileID: 2100000, guid: 86ce2637c500d44a4b087c04a1b05863, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LuzVioleta
+    second: {fileID: 2100000, guid: 905c7b24b64244182a4188723a18eab8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Madera
+    second: {fileID: 2100000, guid: 4c6c44d9368324249bcfe12985499eeb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MaderaOscura
+    second: {fileID: 2100000, guid: c9d9d2511d23b4887bc03bb3a25286d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MaderaSeca
+    second: {fileID: 2100000, guid: 959336b1f412f4ff8a5fc6bc56104420, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Manigua
+    second: {fileID: 2100000, guid: f4ec786fd678e4d35bac124124fc69b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ManiguaFrente
+    second: {fileID: 2100000, guid: b83ab4bc3e9fe4aef817d16ba192255f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ManiguaInterior
+    second: {fileID: 2100000, guid: 84eb9f5b5fb174a67925d5ebee8f9374, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MapaHolo
+    second: {fileID: 2100000, guid: 53aafbce2b7bf4e348613ab897fc7d43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MarcoDorado
+    second: {fileID: 2100000, guid: 8a43d0f5c56a84585af5b672eb1ee118, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MarcoDoradoHierro
+    second: {fileID: 2100000, guid: 69622e3d6b8e8475f90b31adad563735, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MiradorCristal
+    second: {fileID: 2100000, guid: db972f86f18a04ecd92d2d1beed4200a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MiradorFrente
+    second: {fileID: 2100000, guid: c05ec2b07bfe54f14bb7dd158ec3ef18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MiradorInterior
+    second: {fileID: 2100000, guid: 47581cb74df254bcbb3ada1e81873f5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MiradorTeja
+    second: {fileID: 2100000, guid: 3eafa6b2e220741d2812aecb31df4219, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnCara
+    second: {fileID: 2100000, guid: 945d328c7dfaa41b0810d9a9319199fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnCoral
+    second: {fileID: 2100000, guid: 5c28f1690f5e6403ea461624ba35da92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnCrema
+    second: {fileID: 2100000, guid: 63cc1b3ca9694425e9ae0d7f0178252f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnMono
+    second: {fileID: 2100000, guid: ee79724c45b11480d8dd31ee3dab8a3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnOro
+    second: {fileID: 2100000, guid: eafdb184cf9db456da6f44c752b8f651, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnPiel
+    second: {fileID: 2100000, guid: 1a567fd0604be402fac2d665bf51b5dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnRosa
+    second: {fileID: 2100000, guid: 38c96d99f51ad49e0840ac74c1c4ebd2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnSelva
+    second: {fileID: 2100000, guid: d13dc308c9a9549a9b19b5fd70d52226, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MnTinta
+    second: {fileID: 2100000, guid: 2a5baf9d45cf841d9b9fa4e25f47b79f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MuroPiedra
+    second: {fileID: 2100000, guid: 440629f7a327247838e2b7f418a8b22e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Musgo
+    second: {fileID: 2100000, guid: 041ac048faa804312b0c400f82a52d0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MusgoClaro
+    second: {fileID: 2100000, guid: fd6ef8ec371a544778fd534552b79ec3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NegroHoyo
+    second: {fileID: 2100000, guid: ec4078942635e4e5ba0be9e18ee0ff14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NieblaFrente
+    second: {fileID: 2100000, guid: 94a853f3c0e8b4c479dcf4074136ac1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NieblaInterior
+    second: {fileID: 2100000, guid: 39d93a7b21f2a46eba16af44aa66d257, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NieblaPinos
+    second: {fileID: 2100000, guid: 63fa7714399d64da2a4d6a86df8a81e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NieblaPlata
+    second: {fileID: 2100000, guid: c076d42c4ab894c1d87fa472fb0368f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NieblaVerde
+    second: {fileID: 2100000, guid: 163646b7a115a4329b5aae4b60efb4cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OjoBlanco
+    second: {fileID: 2100000, guid: 6527770eb56114fd598eb943cb31f946, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Orbita
+    second: {fileID: 2100000, guid: c3ba3e2b1cfbd4d5297762e02e025e7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OrbitaCabina
+    second: {fileID: 2100000, guid: 86f8a5d28b6b24f219df5e89b7d546ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OrbitaInterior
+    second: {fileID: 2100000, guid: de4c6143426b44c5e84f60a332c455bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OrbitaOscuro
+    second: {fileID: 2100000, guid: ec433268013f84ba68fc469bfe25338c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OrbitaPerla
+    second: {fileID: 2100000, guid: 78bc79014b70f413b92d082b483fa224, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_OrbitaVioleta
+    second: {fileID: 2100000, guid: a713561ffb1e44caab4e2b68bf43ebb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Oxido
+    second: {fileID: 2100000, guid: 281096734377e49d8abbafb656679100, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaBarquillo
+    second: {fileID: 2100000, guid: 983d0ad6d924d4c71bfac2e6fc64395c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaCereza
+    second: {fileID: 2100000, guid: 8e8be63e217da4496a4a142a4d31803a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaChoco
+    second: {fileID: 2100000, guid: 1db9d6ca9201c42dd856144eca3c98c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaCielo
+    second: {fileID: 2100000, guid: ca34c9e9e6af0439ab0a78cd514c1908, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaCrema
+    second: {fileID: 2100000, guid: c511f2ab3f1e347389f1dc98f6132c40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaFresa
+    second: {fileID: 2100000, guid: 2ab4b1c3bc6024e468b1a952801969fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaLuz
+    second: {fileID: 2100000, guid: f6376ae269e58426caf8a84f003d535f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaMenta
+    second: {fileID: 2100000, guid: 843a8a2aefd4947cabffa5cf290fd7c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaPinguino
+    second: {fileID: 2100000, guid: cd60268fa6da5493ea7e2e2f7c0b2da3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaVainilla
+    second: {fileID: 2100000, guid: 1ee67820b11b2448a9cafa1614af7ce5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Paja
+    second: {fileID: 2100000, guid: 408578b0b10f74a679c9e008a5216668, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PajaSeca
+    second: {fileID: 2100000, guid: bf865dd2d9018495aad19175f5a63ca5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Paletero
+    second: {fileID: 2100000, guid: 44b2ea3886b464c38b3d226750837f9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaleteroFrente
+    second: {fileID: 2100000, guid: 71dfe5ef4939d4cc1b7759711448709d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaleteroInterior
+    second: {fileID: 2100000, guid: 61978bb9ce5794480b33632dc23c7872, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PalmaLuz
+    second: {fileID: 2100000, guid: d135ff0db4ce4436d8e04cf8adb00a77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Paramo
+    second: {fileID: 2100000, guid: 8182826ac3b6a415dafc7f63bbca0540, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Pared
+    second: {fileID: 2100000, guid: 34bdb99101a65401c87e9b86b5bb1a40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedAdobe
+    second: {fileID: 2100000, guid: 74a036976c47b45debafd074d34bf125, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedAmarilla
+    second: {fileID: 2100000, guid: 89ebdbca359084386a4536104a54345e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedBlanca
+    second: {fileID: 2100000, guid: daf1082e4d9c140c187c75ad4da71451, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedCielo
+    second: {fileID: 2100000, guid: 9c1c3e4d7912a4580845611b9c69a444, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedCoral
+    second: {fileID: 2100000, guid: 9cea45cfe4b6f4d9d9b93419535d83b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedFuturo
+    second: {fileID: 2100000, guid: 3abd5d3bcad044335a1500068be20606, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ParedVieja
+    second: {fileID: 2100000, guid: ce40e160b7b914528b53f88580e8bbc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PerlaFuturo
+    second: {fileID: 2100000, guid: 1445aa397db45448ca8feafe18579948, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloAmarillo
+    second: {fileID: 2100000, guid: a9bd721d043fe4a2b9958be6b22d6ad3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloAzul
+    second: {fileID: 2100000, guid: 68a684751cb214be68da4e82f9dcb6d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloBlanco
+    second: {fileID: 2100000, guid: a732e2e0cf41b4d6a9c4a21beca11f96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloLila
+    second: {fileID: 2100000, guid: a128ed1fbab3e4a6680d7e9b4525014b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloLuz
+    second: {fileID: 2100000, guid: 20477f2d17be9493e9b05cd061f1d8d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloNaranja
+    second: {fileID: 2100000, guid: 6f82c67d68e864e37ada84da6c540fb3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloNeon
+    second: {fileID: 2100000, guid: c79e139f08c6e4ea8a0e395250fc7708, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloRojo
+    second: {fileID: 2100000, guid: a4c5e59b7cdcd43a39f80b2006aba5bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PetaloRosa
+    second: {fileID: 2100000, guid: 74c345bccbbdb460c95bed087124efc2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Piedra
+    second: {fileID: 2100000, guid: 7cbcb65c0bcc84764b3d3e971083d54e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PiedraMusgo
+    second: {fileID: 2100000, guid: ed91b6a4f840643fa9dcf4dddd009195, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PinMenta
+    second: {fileID: 2100000, guid: 73d1a617932e6459582acabfe9e540de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PinOscuro
+    second: {fileID: 2100000, guid: 51e9ad301b51c42cfbee37c34feb56c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Pino
+    second: {fileID: 2100000, guid: 2eb7967734016433f81187e58a52f494, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PinoClaro
+    second: {fileID: 2100000, guid: 91a74964a314a47f2a903f3d5a96a950, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaAzul
+    second: {fileID: 2100000, guid: 80d1827d63df042469eb232b3b9c9328, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaBlanca
+    second: {fileID: 2100000, guid: 7e85beae9771c4a969952a042afe93d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaMagenta
+    second: {fileID: 2100000, guid: f529b752c946b45059938ea3526ffb07, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaRoja
+    second: {fileID: 2100000, guid: 2e7aa4536e9b84fabbd11e96bd39393b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaSol
+    second: {fileID: 2100000, guid: d23810890908247bab7f953e8efe80b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaTurquesa
+    second: {fileID: 2100000, guid: 175bc6757767a46da9421b453ae3f379, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaVerde
+    second: {fileID: 2100000, guid: 96eadf581ca094adf98690c7598586cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PintaVieja
+    second: {fileID: 2100000, guid: 9d10bfb6b68664a6e967c1d4d4c7c322, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Pupila
+    second: {fileID: 2100000, guid: 85056a492a6254f7583d5095c1fe5ff5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Rama
+    second: {fileID: 2100000, guid: 3842b76e47a8f49b49eb8cc617720f58, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Reloj
+    second: {fileID: 2100000, guid: b99518e63bc4e41398281643982438b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Remolino
+    second: {fileID: 2100000, guid: 129c97c6fee1b408380a49871c41d4e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RielFlecha
+    second: {fileID: 2100000, guid: d1f6bf39b8cc44aeaa8e8c72021f36da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RielPlaca
+    second: {fileID: 2100000, guid: 5b4f6f8ded91345aa8f2c12148f8f964, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RocaFuturo
+    second: {fileID: 2100000, guid: 54e924f12e0554d068a0897fb0f1077b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RocaRoja
+    second: {fileID: 2100000, guid: 845d9333a423c4b12be3563b7c632663, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuBoca
+    second: {fileID: 2100000, guid: 2f4aaee9d84754b2e8e9b2bea789d871, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuCoral
+    second: {fileID: 2100000, guid: c6fea0214835b41cc95a60b7d6b068ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuCrema
+    second: {fileID: 2100000, guid: f6c7ce53bb4d6458ea3b6e10a45b8a48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuIris
+    second: {fileID: 2100000, guid: 6f903f50ec7ff4fb2963a67adec34059, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuLengua
+    second: {fileID: 2100000, guid: 307936b9fbc3f4387a1b2636ec44881e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuPiel
+    second: {fileID: 2100000, guid: 9d87f03119b8f42c7b078bd50c443f70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuSol
+    second: {fileID: 2100000, guid: 91a41e65ab02e49ebb1457932814b3d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuTeal
+    second: {fileID: 2100000, guid: 9cd8768807429483a8c9741fb84b9783, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RuanaF
+    second: {fileID: 2100000, guid: 0e093016478c442aebe3dadd481eccde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Rugido
+    second: {fileID: 2100000, guid: 2ce6793bf196e438a9c8e01ae0f96de8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RugidoFrente
+    second: {fileID: 2100000, guid: 99b90c81e25b248c7970a300f682cc4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RugidoInterior
+    second: {fileID: 2100000, guid: 136abd17b5b194448bdaf7514e906ddb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SueloFuturo
+    second: {fileID: 2100000, guid: 02153a861a8cf45c08b635316b6f1c1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SurcoFuturo
+    second: {fileID: 2100000, guid: 0966aaa4149fa4a049aac12c54b82e41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TablaAmarilla
+    second: {fileID: 2100000, guid: 1d9433bbdd4004ae38a8ad75a1efa817, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TablaCielo
+    second: {fileID: 2100000, guid: 067d7d1cf39524254a641da0cf70655a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TablaCoral
+    second: {fileID: 2100000, guid: 9c9046d787b3145eb9a1e39759ee178d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TablaMenta
+    second: {fileID: 2100000, guid: cec10cf718a9e49aaab5f0cdaaa3bd4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Teja
+    second: {fileID: 2100000, guid: a641daf97d24048bb99dd58f69c314b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TejaFuturo
+    second: {fileID: 2100000, guid: f7a1a7c3338c849858ad2229268b6f00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TejaParamo
+    second: {fileID: 2100000, guid: b8d0116eed6d645abb1757c918179877, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TejaVieja
+    second: {fileID: 2100000, guid: 3fbcc02fb63d94199a0382b99bc530b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tierra
+    second: {fileID: 2100000, guid: 803e75e9cac1c48f0b56677994548b0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TierraRoja
+    second: {fileID: 2100000, guid: 4d99ac8f19495497ab135ab989e6c148, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrAleta
+    second: {fileID: 2100000, guid: 4508b762db09e4cb180707f662dcb930, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrCrema
+    second: {fileID: 2100000, guid: ed0bccca6a23947e5aa53deeabd03ab9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrLengua
+    second: {fileID: 2100000, guid: 35e9631fbf71f454eac52aaaf45e7850, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrMorado
+    second: {fileID: 2100000, guid: 0f5f873eaa08f4d399ee9e37ce2c6884, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrNaranja
+    second: {fileID: 2100000, guid: 2dc53fe84879f4525b88c967ba615884, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrNoche
+    second: {fileID: 2100000, guid: 2831beb0cd674425599c6c48f437559e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrPiel
+    second: {fileID: 2100000, guid: 3a7c8d18a1dfa4cbb945f8d4811d8f38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrZombi
+    second: {fileID: 2100000, guid: b2ba1e31eb68c44da85fcb76ce9d9da1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Trasnocho
+    second: {fileID: 2100000, guid: fc51a88d9be734b9fb5bd9f7b14c07c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrasnochoFrente
+    second: {fileID: 2100000, guid: 5917d85b23b7445f3b11852092320564, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TrasnochoInterior
+    second: {fileID: 2100000, guid: e32cc98c9a57f48ef9f82c98bd403a95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TroncoLuz
+    second: {fileID: 2100000, guid: ba14e8016296f4b6f9ae3dd1c9423361, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TroncoPalma
+    second: {fileID: 2100000, guid: 29f5531a94f104dcfa0e0338e9943cd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TroncoSeco
+    second: {fileID: 2100000, guid: c52386dbf5c15411da241d99174565df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuAcero
+    second: {fileID: 2100000, guid: 24f33be16f92c488e875000e030470af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuBlanco
+    second: {fileID: 2100000, guid: 1479269564cb84ffa97f5d90ebd35033, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuCarbon
+    second: {fileID: 2100000, guid: cba98d86adff940e3b773864cb6a15e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuNaranja
+    second: {fileID: 2100000, guid: 8eaa3686a6de54b4dae07540c86e77aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuOro
+    second: {fileID: 2100000, guid: c1810bfd0275e4007b49152d9375dc89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuPantalla
+    second: {fileID: 2100000, guid: 37bf6d288df8a457995e52957ef6f346, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tuerca
+    second: {fileID: 2100000, guid: 6d75f03ba1fb34b3f890be10bb20ef12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuercaFrente
+    second: {fileID: 2100000, guid: e89d4baadc20c482f86b8915b9f8f71e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_TuercaInterior
+    second: {fileID: 2100000, guid: dee6784dcaef847148753620ebf518d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tuna
+    second: {fileID: 2100000, guid: 94785c41f1d0d482e82bb1e808c825fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Vacio
+    second: {fileID: 2100000, guid: 29fb9155eaf4c4e8d87dbc3094d2ae75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VentanaLuz
+    second: {fileID: 2100000, guid: aa58f065b05ba4d48b79179d8dd137d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VentanaMuerta
+    second: {fileID: 2100000, guid: 6ea5800f6f7ef4c69af7fbd96ed9bf4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VentanaSola
+    second: {fileID: 2100000, guid: 3a94484f6a3b548078f4ce012ba39167, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ViaFuturo
+    second: {fileID: 2100000, guid: ae81141739a874652b03fe0bf3c3f5e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VidrioFuturo
+    second: {fileID: 2100000, guid: 6294b560fa431451aba2de70dc606980, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VidrioSucio
+    second: {fileID: 2100000, guid: 9b3372389b57f467db72844382a2e6ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VitralAmarillo
+    second: {fileID: 2100000, guid: 52ea7c12eddfa4bf290805d9f514e111, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VitralNaranja
+    second: {fileID: 2100000, guid: 4ef1b5372a1f9459198b9ab48fc2fe84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VitralRojo
+    second: {fileID: 2100000, guid: d9b4df4864d8c4ef5a8585a2e74baec2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VitralRosa
+    second: {fileID: 2100000, guid: 6997c5abc88b9408c9c8c2297ced1a50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ZocaloFuturo
+    second: {fileID: 2100000, guid: bddd090469a094765bcec69c9d299034, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ZocaloRojo
+    second: {fileID: 2100000, guid: f89db974a85694aaba1a8b8ad10ab136, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

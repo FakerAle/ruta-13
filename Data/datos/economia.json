@@ -1,0 +1,73 @@
+{
+  "inicio": 300,
+  "kit": [
+    3,
+    3,
+    1
+  ],
+  "premio": 140,
+  "costes": [
+    100,
+    60,
+    160
+  ],
+  "paquete_monedas": [
+    [
+      900,
+      4900
+    ],
+    [
+      2000,
+      9900
+    ],
+    [
+      4500,
+      19900
+    ]
+  ],
+  "catalogo": [
+    [
+      "Ruta 13",
+      "base",
+      0
+    ],
+    [
+      "Brisa",
+      "nivel",
+      13
+    ],
+    [
+      "Mirador",
+      "monedas",
+      1800
+    ],
+    [
+      "Lucero",
+      "monedas",
+      2800
+    ],
+    [
+      "Niebla",
+      "monedas",
+      4200
+    ],
+    [
+      "Chiva Cafetera",
+      "COP",
+      9900
+    ],
+    [
+      "Órbita 13",
+      "COP",
+      14900
+    ]
+  ],
+  "oferta": {
+    "nombre": "Dúo de carretera",
+    "COP": 19900,
+    "incluye": [
+      "Chiva Cafetera",
+      "Órbita 13"
+    ]
+  }
+}

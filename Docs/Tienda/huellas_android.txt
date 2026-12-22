@@ -1,0 +1,15 @@
+Huellas SHA-1 de Ruta 13 (com.jamstechnologies.ruta13), para los clientes Android de Google Cloud. Son públicas.
+Firma de Play, clásica:       DF:FB:BE:53:ED:A6:DF:04:18:5F:B0:9B:79:84:FE:81:47:19:40:AA
+Firma de Play, poscuántica:   3D:70:F1:C9:77:6F:4D:D9:1B:A5:D9:FD:C2:82:28:B8:16:74:E4:98
+Llave de subida:              68:D6:3C:40:0D:4B:F3:97:8F:A9:7E:DA:6E:62:F5:1C:83:7F:13:E7
+Firma de Play, anterior:      C0:25:03:B7:B5:28:B6:23:74:63:7F:96:23:EA:FC:1A:85:30:92:7B
+Llave de pruebas de esta Mac: AD:5E:F1:8B:AB:3E:67:E2:96:D4:B0:AA:7D:FE:5F:D6:18:6A:79:FF
+
+Clientes en Google Cloud (proyecto «ruta-13», creados el 22 dic 2026; son datos públicos, terminan en .apps.googleusercontent.com)
+Servidor (web)               285320181246-lda8268ovvpsmug0ddrm47nq322bpld5
+iPhone                       285320181246-798sb4o6o0sv7k4b7tr597k836ukt7n1
+Android, Play clásica        285320181246-6dpotgbe6uf3ivm4c298m8p251gmest3
+Android, Play poscuántica    285320181246-jpkljm0kq3eebrclcn9lu3erqdmrjehd
+Android, llave de subida     285320181246-oieauvmdro6h8s93nkh6i5ekf9mbk53k
+Android, Play anterior       285320181246-2eca1qlo01alsl05vqtm79jb83e370fs
+Android, pruebas en esta Mac 285320181246-uhg160027i210kl9jac3c4mokh9f3uv6

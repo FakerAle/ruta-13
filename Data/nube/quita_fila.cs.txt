@@ -1,0 +1,35 @@
+// Quita la fila de UN jugador de prueba (SessionState "r13.borrado") de una tabla (SessionState "r13.tabla") con el cliente de administración del editor,
+// el mismo que usa la ventana de despliegue. Resultado en SessionState "r13.quita".
+using System;
+using System.Linq;
+using System.Reflection;
+using System.Threading.Tasks;
+
+static Type Tipo(string nombre) => AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType(nombre, false)).FirstOrDefault(t => t != null);
+const BindingFlags F = BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.FlattenHierarchy;
+
+static async void Corre()
+{
+    try
+    {
+        string jugador = UnityEditor.SessionState.GetString("r13.borrado", "");
+        if (jugador.Length < 10) { UnityEditor.SessionState.SetString("r13.quita", "sin jugador"); return; }
+        string tabla = UnityEditor.SessionState.GetString("r13.tabla", ""); if (!tabla.StartsWith("ruta13-")) { UnityEditor.SessionState.SetString("r13.quita", "sin tabla"); return; }
+        Type servicios = Tipo("Unity.Services.Leaderboards.Editor.Authoring.LeaderboardAuthoringServices");
+        object inst = servicios.GetProperty("Instance", F).GetValue(null);
+        Type icli = Tipo("Unity.Services.Leaderboards.Authoring.Core.Service.ILeaderboardsClient");
+        MethodInfo gs = null; for (Type b = inst.GetType(); b != null && gs == null; b = b.BaseType) gs = b.GetMethods(F | BindingFlags.DeclaredOnly).FirstOrDefault(m => m.Name == "GetService" && m.IsGenericMethod);
+        object cli = gs.MakeGenericMethod(icli).Invoke(inst, null);
+        await (Task)cli.GetType().GetMethod("UpdateToken", F).Invoke(cli, null);
+        object api = cli.GetType().GetField("m_Client", F).GetValue(cli);
+        Type req = Tipo("Unity.Services.Leaderboards.Authoring.Client.Default.DeleteLeaderboardPlayerScoreRequest");
+        object r = Activator.CreateInstance(req, Guid.Parse(UnityEditor.CloudProjectSettings.projectId), Guid.Parse("0c788859-fd9a-408a-bc77-92f1ff2a4ea9"), tabla, jugador);
+        MethodInfo borrar = api.GetType().GetMethods(F).First(m => m.Name == "DeleteLeaderboardPlayerScoreAsync" && m.GetParameters()[0].ParameterType == req);
+        var args = borrar.GetParameters().Select((p, i) => i == 0 ? r : p.HasDefaultValue ? p.DefaultValue : null).ToArray();
+        await (Task)borrar.Invoke(api, args);
+        UnityEditor.SessionState.SetString("r13.quita", "quitada " + jugador + " de " + tabla);
+    }
+    catch (Exception e) { UnityEditor.SessionState.SetString("r13.quita", "ERROR " + (e.InnerException ?? e)); }
+}
+Corre();
+return "ok";

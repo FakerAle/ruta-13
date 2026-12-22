@@ -1,0 +1,305 @@
+# «Ruta 3013» (F001–F100). Historia futurista, gratis: se abre al ganar N020, cuando el bus lleva un costal de café en la silla de atrás.
+# El bus cae en un hueco de la carretera y sale mil años después. La terminal sigue abierta: la cuida un robot, Tuerca, porque alguien le dejó una
+# sola instrucción. En este futuro el bus nunca llegó aquella noche, y alguien esperó, y después otro, y después otro. Hay que juntar las diez partes de
+# una máquina para volver; la novena es la tuerca que Tuerca lleva de corazón.
+# Los registros son el libro de los turnos y van HACIA ATRÁS: del año 3013 a esta noche. Número = noches desde que no llegó el bus. Cuidado al
+# cambiar uno: el de número más bajo pasó antes, aunque se lea después. Turnos: Tuerca 334.950–361.204 (72 años), Ofelia hasta 334.949, su abuelo hasta
+# 314.115, Candelaria 55.200–70.017, quien siguió 25.568–40.115, y quien juega 1–25.567 (70 años).
+# Tono: de risa y de corazón. Todo lo de 3013 se deshace al volver, menos la tuerca. Para don Efraín no pasó nada: por eso la historia no lo nombra.
+futuro.1: El hueco | Papá siempre decía que los huecos se esquivan.
+futuro.2: Aquí terminal | Mil años después, alguien contesta.
+futuro.3: El costal | En 3013 nadie ha olido el café. Nosotros llevamos un costal.
+futuro.4: Trancón en el aire | Las carreteras vuelan. El trancón también.
+futuro.5: Fuera de turno | Tuerca sale de la terminal por primera vez.
+futuro.6: El museo | Todo está muy bien guardado. Casi nada es cierto.
+futuro.7: Los turnos | Alguien esperó esta ruta. Y después otro. Y después otro.
+futuro.8: La noche de los huecos | Se abren por todos lados. Solo uno da a la casa.
+futuro.9: El cajón | Falta una pieza. Alguien la lleva puesta.
+futuro.10: El mismo hueco | Para salir hay que caer otra vez.
+@F001 entrada «El hueco»
+hermana: ¿Sentiste eso?
+tu: No. ¿Qué pasó?
+hermana: Don Efraín dice que fue un hueco.
+efrain: Un huequito.
+hermana: Sonó como si la carretera hubiera tragado. Y ahora hay luces por debajo.
+tu: ¿Por debajo del bus?
+hermana: Por debajo de la carretera.
+@F003 entrada suelta
+hermana: Los pasajeros siguen dormidos. Todos. Prefiero no despertarlos hasta tener una buena explicación.
+@F005 entrada suelta
+hermana: El reloj del bus dice treinta y trece. Esa hora no existe.
+@F007 entrada suelta
+efrain: En mi época los huecos eran más hondos. Eso sí, uno salía el mismo día.
+@F010 llegada suelta
+hermana: Hay un letrero. «Bienvenidos al Eje. Año 3013». No era la hora.
+@F011 entrada «Aquí terminal»
+hermana: Aquí Ruta 13. ¿Alguien me copia?
+voz: Aquí terminal.
+tu: No. Aquí terminal. ¿Quién habla?
+voz: Terminal, turno de la noche. ¿Qué ruta dijo?
+hermana: La trece.
+canal: Algo de metal se cae al piso.
+voz: Bienvenidos. ¿Cómo les fue?
+@F013 entrada suelta
+tuerca: Me llamo Tuerca. Soy el encargado de la terminal. También soy el que barre.
+@F015 entrada suelta
+tu: Se le oye el mismo ruidito que a esta mesa. La pata coja. Es esta misma mesa.
+@F018 entrada suelta
+hermana: Le pregunté hace cuánto nos espera. «Poquito», dijo. «Setenta y dos años. Antes había otros».
+@F020 llegada suelta
+tuerca: Para volver hace falta una máquina de diez partes. Están regadas por la carretera. Ya llevan dos.
+@F021 entrada «El costal»
+tuerca: Percibo un olor que no está en mis archivos.
+hermana: Es el costal de café. Va en la silla de atrás.
+tuerca: ¿Café de verdad?
+efrain: ¿Y es que hay de mentiras?
+tuerca: En 3013 solo queda la palabra.
+hermana: Don Efraín, ponga a hervir agua.
+@F023 entrada suelta
+hermana: Colamos tinto en plena carretera. Llegó gente de cinco montañas. Nadie hablaba. Olían.
+@F025 entrada suelta
+efrain: Un señor me quiso pagar el pocillo con una casa. Le recibí una bobina, que sí nos sirve.
+@F027 entrada suelta
+tuerca: Yo no puedo tomar. Pero me dejaron sostener el pocillo. Está tibio. Lo anoté.
+@F030 llegada suelta
+hermana: Sembramos un puñado al lado de la carretera. Si no volvemos, que por lo menos huela a casa.
+@F031 entrada «Trancón»
+hermana: Estamos en un trancón.
+tu: ¿En el año 3013?
+hermana: A trescientos metros de altura. Adelante hay un jeep varado.
+tu: ¿Y don Efraín?
+hermana: Se bajó a empujar. Está empujando el aire.
+efrain: Ya está cediendo.
+@F033 entrada suelta
+hermana: Pasó un vendedor volando y nos ofreció mazamorra. Mil años y la mazamorra sigue.
+@F035 entrada suelta
+hermana: Se despertó una señora, miró por la ventana, dijo «qué sueño tan bonito» y se volvió a dormir.
+@F038 entrada suelta
+tu: Aquí no ha pasado ni un minuto. El café que me serví sigue caliente.
+@F040 llegada suelta
+tuerca: Cuatro partes. Vamos bien. Estadísticamente, me estoy poniendo nervioso.
+@F041 entrada «Fuera de turno»
+tuerca: La quinta parte es el bombillo de la terminal.
+hermana: ¿El que está prendido?
+tuerca: Si lo quito, queda oscuro. Y si llegan, no van a ver por dónde.
+tu: Tuerca. Ya llegaron.
+tuerca: Es cierto. No tengo instrucciones para después de eso.
+hermana: Entonces súbase. Hay puesto.
+@F043 entrada suelta
+tuerca: Estoy afuera. Hay más afuera de lo que decían los registros.
+@F045 entrada suelta
+tuerca: Pregunta: ¿en la ventana se va siempre así de bonito o es solo hoy?
+@F048 entrada suelta
+efrain: Lo dejé timbrar. Timbró siete veces, como el niño del pijama.
+@F050 llegada suelta
+hermana: Tuerca quiso saber qué se siente ser bus. Se puso ruedas. No hay quien lo baje.
+@F051 entrada «El museo»
+hermana: Hay un museo. De la Ruta 13.
+tu: ¿De nosotros?
+hermana: Tienen una estatua de don Efraín. Quedó altísimo.
+efrain: Quedó igualito.
+hermana: Abajo dice: «Domador de buses, siglo incierto».
+efrain: Eso sí está bien escrito.
+@F053 entrada suelta
+hermana: Según el museo, la ruana era una bandera. No los corregí.
+@F055 entrada suelta
+hermana: En la última sala hay una foto: don Efraín, el bus y yo. Debajo dice: «Nunca llegaron».
+@F056 entrada suelta
+tu: ¿Cómo que nunca llegaron?
+@F060 llegada suelta
+tuerca: Ya tenemos la llave del bus. El vigilante la soltó y dijo: «Yo sabía que no era un adorno».
+@F061 entrada «Los turnos»
+tu: Tuerca, ¿quién esperaba antes de usted?
+tuerca: Ofelia. Antes, el abuelo de Ofelia. Antes, otros.
+tu: ¿Y de primero?
+tuerca: La primera página no tiene firma. Por la letra, era alguien con mucho sueño.
+hermana: ¿Por qué te callaste?
+tu: Por nada. Sigan. Yo aquí sigo.
+@F064 entrada suelta
+hermana: Leí unos registros. Son miles. Alguien nos esperó, y después otro, y después otro.
+@F067 entrada suelta
+efrain: Si nos esperaron tanto, lo mínimo es llegar.
+@F070 llegada suelta
+hermana: La séptima parte es el libro de los turnos. Lo carga Tuerca. No deja que nadie le ayude.
+@F071 entrada «Las medias»
+hermana: Se están abriendo huecos por todas partes.
+tuerca: Van por parejas: lo que entra por uno sale por el otro.
+efrain: Como las medias.
+tuerca: Las medias no hacen eso, señor.
+efrain: Las mías sí.
+tu: ¿Y cuál trae para acá?
+tuerca: El primero. Donde cayeron. Pero hay que llegar con las diez partes.
+@F073 entrada suelta
+hermana: Entramos por un hueco y salimos antes de haber entrado. Nos saludamos por la ventana.
+@F075 entrada suelta
+efrain: En los huecos no se frena. Se agarra uno duro y pone cara de que fue a propósito.
+@F078 entrada suelta
+hermana: Por uno se alcanzó a ver la terminal. Estabas tú, de espaldas, sirviendo café.
+@F080 llegada suelta
+tuerca: Faltan dos partes. Una es una tuerca de trece, de las de antes. Voy a revisar el cajón.
+@F081 entrada «El cajón»
+tuerca: El cajón está vacío. Solo hay un papel que dice NO BOTAR.
+hermana: ¿Y la tuerca?
+tuerca: La usó Ofelia. En mí.
+hermana: ¿En qué parte?
+tuerca: En el centro. Es lo que hace el ruidito.
+tu: Entonces no. Busquemos otra.
+tuerca: No hay otra. Busqué despacio, por si acaso.
+@F083 entrada suelta
+hermana: Llevamos todo el día buscando otra. Don Efraín ofreció una de catorce y un martillo.
+@F085 entrada suelta
+tuerca: Pregunta: si ustedes vuelven, nadie tiene que esperar. Si nadie espera, nadie me arma. ¿Correcto?
+@F086 entrada suelta
+tu: No sé, Tuerca. No sé cómo funciona eso.
+@F088 entrada suelta
+tu: Miré debajo de la mesa. No hay ninguna rayita. Todavía no.
+@F090 llegada suelta
+tuerca: Decisión tomada. A mí me hicieron para que ustedes llegaran. Nunca dijeron a dónde.
+@F091 entrada «Ventana»
+hermana: Es aquí. Es el mismo hueco.
+tuerca: Las partes están puestas. Solo falta el pito: dos toques.
+efrain: Eso sí lo sé hacer yo.
+tuerca: Cuando arranque, yo me apago. No duele. Ya lo simulé.
+hermana: ¿Le da miedo?
+tuerca: No. Me tocó ventana.
+@F094 entrada suelta
+efrain: Voy despacio, que aquí atrás va alguien descansando.
+@F096 entrada suelta
+hermana: Abrí el libro por la primera noche. Es tu letra.
+@F097 entrada suelta
+tu: No puede ser. Yo no he escrito nada.
+@F099 entrada suelta
+hermana: Ahí está el hueco. Adentro se ve una luz prendida.
+@F100 llegada «Un huequito»
+canal: Dos pitos. Después, grillos.
+tu: ¿Están bien? Se fue la señal como medio minuto.
+efrain: Un huequito. Y no se lo cuenten a nadie, que me quitan el pase.
+hermana: El libro quedó en blanco. Solo dice una cosa.
+diario: Noche 1. Llegaron.
+hermana: Tengo una tuerca en la mano. Está tibia.
+tu: Guárdala en el cajón. Ponle un papel.
+hermana: ¿Qué le pongo?
+tu: No botar.
+canal: Año 3013. Un bus sale de la terminal a las once en punto. Maneja Tuerca. Va silbando.
+postal.futuro: Un huequito | Medio minuto en la carretera. Mil años en el libro.
+registro.1: Noche 361.204 | Once de la noche. Luz prendida. Ruta 13: no ha llegado. Se sigue esperando.
+registro.2: Noche 361.203 | Once de la noche. Luz prendida. Ruta 13: no ha llegado. Pasó un dron a pedir indicaciones.
+registro.3: Noche 361.190 | Llovió para arriba. No afecta el servicio.
+registro.4: Noche 361.152 | Me preguntaron qué es un bus. Dije: un cuarto con ventanas que lo lleva a uno a la casa.
+registro.5: Noche 361.111 | La noche de hoy tiene cuatro unos seguidos. Es lo más emocionante que ha pasado este año.
+registro.6: Noche 360.902 | Barrí el andén. Nadie lo había ensuciado. Lo barrí por si acaso llegan hoy.
+registro.7: Noche 360.540 | Los relojes ya no tienen manecillas. El de aquí sí. Alguien tiene que saber a qué hora es tarde.
+registro.8: Noche 360.175 | Una niña pegó la nariz al vidrio y preguntó a quién espero. Esperó conmigo hasta que la llamaron a comer.
+registro.9: Noche 359.900 | Un turista me quiso comprar el letrero. Le dije que no. Sin letrero, ¿cómo van a saber dónde bajarse?
+registro.10: Noche 359.808 | Instrucción única: si llega la Ruta 13, prender la luz. Está prendida desde antes. Por si acaso.
+registro.11: Noche 359.001 | Hoy cumplo años y firmo completo: Unidad T-13, turno de la noche. Los niños me dicen Tuerca. Me gusta más.
+registro.12: Noche 358.210 | Me ofrecieron otro empleo: contar estrellas. Les dije que ya tengo uno, y que es más difícil.
+registro.13: Noche 357.466 | Se fundió el bombillo. Cuatro segundos a oscuras. Que quede escrito y que no se repita.
+registro.14: Noche 356.730 | Practiqué el saludo: «Bienvenidos, ¿cómo les fue?». Cuarenta y una veces. Ya casi no sueno a robot.
+registro.15: Noche 355.004 | Me cambiaron la memoria. Pedí que no tocaran la foto de la pared: un chofer, una muchacha y un bus.
+registro.16: Noche 353.660 | Un inspector preguntó cuántos pasajeros atiendo. Cero. Preguntó desde cuándo. Vio el libro y se quitó el casco.
+registro.17: Noche 351.209 | Silbé. No me programaron para eso. Son cuatro notas que vienen apuntadas en la primera página.
+registro.18: Noche 349.998 | Aprendí la palabra «trasnochar»: quedarse despierto por alguien. Resulta que llevo años haciéndolo.
+registro.19: Noche 347.300 | Hubo temblor. Abracé el radio. Todo lo demás se puede volver a comprar.
+registro.20: Noche 345.012 | Me preguntan si me aburro. Esperar no es no hacer nada. Es hacer una sola cosa, todo el tiempo.
+registro.21: Noche 343.777 | Según el libro, la mancha se llama café. Lo tomaban para esperar. A mí me toca esperar sin nada.
+registro.22: Noche 342.150 | Encontré un pocillo. En el fondo tiene una mancha que ninguna máquina sabe decir qué es.
+registro.23: Noche 340.601 | El último cafeto vivía en una vitrina. Le ponían música. Ayer botó la última hoja. La guardé en el libro.
+registro.24: Noche 339.040 | Pedí una muestra de olor a café. Me mandaron un archivo. Huele a archivo.
+registro.25: Noche 337.500 | Un señor lloró al leer la palabra «tinto». No sabía por qué. Dijo que su abuela la decía dormida.
+registro.26: Noche 336.222 | Encontré una definición que me sirve. Café: lo que se ofrece cuando alguien llega.
+registro.27: Noche 335.480 | Dejé tres pocillos lavados en la mesa. Uno para el chofer, uno para la muchacha y uno para quien esté despierto.
+registro.28: Noche 334.951 | Segunda noche de trabajo. Ya sé prender la luz, barrer y decir «aquí terminal». Me falta saber para qué.
+registro.29: Noche 334.950 | Me encendieron hoy. Lo primero que vi fue un letrero: RUTA 13. Lo segundo, una silla vacía. Me senté.
+registro.30: Noche 334.949 | Se me pasan las noches. Armé a alguien que no se duerme. De corazón le puse la tuerca del cajón. Ofelia.
+registro.31: Noche 333.600 | Mi papá esperó aquí, y la tía de él. Pregunto a quién y todos dicen «a la trece», como si fuera de la familia.
+registro.32: Noche 332.010 | Ahora los buses van por el aire. Le pregunté a uno si había visto otro con ruedas. Me dio el estado del tiempo.
+registro.33: Noche 330.404 | Trancón de nueve horas a trescientos metros de altura. Subieron vendedores. Hay cosas que no cambian.
+registro.34: Noche 328.088 | Prohibieron los pitos. Pedí permiso para guardar uno. Dos toques. Cuando lleguen, se usa.
+registro.35: Noche 325.750 | Se casó mi hermano. Bailé, comí y a las once me vine. La novia me guardó torta para tres.
+registro.36: Noche 323.200 | Un muchacho quiso pintar la pared. Le dije que todo menos la puerta, donde medían a los niños.
+registro.37: Noche 321.031 | En la puerta hay dos rayitas y una nota vieja: «Ella hizo trampa. Estaba en puntas de pie».
+registro.38: Noche 320.000 | Noche trescientos veinte mil. Compré torta. Dejé un pedazo servido en la mesa y la puerta sin seguro.
+registro.39: Noche 317.340 | Soñé que llegaban y yo estaba en el quinto sueño. Desde hoy pongo la silla contra la puerta.
+registro.40: Noche 314.115 | Recibo el turno. Mi abuelo me dio tres cosas: la llave, el libro y un «ya casi».
+registro.41: Noche 286.000 | Volvió la luz. Treinta y un años con velas. Mi mamá decía: «Una vela también es una luz prendida».
+registro.42: Noche 281.450 | Se acabaron las velas. Puse espejos en la ventana para coger la luna. Desde la loma se ve clarito.
+registro.43: Noche 277.902 | Ya nadie sabe leer esta letra. Yo estoy aprendiendo. Ya leo «bus». Ya leo «hermana».
+registro.44: Noche 274.730 | Primera noche sin luz en toda la montaña. Se ven las estrellas de las que hablaban los viejos.
+registro.45: Noche 270.068 | El agua llegó al segundo escalón. Subí el radio, el libro y la silla. En ese orden.
+registro.46: Noche 266.500 | Ya nadie viaja. Igual barrí el andén.
+registro.47: Noche 262.199 | Vinieron a cerrar todo lo que no sirviera. Les dije: «Esto no sirve. Esto espera». Nos dejaron.
+registro.48: Noche 258.840 | El pueblo se fue para la parte alta. Quedamos tres y un perro. El perro tampoco sabe a quién espera.
+registro.49: Noche 255.014 | Dejé abajo una piedra pintada: «Nos corrimos. Suban. Les guardamos puesto».
+registro.50: Noche 255.013 | Movimos la terminal piedra por piedra, doscientos metros loma arriba. El letrero lo cargué yo.
+registro.51: Noche 246.120 | Otra carta: el pito no era para espantar tigres. Era para avisar que ya habían llegado.
+registro.52: Noche 240.900 | Dicen los libros que el bus era un animal de carga. Mandé una carta. No me contestaron.
+registro.53: Noche 236.404 | Quieren el libro para una vitrina. Les presté uno en blanco. No se han dado cuenta.
+registro.54: Noche 231.313 | En la escuela enseñan que la Ruta 13 es una constelación. Los traje al andén. Les gustó más.
+registro.55: Noche 226.850 | Le hicieron una estatua al chofer. Lo pusieron bravo. En la foto está muerto de la risa.
+registro.56: Noche 222.007 | Tradujeron «cambio y fuera» como una despedida. Escribí al margen: no era una despedida.
+registro.57: Noche 217.640 | Vinieron cien personas a ver la luz. A las once, sin que nadie dijera nada, se quedaron calladas. Fue bonito.
+registro.58: Noche 212.456 | Discuten si la ruta existió. Les mostré en la pared la marca de una ruana que alguien colgaba ahí.
+registro.59: Noche 207.300 | La llave del bus está en el museo. En la ficha dice «adorno». La sacan los domingos.
+registro.60: Noche 203.111 | Corrección: no se perdió un bus. Se perdieron un chofer, una muchacha y sus pasajeros. Bus se hace otro.
+registro.61: Noche 196.500 | Me preguntaron cuánto me pagan. Me pagaron con la primera página. La leo cuando me da sueño.
+registro.62: Noche 188.230 | Recibí el turno de un señor que lo recibió de una señora que lo recibió de alguien que se reía mucho.
+registro.63: Noche 179.045 | Cerraron el último cafetal. Traje una bolsita y la escondí para cuando lleguen. Ya no me acuerdo dónde.
+registro.64: Noche 171.900 | Hoy sonó el radio. Un segundo. Alguien dijo «mándanos por la derecha». Nadie me cree.
+registro.65: Noche 163.377 | Pusimos un bombillo que dura quinientos años. Igual dejé otro en el cajón.
+registro.66: Noche 154.002 | En este turno nacieron dos, se casaron tres y se jubiló uno. El bus, nada.
+registro.67: Noche 145.600 | ¡Llegó un bus! Casi me desmayo. Era de otra línea y venía vacío. Igual le di las buenas noches.
+registro.68: Noche 136.500 | Otra regla: si llegan con hambre, hay arepas. Si no hay arepas, se hacen.
+registro.69: Noche 127.010 | Regla nueva, agregada por mí: si llegan de madrugada, no preguntarles nada hasta que se sienten.
+registro.70: Noche 118.404 | Mi hijo preguntó cuánto falta. Le dije lo que me dijeron a mí: ya casi. Se lo creyó igual que yo.
+registro.71: Noche 71.302 | Para quien las encuentre: no se afane. Aquí hay tiempo. Es lo único que nos ha sobrado.
+registro.72: Noche 71.300 | Regué las partes en cápsulas por toda la carretera. Quien siga en el turno, haga lo mismo con estas hojas.
+registro.73: Noche 70.017 | Candelaria ya casi no ve. Me pidió que le describiera la luz del letrero. Le dije: como siempre. Sonrió.
+registro.74: Noche 65.010 | La novena parte es una tuerca de trece, de las de antes. La guardé en el cajón con un papel: NO BOTAR.
+registro.75: Noche 64.905 | Candelaria terminó los planos: diez partes. Dice que no la puede armar ella, sino quien venga de allá.
+registro.76: Noche 60.480 | Hace nueve años tiró una canica al hueco. Anoche rodó por el andén. La misma. Todavía estaba fría.
+registro.77: Noche 57.120 | Candelaria dice que los huecos van por parejas: lo que entra por uno sale por el otro. Falta hallar la pareja.
+registro.78: Noche 55.562 | Se quedó a dormir. Se llama Candelaria. Hizo el café del turno. Ya no se fue.
+registro.79: Noche 55.561 | La física volvió. Dice que ahí no falta asfalto: falta un minuto.
+registro.80: Noche 55.200 | Vino una física a medir la carretera. Dice que hay un punto donde el metro le da distinto cada vez.
+registro.81: Noche 47.800 | Preguntaron quién empezó esto. Les mostré la letra de la primera página. Temblorosa, pero derechita.
+registro.82: Noche 40.115 | Quien me dejó el turno hablaba de su hermana como si fuera a entrar por esa puerta. Yo también miro la puerta.
+registro.83: Noche 36.500 | Cien años. Trajeron flores. Las puse en agua, en la mesa. Aquí no se ha muerto nadie: están demorados.
+registro.84: Noche 31.047 | Debajo de la mesa hay rayitas, una por cada mes. Dejé de contar en seiscientas.
+registro.85: Noche 25.568 | Recibí el turno hoy. Me dijo: «No hay que hacer nada. Solo estar». Es lo más difícil que me han pedido.
+registro.86: Noche 25.567 | Me tiembla la letra. Hoy entrego el turno. Si llega, díganle que no me fui. Que me ganó el sueño.
+registro.87: Noche 21.915 | Sesenta años. Ya no subo bien la escalera. Bajé la cama para la terminal. Así no hay que subir.
+registro.88: Noche 18.262 | Cincuenta años. Soñé que me pedías la ruta y se me había olvidado. Me desperté diciéndola. Completa.
+registro.89: Noche 14.610 | Cuarenta años. Me dieron una placa por no faltar nunca. La colgué detrás de la puerta. No es mérito. Es mi hermana.
+registro.90: Noche 10.957 | Treinta años. Ya tengo la edad de papá. Hoy dije «váyanse despacio» y me salió la voz de él.
+registro.91: Noche 7.305 | Veinte años. Me ofrecieron trabajo en la ciudad. Dije que no podía, que estoy esperando una llamada.
+registro.92: Noche 3.652 | Diez años. Tapé todos los huecos de la carretera. Menos ese. A ese le dejé una luz al lado.
+registro.93: Noche 1.826 | Cinco años. Me dicen que la vida sigue. Claro que sigue. Y pasa por aquí a las once.
+registro.94: Noche 730 | Dos años. Aprendí a hacer el café como le gusta a ella. Queda horrible. Dulcísimo.
+registro.95: Noche 365 | Un año. Vino la familia de don Efraín. Nos tomamos un tinto sin hablar. Quedaron de volver.
+registro.96: Noche 180 | Los demás ya no buscan. Yo sí. Dejar la luz prendida también es buscar.
+registro.97: Noche 31 | Un mes. Doña Rosa trajo mangos. Guardé tres, por si llegan con hambre.
+registro.98: Noche 7 | Una semana sin apagar el radio. ¿Y si lo apago y justo ahí hablas?
+registro.99: Noche 2 | Me dijeron que descansara. Les dije que sí. Aquí sigo.
+registro.100: Noche 1 | Esta noche no llegó el bus. Dejo la luz prendida y me quedo otro rato.
+futuro.titulo: Ruta 3013
+futuro.lema: El bus cayó en un hueco. Cayó mil años.
+futuro.objetivo: Junta las diez partes de la máquina y vuelve a casa.
+futuro.gratis: Gratis
+futuro.empezar: Empezar historia
+futuro.seguir: Seguir en el salto {0}
+futuro.cerrado: Completa el nivel {0} y se abre el hueco.
+futuro.registros: Registros encontrados
+futuro.partes: Máquina: {0} de 10 partes
+futuro.parte_nueva: Parte {0} de 10
+futuro.llegada: Un hueco menos
+futuro.parte.1: La brújula
+futuro.parte.2: El reloj
+futuro.parte.3: La bobina
+futuro.parte.4: La antena
+futuro.parte.5: El bombillo
+futuro.parte.6: La llave
+futuro.parte.7: El libro
+futuro.parte.8: El imán
+futuro.parte.9: La tuerca
+futuro.parte.10: El pito

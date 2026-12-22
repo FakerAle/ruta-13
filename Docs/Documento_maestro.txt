@@ -1,0 +1,2050 @@
+
+
+===== PAGINA 1 =====
+DOCUMENTO MAESTRO
+RUTA
+13
+El último viaje
+Gira el camino.
+Devuelve el bus a
+casa.
+Juego móvil para Unity
+Arte 3D en Blender
+Música y diseño sonoro
+130
+niveles de historia
+10
+rutas adicionales
+7
+vehículos
+GUÍA DE PRODUCCIÓN / 19 DIC 2026 ABRIR ÍNDICE >
+
+===== PAGINA 2 =====
+RUTA 13 CÓMO USAR LA GUÍA ÍNDICE / 02
+Primero escucha. Después gira una pieza.
+Abre la muestra de 40 segundos. Luego, en la carpeta del proyecto, abre
+Probar_Ruta_13.html en el navegador y activa el sonido. El nivel 1 se resuelve con un
+solo toque.
+03 Dirección artística
+Inicio, tablero y garaje
+04 Primer minuto
+Radio, tutorial y primera llegada
+05 Recorrido del jugador
+Acceso, progreso y menús
+06 Reglas de carretera
+Giros, paradas y caso N126
+08 Historia y campaña
+Diez capítulos y guion de radio
+10 Economía
+Saldos, tienda y doce perfiles
+14 Música y efectos
+Melodía, muestra y mezcla
+18 Producción
+Unity, Blender y datos
+20 Pruebas y entrega
+Qué debe demostrar Claude
+23 Atlas interactivo del PDF
+140 mapas y saldos por nivel
+Qué se comprobó
+El verificador resolvió los 140 mapas. También se calcularon 1.560 saldos y se ejecutó
+la lógica de los controles de la maqueta con un entorno de prueba de JavaScript.
+Qué pide validación en el juego
+La dificultad humana, el sonido en altavoz, los pagos y el rendimiento requieren
+pruebas en dispositivos. Los precios y el reparto de ayudas son propuestas de diseño.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 02 / 42
+
+===== PAGINA 3 =====
+RUTA 13 ARTE Y EXPERIENCIA ÍNDICE / 02
+El bus amarillo guía la mirada
+El jugador debe reconocer tres cosas en un vistazo. El bus marca la salida, la pieza
+con flecha invita a tocar y la bandera indica la llegada.
+En el inicio, dejar el bus sobre el empedrado y un botón grande para continuar. En el tablero,
+bajar el contraste de las montañas y mantener despejadas las carreteras. En el garaje, dejar
+que el jugador gire el vehículo antes de elegirlo.
+Las imágenes fijan la intención visual. En producción, el saldo y los giros salen de la partida, y las
+conexiones exactas salen del atlas. La cifra de 850 monedas es ilustrativa.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 03 / 42
+
+===== PAGINA 4 =====
+RUTA 13 INTERACCIÓN ÍNDICE / 02
+La primera llamada
+Son las 23:57. La voz de tu hermana se corta. «Todavía no hemos cruzado el puente.
+Cámbianos la ruta». La cámara baja de la radio al tablero.
+En la primera jugada, la pieza horizontal corta la carretera. Al tocarla, gira 90° a la derecha, se
+iluminan los dos extremos y se oye el encaje. El bus recorre la ruta y espera frente a la casa.
+La hora cuenta la historia. El jugador puede pensar con calma. Al llegar, guardar el nivel y
+entregar 140 monedas. Ofrecer «Siguiente» en primer plano y la opción de duplicar solo si está
+disponible.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 04 / 42
+
+===== PAGINA 5 =====
+RUTA 13 ACCESO Y NAVEGACIÓN ÍNDICE / 02
+De la terminal a la primera partida
+La primera pantalla ofrece «Jugar como invitado», «Continuar con Google» y
+«Continuar con Apple» donde estén disponibles. La partida local funciona sin
+conexión.
+01 Primera entrada
+Crear un perfil único y entregar el kit una sola vez. Mostrar la llamada con subtítulos y
+«Ver el mapa». Si la persona omite el diálogo, guardarlo en Radio.
+02 Inicio y mapa
+Mostrar Jugar con el próximo nivel pendiente, monedas y ajustes. El mapa permite
+repetir niveles superados, ver la meta del capítulo y entrar a las rutas extra
+desbloqueadas.
+03 Garaje, Radio y Tienda
+Garaje permite probar y equipar. Radio guarda los mensajes en orden. Tienda separa
+vehículos, monedas y ofertas. Al volver, conservar el nivel seleccionado y la posición
+del mapa.
+04 Reanudación
+Guardar después de cada toque aceptado. Al regresar, reconstruir orientación, giros,
+ayudas e historial. En pausa ofrecer Continuar, Reiniciar, Ajustes y Volver al mapa.
+05 Vinculación de cuenta
+Para vincular, comparar el progreso local y el remoto con fecha, nivel y saldo. Si
+difieren, mostrar ambos y pedir elección antes de sustituir una copia. No sumar dos
+veces el kit.
+06 Ajustes y salida
+Ofrecer sonido, subtítulos, movimiento reducido, idioma, soporte, privacidad,
+restaurar compras, cerrar sesión y eliminar la cuenta con confirmación. Avisar al
+invitado del riesgo de perder datos al borrar la app.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 05 / 42
+
+===== PAGINA 6 =====
+RUTA 13 REGLAS ÍNDICE / 02
+Cuándo puede salir el bus
+El bus espera mientras se arma la carretera. Arranca automáticamente cuando existe
+una ruta continua a la meta con todas las paradas obligatorias en el orden indicado.
+Acción Respuesta exacta
+Girar Un toque en una pieza amarilla gira 90° en sentido horario y resta un
+giro. Bloquear toques durante los 160 ms del movimiento. Una pieza
+fija nunca cobra.
+Comprobar Seguir la carretera desde el bus. Cada salida exige la entrada opuesta
+en la celda vecina. En un cruce se sigue de frente. Si falta una
+conexión o se repite una celda, el bus espera.
+Paradas y puentes Pasar por 1, 2 y 3 en orden cuando aparezcan. Los puentes útiles están
+fijos. Un derrumbe ocupa terreno sin carretera. La historia explica el
+desvío.
+Último giro Evaluar la conexión antes de declarar agotados los giros. Si la ruta
+está completa, gana incluso con cero disponibles. En otro caso,
+ofrecer reinicio gratis, deshacer o +3.
+Pista Resolver de nuevo desde el estado actual. Marcar el próximo giro sin
+ejecutarlo. Si ya no cabe una solución en los giros restantes, avisar
+antes de consumir la pista.
+Deshacer Revertir el último giro y recuperar un movimiento. Cobrar al
+completarlo. Sin historial, desactivar el botón.
+Reiniciar Restaurar el tablero original y su límite. Se pierden los giros extra del
+intento. Conservar el saldo ya registrado y no descontar vidas ni
+energía.
+Llegada Desactivar controles, guardar la victoria y mostrar el recorrido.
+Permitir saltar el trayecto. Si se interrumpe, recuperar el resultado sin
+repetir el premio.
+Objetivo secundario
+Guardar la mejor marca de giros. Resolver con el mínimo da una insignia visual. No
+cambia el premio ni bloquea la historia.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 06 / 42
+
+===== PAGINA 7 =====
+RUTA 13 EJEMPLO RESUELTO ÍNDICE / 02
+Nivel 126 · Las tres paradas
+El bus B sale abajo a la izquierda. Debe recoger a tres pasajeros y terminar en M. En
+este mapa hay 18 giros disponibles. Bastan 16 si se eligen las piezas correctas.
+01 INICIO / CELDAS MÓVILES
+02 SOLUCIÓN / TRAYECTO
+1 2 3 4 5 M
+3 M
+7 8 9 13
+15
+22 26 27
+33
+37 41
+45 46 47
+50 1 53 2
+1 2
+B 57 58 59 61 62
+B
+Giros de comprobación
+50 · 58×3 · 59 · 61 · 62 · 53 · 45 · 22 · 15 · 8 · 1 · 2 · 4 · 5
+Se numera desde 0 en la esquina superior izquierda, por filas. Toca una vez cada número. En
+58×3, toca tres veces la celda 58. El orden de los toques puede cambiar. El de las paradas se
+mantiene.
+Prueba de regresión
+Tras conectar la celda 5 al final de esta secuencia, deben quedar dos giros. El
+recorrido visita 51, 55 y 3 en orden. Cruza el puente 54 y sigue de frente en la celda 36.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 07 / 42
+
+===== PAGINA 8 =====
+RUTA 13 CAMPAÑA ÍNDICE / 02
+Una noche en diez capítulos
+Cada capítulo tiene 13 niveles y una ruta extra opcional. Completar el último nivel
+abre a la vez el capítulo siguiente y su desvío X. Las rutas extra dan una postal de
+colección.
+Niveles Capítulo Mapa Paradas Mín. Saldo P04
+1–13 El primer desvío 3 × 5 0 1–7 2.120
+14–26 Las curvas del café 4 × 5 0 4–9 3.100
+27–39 El puente de madera 4 × 6 0 5–10 3.860
+40–52 La plaza vacía 5 × 6 1 6–11 4.780
+53–65 Los dos caminos 5 × 7 1 7–12 5.640
+66–78 La señal perdida 5 × 7 1 9–15 6.460
+79–91 Luces en la loma 6 × 7 2 10–16 7.380
+92–104 La carretera vieja 6 × 8 2 10–17 8.140
+105–117 Al otro lado del río 7 × 8 2 11–19 9.060
+118–130 El último viaje 7 × 9 3 13–20 9.820
+Mín. muestra el intervalo de giros óptimos del capítulo. Saldo P04 es el dinero al cerrar la última
+etapa del capítulo con el patrón de gasto medio, sin compras ni videos.
+El ritmo de la dificultad
+En N001 basta un toque. Del N002 al N026 hay cuatro giros de margen. Del N027 al
+N078 hay tres y del N079 al N130 hay dos. Tras cada cierre difícil, el nuevo capítulo
+baja la exigencia de entrada.
+En cada ruta X se aplica el margen del capítulo correspondiente. Los puentes aparecen desde
+el capítulo 3. Las paradas de las rutas X pueden adelantarse a la campaña. Mostrar una
+instrucción al descubrirlas.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 08 / 42
+
+===== PAGINA 9 =====
+RUTA 13 RELATO Y RADIO ÍNDICE / 02
+Cuatro notas para volver a casa
+La hermana viaja en el bus. El jugador la guía desde la terminal. Cada mensaje aporta
+una pista, confirma un avance o cambia lo que escuchamos. Las voces se pueden
+omitir y volver a oír.
+Capítulo Texto propuesto para radio Señal sonora
+01 El primer desvío «¿Me oyes? Antes del puente, mándanos por la
+derecha».
+Tiple y lluvia
+02 Las curvas del
+café
+«Mira la finca de las luces. Desde aquí ya veo el
+cafetal».
+Cuerdas más claras
+03 El puente de
+madera
+«Por el puente grande no se puede. El de madera
+sigue en pie».
+Río en el fondo
+04 La plaza vacía «Espera. Hay alguien en la plaza. ¿Podemos
+recogerlo?»
+Campana breve
+05 Los dos caminos «Desde aquí parecen unidas, pero una carretera
+pasa por arriba».
+Cruce discreto
+06 La señal perdida «Si se corta, escucha». Se corta la señal. Suenan
+las cuatro notas.
+Solo la llamada
+07 Luces en la loma «Primero la plaza. Después, la casa del farol azul». Dos campanas
+08 La carretera vieja «Mira, allá abajo. Creo que esa luz es la terminal». Regresa el bajo
+09 Al otro lado del
+río
+«Ya pasamos el río. Nos falta la última subida». Pulso contenido
+10 El último viaje «Guárdame un café. Ya te estoy viendo». La
+puerta se abre.
+Motor y silencio
+El último plano del nivel 130
+Al frenar, el motor se apaga. Deja medio segundo de aire. La hermana saluda desde el
+umbral de la terminal. La melodía resuelve en sol y la postal muestra a ambos con un
+café. Cerrar con «Volver al mapa».
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 09 / 42
+
+===== PAGINA 10 =====
+RUTA 13 ECONOMÍA ÍNDICE / 02
+Cuánto cuesta pedir ayuda
+La campaña se puede terminar con cero compras y cero anuncios. El modelo parte
+de 300 monedas. Cada primera victoria de la historia paga 140. El video opcional
+añade otras 140.
+BIENVENIDA
+300
+monedas por perfil
+PRIMERA VICTORIA
++140
+por nivel de historia
+CON VIDEO
+280
+total, una sola vez
+Recurso Kit Después Qué autoriza
+Pista 3 100 Señala una pieza y un giro útil.
+Deshacer 3 60 Devuelve la orientación y un giro.
++3 giros 1 160 Suma tres al intento. Una vez por intento.
+Reiniciar Ilimitado 0 Restablece el tablero inicial gratis.
+Orden de cobro
+Gastar primero la ayuda gratuita. Al terminarse, mostrar el precio antes de descontar. Con
+saldo insuficiente, conservar el intento y ofrecer reiniciar. Las rutas extra y las repeticiones
+nunca vuelven a pagar el premio de campaña.
+Cómo se llega a las 9.820 monedas
+El perfil medio pide 43 pistas, 33 deshacer y 19 extensiones. Tras descontar el kit, paga
+40 × 100 + 30 × 60 + 18 × 160 = 8.680. Su saldo final es 300 + 130 × 140 − 8.680 =
+9.820.
+En el modelo anterior de 100 monedas por victoria se habrían acumulado 5.200 menos. Con la
+misma lista de gastos, el saldo aritmético habría sido 4.620. Mantener las 140 durante las
+primeras pruebas.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 10 / 42
+
+===== PAGINA 11 =====
+RUTA 13 SIMULACIÓN ÍNDICE / 02
+Doce maneras de recorrer la campaña
+Los perfiles son supuestos de prueba. Todos completan 130 niveles. La columna P / D
+/ G expresa las solicitudes de pista, deshacer y tres giros extra, en ese orden.
+ID Escenario P / D / G Videos Gasto Saldo
+01 Sin ayudas 0 / 0 / 0 0 0 18.500
+02 Pistas ocasionales 16 / 0 / 0 0 1.300 17.200
+03 Solo deshacer 0 / 43 / 0 0 2.400 16.100
+04 Uso medio 43 / 33 / 19 0 8.680 9.820
+05 Uso medio y 13 videos 43 / 33 / 19 13 8.680 11.640
+06 Uso medio y 65 videos 43 / 33 / 19 65 8.680 18.920
+07 Uso medio y 130 videos 43 / 33 / 19 130 8.680 28.020
+08 Muchas pistas 99 / 22 / 10 0 12.180 6.320
+09 Uso intensivo 80 / 60 / 40 0 17.360 1.140
+10 Sin saldo suficiente 120 / 110 / 100 0 18.360 140
+11 Paquete de 900 43 / 33 / 19 0 8.680 10.720
+12 Sin ayudas y 130 videos 0 / 0 / 0 130 0 36.700
+El perfil 10 intenta gastar más de lo que tiene. Se rechazan 105 solicitudes, el saldo nunca baja
+de cero y puede reiniciar gratis. El perfil 11 compra 900 monedas en N008. El gasto de la tabla
+incluye únicamente las ayudas.
+Cómo reproducir los cálculos
+Las solicitudes se distribuyen de N004 a N130. Cada fila de saldos.csv registra saldo
+anterior, paquete, ayudas concedidas, coste, premio, video y saldo final. El atlas
+muestra el perfil 04 nivel por nivel.
+Los 12 recorridos prueban la contabilidad. La frecuencia real de las ayudas y el abandono solo se
+podrán estimar observando partidas.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 11 / 42
+
+===== PAGINA 12 =====
+RUTA 13 GARAJE Y TIENDA ÍNDICE / 02
+Siete buses con la misma jugabilidad
+«Probar» deja rotar el modelo y verlo en una curva de muestra. El jugador vuelve al
+mismo punto del garaje. Equipar solo cambia el aspecto del bus.
+Vehículo Cómo se consigue Señal visual
+Ruta 13 Incluido Amarillo, franja verde y maletas de cuero.
+Brisa Completar N013 Marfil y turquesa, techo claro.
+Mirador 1.800 monedas Rojo teja, franjas de cobre.
+Lucero 2.800 monedas Azul noche, estrellas en los costados.
+Niebla 4.200 monedas Verde profundo, bordes de plata.
+Chiva Cafetera COP 9.900 Madera pintada y flores.
+Órbita 13 COP 14.900 Silueta espacial, luces violeta y cian.
+Los tres vehículos de monedas cuestan 8.800 en conjunto. Si el perfil medio los compra al
+terminar la historia, le quedan 1.020 monedas. El nivel 13 desbloquea una alternativa sin gastar.
+Paquetes propuestos en Colombia
+Monedas Precio de prueba Valor por 1.000 COP Equivale a
+900 COP 4.900 184 monedas 9 pistas
+2.000 COP 9.900 202 monedas 20 pistas
+4.500 COP 19.900 226 monedas 45 pistas
+Oferta «Dúo de carretera»
+Proponer ambos vehículos especiales por COP 19.900. Frente a COP 24.800 por
+separado, ahorra COP 4.900. Ocultar el dúo si el jugador ya posee uno. Mostrar
+siempre el precio localizado de la tienda.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 12 / 42
+
+===== PAGINA 13 =====
+RUTA 13 COMPRAS, ANUNCIOS Y GUARDADO ÍNDICE / 02
+Cada premio se entrega una vez
+En la llegada, guardar primero las 140 monedas. El botón «Ver video para sumar 140»
+es secundario. Al cancelar o quedar sin conexión, la persona conserva su premio y
+puede continuar.
+Situación Regla de implementación y prueba
+Victoria y
+repetición
+Usar una clave por perfil, nivel y tipo de premio. Guardar saldo,
+progreso y clave en la misma operación. Repetir un nivel permite
+mejorar la marca.
+Video
+recompensado
+Ofrecerlo en la primera pantalla de llegada si está cargado y es
+elegible. Abonar al recibir el evento de recompensa verificado. Cerrar
+el reproductor por sí solo no concede monedas.
+Red interrumpida Conservar el identificador del intento de anuncio. Si la confirmación
+llega tarde, aplicarla una vez aunque el jugador esté en otro nivel. Si
+nunca se confirma, mantener el premio base.
+Paquete de
+monedas
+Registrar una compra consumible por transacción. Verificar el recibo,
+acreditar y guardar antes de confirmar la entrega. Con el pago
+pendiente, indicar «Procesando» y esperar.
+Vehículo o dúo Registrar como compra permanente. Restaurar la propiedad desde la
+tienda. No entregar monedas de nuevo al restaurar. Comprobar que
+los dos vehículos del dúo quedan disponibles.
+Sin conexión La historia y los reinicios funcionan localmente. Ocultar precios sin
+confirmar. Al reconectar, reconciliar transacciones por identificador y
+resolver conflictos antes de sustituir el perfil.
+Límite de la simulación
+Las pruebas financieras de este paquete no realizan cobros. Probar cancelación,
+compra pendiente, reembolso y restauración en entornos de prueba de Apple y
+Google antes de habilitar dinero real.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 13 / 42
+
+===== PAGINA 14 =====
+RUTA 13 MÚSICA / 01 ÍNDICE / 02
+La llamada de vuelta
+Imagina la terminal bajo la lluvia. Una cuerda punteada hace cuatro notas, como si
+alguien llamara por radio. Al completar el viaje, una campana de madera responde
+con la misma frase.
+MOTIVO PRINCIPAL / SOL MAYOR / 96 BPM / 4 POR 4
+RE5
+SI4
+LA4
+SOL4
+1 pulso ½ + ½ 2 pulsos / dejar sonar
+Color de la montaña
+Buscar la calidez de una guitarra de cuerdas de nailon y el brillo breve de un tiple
+colombiano. Una marimba suave dobla algunas notas. El bajo redondea el pulso y una
+guacharaca muy ligera marca el movimiento del bus.
+Un compás que se reconoce
+Re, si, la y sol ocupan un compás de 2,5 segundos. El re dura un pulso, si y la duran medio
+cada uno y el sol descansa dos pulsos. En la llegada se escucha la misma frase más corta,
+como una respuesta.
+Cómo evitar que se vuelva cansona
+Dejar la melodía completa para la terminal, la señal de radio y el regreso. Durante el
+rompecabezas, sostener el ritmo con cuerdas y bajo. Si el jugador piensa mucho, retirar la
+percusión durante ocho compases.
+Qué vas a escuchar
+La maqueta usa síntesis original para sugerir estos instrumentos. No contiene
+grabaciones de músicos ni diálogos. Para la versión final, probar cuerdas reales y
+comparar su claridad en el altavoz del celular.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 14 / 42
+
+===== PAGINA 15 =====
+RUTA 13 MÚSICA / 02 ÍNDICE / 02
+Escucha la partida en 40 segundos
+Abre Ruta_13_Muestra.mp3. Los cambios de la muestra están acelerados para poder
+comparar escenas. En el juego, la música responderá a lo que haga cada jugador.
+00:00 00:10 00:20 00:30 00:40
+Tramo Qué se escucha Qué se ve
+00–10 s Cuerdas y cuatro notas sobre lluvia. La radio
+entra a los 2,6 s. El motor asoma al final de la
+frase.
+La terminal se ilumina. El
+jugador abre el mapa.
+10–20 s La melodía se retira. Se distinguen los giros,
+el encaje en dos notas y un toque sordo al
+rozar una pieza fija.
+Dos tramos se alinean. Una
+parada se enciende.
+20–30 s El bajo repite notas cortas. La lluvia vuelve
+detrás del tablero. La última conexión libera
+la tensión.
+Quedan pocos giros. El
+camino aparece completo.
+30–40 s Vuelve la melodía, el motor pasa al frente y
+se apaga. A los 37,5 s la campana responde
+con las cuatro notas.
+El bus cruza y llega a casa.
+Aparece la recompensa.
+Prueba con los ojos cerrados
+¿Puedes distinguir un giro, una conexión y una llegada? Si se confunden, cambia
+primero el timbre y la duración. Repite la prueba en silencio y comprueba que cada
+evento se entiende también por la imagen.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 15 / 42
+
+===== PAGINA 16 =====
+RUTA 13 SONIDO / 03 ÍNDICE / 02
+Lo que debe sonar en cada acción
+La radio puede interrumpir la música. El tablero siempre debe poder oírse. La lluvia
+da profundidad a la terminal y se retira cuando la persona empieza a resolver.
+Archivo WAV Tiempo Cuándo suena y qué lo acompaña
+giro 190 ms Al aceptar un giro. Golpe seco de madera y destello corto en
+el borde amarillo. El sonido coincide con el inicio del
+movimiento.
+conexion 650 ms Dos notas al completar un enlace útil. Separar repeticiones al
+menos 250 ms. La carretera se resalta en verde con puntos.
+tope 230 ms Golpe apagado cuando se toca una pieza fija. Repetir como
+máximo una vez por segundo. Sin penalización ni sirenas.
+parada 460 ms Un tintineo al pasar por una parada. Cambiar su número a una
+marca de verificación.
+radio 490 ms Breve apertura de canal. Esperar a que termine el chasquido
+antes de iniciar una frase. Mostrar texto aunque la voz esté
+apagada.
+llegada 1,5 s Frase de cuatro notas al frenar. Apartar el resto de la melodía
+para que se entienda y encender los faroles de la terminal.
+lluvia_8s 8 s Ambiente en bucle para la terminal y los capítulos de lluvia.
+Fundir al abrir el tablero.
+motor_8s 8 s Bucle durante la marcha. Aumentar el tono hasta un 6 % al
+arrancar y bajar al frenar. Apagarlo al entrar en el garaje.
+También en los menús
+En Garaje, usar un giro tenue al cambiar de bus. En Tienda, confirmar solo al recibir el
+producto. Ante un pago pendiente, mostrar el estado sin tocar la campana de victoria.
+En pausa, bajar música y lluvia.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 16 / 42
+
+===== PAGINA 17 =====
+RUTA 13 SONIDO / 04 ÍNDICE / 02
+Mezcla adaptativa para Unity
+Importar los cuatro archivos musicales con el mismo inicio. Cada pista dura 40 s, 16
+compases y 1.920.000 muestras a 48 kHz. Mantenerlas sincronizadas y cambiar el
+volumen al cambiar de estado.
+Estado Cuerdas Pulso Llamada Tensión Transición
+Terminal −6 −15 −4 Silencio Entrada de 600 ms.
+Resolviendo −8 −13 Silencio Silencio Al abrir el mapa.
+Últimos giros −10 −14 Silencio −9 Solo si hubo errores.
+Bus en marcha −7 −10 −8 Silencio Arranca el motor.
+Mensaje −16 Silencio Silencio Silencio Voz en primer plano.
+Pausa −21 Silencio Silencio Silencio Volver sin reiniciar.
+Valores iniciales en dB relativos a cada WAV. Las columnas corresponden a 01_cuerdas,
+02_pulso, 03_llamada y 04_tension. Aplicar además un margen inicial de 6 dB en el grupo de
+música.
+Sincronía y prioridad
+Programar las pistas mediante AudioSource.PlayScheduled sobre el mismo
+AudioSettings.dspTime. Probar un margen inicial de 0,2 s. Hacer fundidos de 250 a 500 ms
+mediante estados del AudioMixer. El giro debe responder de inmediato.
+Voz y descanso
+Voz cercana en español colombiano, como una nota de voz familiar. Al hablar, bajar la
+música durante 120 ms y recuperarla en 450 ms al terminar. Si quedan dos giros y ya hubo
+un error, activar tensión durante ocho compases como máximo.
+Controles y prueba de escucha
+Separar música, efectos, ambiente y voz. Guardar cada ajuste. Probar auriculares, altavoz
+mono, una llamada entrante, diez repeticiones de cada bucle y una sesión silenciada.
+Usar −1 dBTP como techo de prueba.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 17 / 42
+
+===== PAGINA 18 =====
+RUTA 13 PRODUCCIÓN / ARTE ÍNDICE / 02
+Del arte de referencia a la pantalla
+Trabajar con el proyecto de Unity en la MacBook M1 Pro. Confirmar versión del editor
+y paquetes en el repositorio antes de modificarlo. Mantener los modelos editables de
+Blender separados de los archivos exportados.
+01 Una carretera modular
+En Blender crear recta, codo, cruce elevado, puente, tope, bus y meta. Usar una celda
+de una unidad. Mantener el pivote en el centro y los conectores a media arista.
+Probar las cuatro rotaciones en Unity.
+02 Un bus reconocible a tamaño pequeño
+Separar carrocería, ruedas, faros y equipaje. Mantener la franja verde de Ruta 13
+visible desde arriba. En las curvas, orientar el bus según la tangente y girar las ruedas
+en función del avance.
+03 Una terminal para varias escenas
+Reutilizar la estación, cafetales y faroles en Inicio, Garaje y llegada. Variar niebla, hora
+y luces. En el tablero, cámara ortográfica y siluetas discretas en las casillas vacías.
+04 Lectura en vertical
+Diseñar para 9:16 con áreas seguras. Reservar arriba el nivel, giros y pausa. Abajo, las
+tres ayudas. Probar anchos de 320, 360 y 430 puntos. Si la pieza resulta pequeña,
+habilitar ampliación y desplazamiento.
+05 Entrega por modelo
+Guardar el .blend, exportación FBX, texturas, prefab de Unity y captura. Validar
+escala, normales, sombras, materiales y orientación. Revisar luces parpadeantes al
+rotar. Documentar autoría y licencias de recursos externos.
+Primer control visual
+Comparar N001 y N126 en pantalla pequeña, sin música y en escala de grises. Bus, meta,
+piezas jugables y paradas se deben distinguir por su forma.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 18 / 42
+
+===== PAGINA 19 =====
+RUTA 13 PRODUCCIÓN / DATOS ÍNDICE / 02
+Cómo leer los tableros
+Importar datos/niveles.json y separar el cálculo del camino de la animación. La
+prueba en Python y la maqueta web usan los mismos índices. Unity debe
+reproducirlos con su propio código.
+Campo Contrato de datos
+id y capitulo N001–N130 para historia, X01–X10 para extras. Ordenar según el
+capítulo al dibujar el mapa.
+ancho y alto Filas desde arriba y columnas desde la izquierda. El índice es fila ×
+ancho + columna. Ambos índices comienzan en cero.
+mascaras Lista de conexiones. Norte vale 1, este 2, sur 4 y oeste 8. Sumarlos. El 0
+es terreno, 5 es vertical, 10 horizontal, 3 un codo norte-este y 15 un
+paso recto en dos ejes.
+moviles Solo estos índices giran. Al rotar a la derecha, norte cambia a este, este
+a sur, sur a oeste y oeste a norte.
+salida, meta Extremos fijos de una sola conexión. Validar el borde en ambas
+direcciones. Nunca unir la última columna con la primera de la fila
+siguiente.
+paradas, puentes Las paradas se recorren en orden. Los puentes son tramos rectos fijos.
+El resto del decorado nunca modifica el cálculo.
+minimo, limite Giros óptimos y presupuesto del intento inicial. La victoria al consumir
+el último giro es válida.
+toques, camino Secuencia óptima de pares [índice, cantidad] y recorrido final. Usar
+como referencia de pruebas. En producción, comprobar la ruta que
+realmente conectó el jugador.
+Ejemplo N001
+La celda 7 pasa de 10 a 5 con un giro. La comprobación debe devolver 12, 13, 10, 7, 4, 5,
+2. Si el usuario gira varias veces en otro nivel, recalcular la pista desde ese estado.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 19 / 42
+
+===== PAGINA 20 =====
+RUTA 13 PRUEBAS ÍNDICE / 02
+Qué está verificado y qué falta
+Cada prueba de Unity debe entregar el nivel, la versión, el dispositivo, la secuencia de
+acciones, el resultado esperado y el resultado obtenido. Repetir el caso después de
+corregirlo.
+Área Resultado esperado o evidencia disponible Estado
+Mapa 140 trazados distintos. Ninguno empieza resuelto. Para cada
+uno, el verificador encontró un camino válido y su mínimo de
+giros.
+Validado en
+Python
+Saldos 12 perfiles × 130 niveles. Se recalcularon los saldos con el kit y
+se comprobó que ninguna ayuda dejara el saldo en negativo.
+Validado en
+Python
+Maqueta Selección, pista, +3, reinicio, solución, avance y deshacer
+cuando aplica. Se ejecutó la lógica con controles simulados,
+sin navegador gráfico.
+Validado en
+Node.js
+Unidad Reproducir la solución de cada nivel en C#. Probar bordes,
+giros inválidos, cruces, paradas fuera de orden y rotaciones
+completas.
+Por probar
+En pantalla Simular toques rápidos, volver a mitad de un giro, cerrar al
+llegar, pausar el motor y reanudar sin saltos ni doble premio.
+Por probar
+Sonido Comparar el giro con la imagen y reproducir las pistas en
+bucle. Revisar voz con subtítulos, silencio, desconexión de
+audífonos y audio tras un anuncio.
+Por probar
+Cobros En tiendas de prueba, verificar cancelación, duplicado, falta
+de red, compra pendiente, recuperación y reembolso. Grabar
+cada resultado.
+Por probar
+Jugadores Medir comprensión, accesibilidad, cansancio musical y
+dificultad con personas que no conozcan el diseño.
+Por probar
+Condición de salida
+Bloquear la publicación ante cualquier mapa imposible, pérdida de progreso, cobro
+duplicado, precio incorrecto, bloqueo al reiniciar o problema que impida jugar con el
+sonido apagado.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 20 / 42
+
+===== PAGINA 21 =====
+RUTA 13 EJECUCIÓN ÍNDICE / 02
+Encargo para Claude
+Abre LEEME_CLAUDE.md y este documento. Conserva las imágenes originales,
+importa los datos en una copia del proyecto y deja registro de cada decisión que
+altere el equilibrio.
+01 Primero, una partida completa
+Construye el recorrido de N001 desde el acceso hasta el resultado. Incluye música,
+subtítulos, pausa y guardado. Prueba N126 en paralelo para validar el caso más denso
+de la referencia.
+02 Después, toda la campaña
+Carga los 140 tableros desde los datos, añade la radio y las postales. Automatiza la
+solución en Unity y compara giros, paradas y trayectoria con el atlas. No cierres el
+trabajo al terminar la demostración.
+03 Integra el garaje y la economía
+Implementa los siete vehículos, la vista previa y la restauración. Simula primero
+premios y tienda en local. Después usa entornos de prueba y entrega el registro de
+transacciones duplicadas o tardías.
+04 Mide la experiencia
+Observar cinco personas nuevas. Como objetivo inicial, cuatro deben resolver N001
+sin explicación. Revisar las mayores caídas entre inicio y victoria, giros que se
+deshacen, audio silenciado y reintentos por nivel.
+05 Entrega para revisión
+Entregar el proyecto fuente, modelos, compilación de prueba, cambios, incidencias
+abiertas y una grabación desde el acceso hasta la primera llegada. Adjuntar
+resultados por nivel y por plataforma.
+Libertad para mejorar
+Puedes ajustar cámara, color, mezcla y dificultad con evidencia. Guarda la versión anterior.
+Lleva a revisión cualquier cambio de compras, precios, premios o identidad. La
+publicación y los cobros reales quedan pendientes de autorización.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 21 / 42
+
+===== PAGINA 22 =====
+RUTA 13 ANEXOS Y FUENTES ÍNDICE / 02
+Archivos y referencias de producción
+En el paquete para Claude se incluyen esta guía, los tres conceptos visuales, los
+datos de los tableros, las pruebas y el audio. El PDF se puede leer por separado.
+Dentro de Ruta_13 Para qué sirve
+LEEME_CLAUDE.md Punto de entrada, comandos, límites de la maqueta y orden de
+trabajo.
+Probar_Ruta_13.html Abrir localmente en un navegador moderno con JavaScript.
+Incluye niveles y sonido opcional. Las ayudas son gratis y el
+progreso se reinicia al cerrar.
+audio/ y arte/ Cuatro capas musicales, ocho efectos y los tres diseños de
+referencia. El MP3 es una muestra de mezcla independiente.
+datos/ y pruebas/ Datos JSON, los saldos de los doce perfiles en CSV y los
+verificadores de lógica. No incluyen un proyecto compilado de
+Unity.
+Documentación técnica y referentes
+Unity · Audio Mixer > Grupos y transiciones entre estados.
+Unity · PlayScheduled > Sincronización de las cuatro pistas.
+Unity · Test Framework > Pruebas en el editor y durante la partida.
+Unity · Compras > Propiedad de productos y entrega.
+Google · Play Billing > Verificación del pago y compras pendientes.
+Google · Anuncios > Evento de recompensa y anuncios de prueba.
+Apple · App Review > Revisar acceso, privacidad y tienda antes del envío.
+Blender · FBX > Exportación de modelos. Confirmar la versión local.
+Bus Fever Party! > Referencia de lectura rápida de objetivos de transporte.
+Railbound > Referencia de rompecabezas de conexión y recorrido.
+Toca un título para abrir su fuente. Los referentes ayudan a comparar la claridad de las acciones.
+Todos los tableros de este documento tienen un trazado propio.
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 22 / 42
+
+===== PAGINA 23 =====
+RUTA 13 ATLAS / CAPÍTULO 01 / 1 DE 2 ÍNDICE / 02
+01 El primer desvío
+La hermana pide cambiar el camino. Una luz del bus confirma que recibió la señal.
+M
+N001 3 × 5
+1 giro disponible
+TOQUES POR CELDA
+7
+M
+N002 3 × 5
+1 de 5 giros
+TOQUES POR CELDA
+14
+B
+B
+P04 440 mon.
+M
+N003 3 × 5
+1 de 5 giros
+TOQUES POR CELDA
+2
+M
+P04 580 mon.
+N004 3 × 5
+2 de 6 giros
+TOQUES POR CELDA
+5 1
+B
+B
+M
+P04 720 mon.
+N005 3 × 5
+2 de 6 giros
+TOQUES POR CELDA
+11 7
+P04 860 mon.
+M
+N006 3 × 5
+2 de 6 giros
+TOQUES POR CELDA
+8 4
+B
+B
+P04 1.000 mon.
+P04 1.140 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 23 / 42
+
+===== PAGINA 24 =====
+RUTA 13 ATLAS / CAPÍTULO 01 / 2 DE 2 01 El primer desvío
+M
+N007 3 × 5
+3 de 7 giros
+TOQUES POR CELDA
+9 4 7
+ÍNDICE / 02
+M
+N008 3 × 5
+3 de 7 giros
+TOQUES POR CELDA
+9 1 4
+B
+B
+M
+P04 1.280 mon.
+N009 3 × 5
+3 de 7 giros
+TOQUES POR CELDA
+9 10 8
+M
+P04 1.420 mon.
+N010 3 × 5
+4 de 8 giros
+TOQUES POR CELDA
+9 4 5 2
+B
+B
+M
+P04 1.560 mon.
+N011 3 × 5
+4 de 8 giros
+TOQUES POR CELDA
+13 14 11 7
+M
+P04 1.700 mon.
+N012 3 × 5
+4 de 8 giros
+TOQUES POR CELDA
+10 7 4 2
+B
+B
+M
+P04 1.840 mon.
+N013 3 × 5
+7 de 11 giros
+TOQUES POR CELDA
+13 11 8 7×3 4
+1 M
+P04 1.980 mon.
+X01 EXTRA
+9 de 13 giros
+TOQUES POR CELDA
+20 16×2 17 14 13×2 9 2
+B
+B
+P04 2.120 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 24 / 42
+
+===== PAGINA 25 =====
+RUTA 13 ATLAS / CAPÍTULO 02 / 1 DE 2 ÍNDICE / 02
+02 Las curvas del café
+La vía directa termina en tierra. Una postal de la finca indica la carretera alta.
+M
+N014 4 × 5
+4 de 8 giros
+TOQUES POR CELDA
+9 14 19 11
+M
+N015 4 × 5
+5 de 9 giros
+TOQUES POR CELDA
+14 15 11 6×2
+B
+B
+M
+P04 2.260 mon.
+N016 4 × 5
+4 de 8 giros
+TOQUES POR CELDA
+9 5 6 7
+P04 2.300 mon.
+M
+N017 4 × 5
+4 de 8 giros
+TOQUES POR CELDA
+12 19 15 10
+B
+B
+P04 2.440 mon.
+P04 2.420 mon.
+M
+N018 4 × 5
+6 de 10 giros
+TOQUES POR CELDA
+12 13 10 11×2 2
+M
+N019 4 × 5
+5 de 9 giros
+TOQUES POR CELDA
+18 19 15 9 6
+B
+B
+P04 2.460 mon.
+P04 2.540 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 25 / 42
+
+===== PAGINA 26 =====
+RUTA 13 ATLAS / CAPÍTULO 02 / 2 DE 2 02 Las curvas del café
+M
+N020 4 × 5
+7 de 11 giros
+TOQUES POR CELDA
+18 19 14×2 6 2×2
+ÍNDICE / 02
+M
+N021 4 × 5
+7 de 11 giros
+TOQUES POR CELDA
+18 19 15 11 3×3
+B
+B
+M
+P04 2.680 mon.
+N022 4 × 5
+7 de 11 giros
+TOQUES POR CELDA
+15 11 7 5 1×2 2
+M
+P04 2.720 mon.
+N023 4 × 5
+6 de 10 giros
+TOQUES POR CELDA
+12 8 9 5 4 0
+B
+B
+M
+P04 2.860 mon.
+N024 4 × 5
+7 de 11 giros
+TOQUES POR CELDA
+12 8 4×2 5 6 3
+M
+P04 2.940 mon.
+N025 4 × 5
+7 de 11 giros
+TOQUES POR CELDA
+18 19 15 11 10×2 6
+B
+B
+M
+P04 2.820 mon.
+N026 4 × 5
+9 de 13 giros
+TOQUES POR CELDA
+12 8 4 0×3 1 5 6
+M
+1
+P04 2.960 mon.
+X02 EXTRA
+10 de 14 giros
+TOQUES POR CELDA
+21 16 11 1×2 7 12 19
+14 8
+B
+B
+P04 3.100 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 26 / 42
+
+===== PAGINA 27 =====
+RUTA 13 ATLAS / CAPÍTULO 03 / 1 DE 2 ÍNDICE / 02
+03 El puente de madera
+Un puente está caído. Se oye el río bajo el único paso que aguanta el bus.
+M
+N027 4 × 6
+7 de 10 giros
+TOQUES POR CELDA
+21×3 17 16 5 1
+M
+N028 4 × 6
+6 de 9 giros
+TOQUES POR CELDA
+16 8×2 5 0 1
+B
+B
+P04 3.080 mon.
+P04 3.220 mon.
+M
+N029 4 × 6
+5 de 8 giros
+TOQUES POR CELDA
+20 16 13 14 6
+M
+N030 4 × 6
+6 de 9 giros
+TOQUES POR CELDA
+20 17 9×2 10 3
+B
+B
+P04 3.360 mon.
+P04 3.180 mon.
+M
+N031 4 × 6
+8 de 11 giros
+TOQUES POR CELDA
+20 16 12 8 0×3 1
+M
+N032 4 × 6
+8 de 11 giros
+TOQUES POR CELDA
+16×3 17 14 18 19 15
+B
+B
+P04 3.320 mon.
+P04 3.460 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 27 / 42
+
+===== PAGINA 28 =====
+RUTA 13 ATLAS / CAPÍTULO 03 / 2 DE 2 03 El puente de madera
+M
+N033 4 × 6
+8 de 11 giros
+TOQUES POR CELDA
+20 16 12 6 7 3×3
+ÍNDICE / 02
+M
+N034 4 × 6
+6 de 9 giros
+TOQUES POR CELDA
+22 14 11 7 1 2
+B
+B
+M
+P04 3.500 mon.
+N035 4 × 6
+7 de 10 giros
+TOQUES POR CELDA
+22 14 11 7 6 5 1
+M
+P04 3.580 mon.
+N036 4 × 6
+8 de 11 giros
+TOQUES POR CELDA
+22 23 19×2 18 14 6 7
+B
+B
+M
+P04 3.720 mon.
+N037 4 × 6
+9 de 12 giros
+TOQUES POR CELDA
+16 8 4 6 10×3 11 7
+M
+P04 3.760 mon.
+N038 4 × 6
+7 de 10 giros
+TOQUES POR CELDA
+16 13 17 18 19 15 11
+B
+B
+M
+P04 3.740 mon.
+N039 4 × 6
+10 de 13 giros
+TOQUES POR CELDA
+16 17×2 13 12×2 8 9 7
+3
+M
+1
+P04 3.820 mon.
+X03 EXTRA
+11 de 14 giros
+TOQUES POR CELDA
+26 21 22 32 33 29 28×2
+23 13 8
+B
+B
+P04 3.860 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 28 / 42
+
+===== PAGINA 29 =====
+RUTA 13 ATLAS / CAPÍTULO 04 / 1 DE 2 ÍNDICE / 02
+04 La plaza vacía
+La hermana pide recoger al pasajero de la plaza. La parada 1 se enciende al pasar.
+M
+1
+N040 5 × 6
+6 de 9 giros
+TOQUES POR CELDA
+21 20 15 10 12 13
+M
+1
+N041 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+21 20 15 17 12 13×3
+B
+B
+M
+1
+P04 4.000 mon.
+N042 5 × 6
+7 de 10 giros
+TOQUES POR CELDA
+25 21×2 17 23 18 4
+M
+1
+P04 4.140 mon.
+N043 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+26×2 21 16 12 8 9×2
+B
+B
+M
+P04 4.120 mon.
+N044 5 × 6
+9 de 12 giros
+TOQUES POR CELDA
+20 17×2 16 10 1 6×2 7
+M
+P04 4.260 mon.
+N045 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+27×2 28 29 24 19 13 8
+1
+1
+B
+B
+P04 4.240 mon.
+P04 4.280 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 29 / 42
+
+===== PAGINA 30 =====
+RUTA 13 ATLAS / CAPÍTULO 04 / 2 DE 2 04 La plaza vacía
+M
+N046 5 × 6
+9 de 12 giros
+TOQUES POR CELDA
+20 15 16×3 11 10 0 1
+ÍNDICE / 02
+M
+1
+1
+N047 5 × 6
+9 de 12 giros
+TOQUES POR CELDA
+21 16 15 10 12 6 1×3
+B
+B
+1 M
+P04 4.360 mon.
+N048 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+26 20 15 16 11 6 5 2
+M
+P04 4.500 mon.
+N049 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+27 24 19 14 9 8 7 2
+B
+B 1
+M
+1
+P04 4.540 mon.
+N050 5 × 6
+10 de 13 giros
+TOQUES POR CELDA
+16 11 13 18 19 14 9
+7×3
+M
+1
+P04 4.680 mon.
+N051 5 × 6
+8 de 11 giros
+TOQUES POR CELDA
+20 21 16 15 12 7 6 1
+B
+B
+M
+P04 4.600 mon.
+N052 5 × 6
+11 de 14 giros
+TOQUES POR CELDA
+25 20 16 17 18 13×2 14
+7×2 2
+M
+1
+2
+P04 4.640 mon.
+X04 EXTRA
+13 de 16 giros
+TOQUES POR CELDA
+37×2 25 24 18 14 8×2 1
+2 3 16 5
+1
+B
+B
+P04 4.780 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 30 / 42
+
+===== PAGINA 31 =====
+RUTA 13 ATLAS / CAPÍTULO 05 / 1 DE 2 ÍNDICE / 02
+05 Los dos caminos
+Dos líneas se cruzan. En N053, la celda 23 enseña que el bus sigue de frente y no
+puede doblar.
+M
+N053 5 × 7
+7 de 10 giros
+TOQUES POR CELDA
+20 15 21 27 18 13 8
+1 M
+N054 5 × 7
+8 de 11 giros
+TOQUES POR CELDA
+25 21 11 12×2 8 19 14
+1
+B
+B
+1 M
+P04 4.920 mon.
+N055 5 × 7
+7 de 10 giros
+TOQUES POR CELDA
+26 27 22 12 13 14 9
+M
+P04 4.900 mon.
+N056 5 × 7
+8 de 11 giros
+TOQUES POR CELDA
+25 18 14 13 8 9×2 4
+1
+B
+B
+M
+1
+P04 5.040 mon.
+N057 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+33×2 28 29 24×3 23 18
+14 8
+M
+P04 5.180 mon.
+N058 5 × 7
+10 de 13 giros
+TOQUES POR CELDA
+25 15 11 6 5×2 0×2 2 7
+B
+1 B
+P04 5.000 mon.
+P04 5.140 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 31 / 42
+
+===== PAGINA 32 =====
+RUTA 13 ATLAS / CAPÍTULO 05 / 2 DE 2 05 Los dos caminos
+M
+N059 5 × 7
+10 de 13 giros
+TOQUES POR CELDA
+32 27 21 15×2 16 6 1×2
+2
+ÍNDICE / 02
+M
+1
+N060 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+31 26×2 28×2 23×2 22
+17 13 8
+1
+B
+B
+M 1
+P04 5.280 mon.
+N061 5 × 7
+10 de 13 giros
+TOQUES POR CELDA
+20 21 16 12 18 23 24×2
+19 9
+M
+1
+P04 5.320 mon.
+N062 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+32 33 34×2 29 24 19 17
+12×2 14
+B
+B
+M
+P04 5.400 mon.
+N063 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+26 25×3 22 23 18 19 14
+9 4×2
+M
+P04 5.540 mon.
+N064 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+31 32 28 18 19 14 13
+8×3 2×2
+1
+1
+B
+B
+M
+1
+P04 5.580 mon.
+N065 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+27 28 23 18 8×3 7 6 5
+0 2
+M
+2
+P04 5.560 mon.
+X05 EXTRA
+13 de 16 giros
+TOQUES POR CELDA
+43 44 41 35 29 28×2 34
+40 39 33 27 21
+B
+P04 5.640 mon.
+B 1
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 32 / 42
+
+===== PAGINA 33 =====
+RUTA 13 ATLAS / CAPÍTULO 06 / 1 DE 2 06 La señal perdida
+La radio pierde la voz. Cuatro notas bastan para reconocer a la hermana.
+ÍNDICE / 02
+M
+1
+N066 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+20 15 11 12×2 7 8×3 14
+9
+M
+N067 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+32 22 23 19 14 9×3 8×2
+3
+1
+B
+B
+1 M
+P04 5.680 mon.
+N068 5 × 7
+10 de 13 giros
+TOQUES POR CELDA
+28 33 34×2 19 14 9 8
+7×2
+M
+1
+P04 5.820 mon.
+N069 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+32 22 17 16 11×2 8×3 7
+2
+B
+B
+M
+P04 5.860 mon.
+N070 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+26 25×2 15×3 16 17 18
+19 14 9
+M
+1
+P04 5.940 mon.
+N071 5 × 7
+10 de 13 giros
+TOQUES POR CELDA
+31 33 34 29×2 27 22 23
+13 8
+B
+B 1
+P04 5.920 mon.
+P04 5.960 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 33 / 42
+
+===== PAGINA 34 =====
+RUTA 13 ATLAS / CAPÍTULO 06 / 2 DE 2 06 La señal perdida
+M
+N072 5 × 7
+9 de 12 giros
+TOQUES POR CELDA
+31 26 21 15 22 27 28
+24 9
+ÍNDICE / 02
+M
+1
+N073 5 × 7
+11 de 14 giros
+TOQUES POR CELDA
+25 22×2 12 8 13 19×2
+14 9 4
+1
+B
+B
+M
+P04 6.100 mon.
+N074 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+31 26 20 15 16 11 6×3
+7 4 3
+M
+P04 6.180 mon.
+N075 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+27 29 24×3 17 16 15 5
+6 7 3
+1
+B
+B
+1 M
+P04 6.220 mon.
+N076 5 × 7
+12 de 15 giros
+TOQUES POR CELDA
+25 21 23×2 18 19×2 14
+13 7 1 3
+1
+M
+P04 6.360 mon.
+N077 5 × 7
+13 de 16 giros
+TOQUES POR CELDA
+26 15 16 11 6 1×2 7
+12×3 13 8
+B
+M
+1
+P04 6.500 mon.
+N078 5 × 7
+15 de 18 giros
+TOQUES POR CELDA
+30 25 26 16×3 17 18 19
+13 12 11×2 1×2
+1
+B
+2 M
+P04 6.320 mon.
+X06 EXTRA
+15 de 18 giros
+TOQUES POR CELDA
+36 30 25 19 13 7×2 6 1
+2 8 14 16×2 10
+1
+B
+B
+P04 6.460 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 34 / 42
+
+===== PAGINA 35 =====
+RUTA 13 ATLAS / CAPÍTULO 07 / 1 DE 2 ÍNDICE / 02
+07 Luces en la loma
+Un segundo pasajero espera en la loma. Sus faroles señalan el orden de recogida.
+M
+N079 6 × 7
+12 de 14 giros
+TOQUES POR CELDA
+24 25 38×2 39 33 27
+22×3 16 2
+M
+1
+2
+N080 6 × 7
+10 de 12 giros
+TOQUES POR CELDA
+31 25 12 7 8×2 26 28
+22 10
+1
+2
+B
+B
+M
+P04 6.600 mon.
+N081 6 × 7
+11 de 13 giros
+TOQUES POR CELDA
+24 18 19×3 13 8 2 16
+10 5
+M
+P04 6.580 mon.
+N082 6 × 7
+10 de 12 giros
+TOQUES POR CELDA
+24 25 31 32 33×2 22 34
+35 11
+2
+1
+2
+1 B
+B
+2 M
+P04 6.720 mon.
+N083 6 × 7
+13 de 15 giros
+TOQUES POR CELDA
+37 31×3 20 14 7 1 2
+8×2 4 10
+M 2
+P04 6.860 mon.
+N084 6 × 7
+12 de 14 giros
+TOQUES POR CELDA
+38 30 24 18 13×2 8 2
+3×2 9 11
+B 1
+1
+B
+P04 6.900 mon.
+P04 6.820 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 35 / 42
+
+===== PAGINA 36 =====
+RUTA 13 ATLAS / CAPÍTULO 07 / 2 DE 2 07 Luces en la loma
+2 M
+N085 6 × 7
+10 de 12 giros
+TOQUES POR CELDA
+38 32 25 20 14 15 10 9
+8 4
+ÍNDICE / 02
+M
+N086 6 × 7
+11 de 13 giros
+TOQUES POR CELDA
+30 37 39 33 26×2 18 13
+7 1 4
+1
+2
+B
+B 1
+M
+P04 6.960 mon.
+N087 6 × 7
+14 de 16 giros
+TOQUES POR CELDA
+36 30 26×3 25 24 18 12
+6 0×2 1 2
+M
+2
+P04 7.000 mon.
+N088 6 × 7
+15 de 17 giros
+TOQUES POR CELDA
+30 24×2 25 19 20×2 28
+22 16 17×3 9 4
+1
+1 2
+B
+B
+1 2 M
+P04 7.140 mon.
+N089 6 × 7
+12 de 14 giros
+TOQUES POR CELDA
+33 34×2 40 29 23 22 21
+20 14 8 3
+M
+2
+1
+P04 7.220 mon.
+N090 6 × 7
+14 de 16 giros
+TOQUES POR CELDA
+32×3 31 25 24 12 6 0 2
+8 15×2 9
+B
+B
+M
+1
+P04 7.260 mon.
+N091 6 × 7
+16 de 18 giros
+TOQUES POR CELDA
+37 31×2 30 19 26 32
+33×2 27 29×3 23 17 11
+M
+3
+P04 7.240 mon.
+X07 EXTRA
+17 de 19 giros
+TOQUES POR CELDA
+42×3 43 44 45 46 40 41
+26 20 12 11×2 17 10 3
+2
+1
+2
+B
+B
+P04 7.380 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 36 / 42
+
+===== PAGINA 37 =====
+RUTA 13 ATLAS / CAPÍTULO 08 / 1 DE 2 08 La carretera vieja
+Desde la carretera vieja vuelven a verse las ventanas de la terminal.
+ÍNDICE / 02
+M
+2
+N092 6 × 8
+13 de 15 giros
+TOQUES POR CELDA
+43 31 26 32×3 28 27×2
+21 19 13 2
+M
+N093 6 × 8
+12 de 14 giros
+TOQUES POR CELDA
+32 40 34 35 29 23 17
+11 10 4×3
+1
+1
+2
+B
+B
+M
+P04 7.360 mon.
+N094 6 × 8
+12 de 14 giros
+TOQUES POR CELDA
+44 34 22 15 9 8×3 13 7
+2 3
+M
+P04 7.500 mon.
+N095 6 × 8
+10 de 12 giros
+TOQUES POR CELDA
+31 32 38 44 45 39 40
+41 16 10
+2
+1
+B
+2
+1 B
+M
+2
+P04 7.640 mon.
+N096 6 × 8
+12 de 14 giros
+TOQUES POR CELDA
+43 44 45 39×2 40 35 34
+27 28 22 21
+M
+P04 7.680 mon.
+N097 6 × 8
+13 de 15 giros
+TOQUES POR CELDA
+42×2 36 37×2 31 25 26
+27 21 15 9 3
+1
+2
+1
+B
+B
+P04 7.760 mon.
+P04 7.740 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 37 / 42
+
+===== PAGINA 38 =====
+RUTA 13 ATLAS / CAPÍTULO 08 / 2 DE 2 08 La carretera vieja
+M
+N098 6 × 8
+13 de 15 giros
+TOQUES POR CELDA
+36 30 25×2 26 27×2 33
+39 40 22 16 10
+ÍNDICE / 02
+M
+2
+1
+N099 6 × 8
+15 de 17 giros
+TOQUES POR CELDA
+43 32 31×2 26×3 20
+22×2 28 34 17 16 9
+1 2
+B
+2 M
+1
+P04 7.780 mon.
+N100 6 × 8
+14 de 16 giros
+TOQUES POR CELDA
+36 30 18 12 19 25 26
+20×3 21 15 7 2
+B
+M
+1
+P04 7.920 mon.
+N101 6 × 8
+14 de 16 giros
+TOQUES POR CELDA
+37 31 25 19 26 32 41
+34×3 22 16 10 11
+2
+B
+M
+2
+1
+P04 8.000 mon.
+N102 6 × 8
+14 de 16 giros
+TOQUES POR CELDA
+42 36 18 12×2 13 19 25
+32 27 21 10 11×2
+B
+M
+2
+1
+P04 8.040 mon.
+N103 6 × 8
+13 de 15 giros
+TOQUES POR CELDA
+43 37 36 30 31 25 26
+27 28 23 22 21×2
+B
+M
+2
+1
+P04 8.180 mon.
+N104 6 × 8
+17 de 19 giros
+TOQUES POR CELDA
+37 38 26×2 27 28 34×3
+16×2 10 9 14 8 2 3
+B
+M
+2 3
+P04 8.320 mon.
+X08 EXTRA
+19 de 21 giros
+TOQUES POR CELDA
+50 49 42 43 44 38×2 36
+21×2 22 23 24 31 25
+18×3 17
+B
+P04 8.140 mon.
+1
+B
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 38 / 42
+
+===== PAGINA 39 =====
+RUTA 13 ATLAS / CAPÍTULO 09 / 1 DE 2 ÍNDICE / 02
+09 Al otro lado del río
+Hay que salir del río por la vía alta. El bus lleva a todos hacia el último desvío.
+M
+2
+1
+N105 7 × 8
+13 de 15 giros
+TOQUES POR CELDA
+35 28 21 2 3 10 17
+24×3 25 18 11
+M
+N106 7 × 8
+11 de 13 giros
+TOQUES POR CELDA
+42 29 36 43 50 51 54
+47 24 25 4
+2
+B
+B 1
+M
+P04 8.280 mon.
+N107 7 × 8
+14 de 16 giros
+TOQUES POR CELDA
+42 36 43 37 38 45×2 46
+47×3 39 18 11
+M
+2
+P04 8.420 mon.
+N108 7 × 8
+12 de 14 giros
+TOQUES POR CELDA
+44 37×2 29 30 31 45 46
+47 40 19 12
+2
+1
+1 B
+B
+2 M
+P04 8.400 mon.
+N109 7 × 8
+15 de 17 giros
+TOQUES POR CELDA
+42 28 29 30 23 16 8×2
+15×2 7 0×2 3 11
+M
+2
+1
+P04 8.540 mon.
+N110 7 × 8
+15 de 17 giros
+TOQUES POR CELDA
+51 52 53 46×3 45 38 25
+18 11 4 5×2 13
+1
+B
+B
+P04 8.680 mon.
+P04 8.560 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 39 / 42
+
+===== PAGINA 40 =====
+RUTA 13 ATLAS / CAPÍTULO 09 / 2 DE 2 09 Al otro lado del río
+M
+N111 7 × 8
+16 de 18 giros
+TOQUES POR CELDA
+50 43 36×3 30 31 24 10
+11 18 19×3 27 6
+ÍNDICE / 02
+M
+2
+1
+2
+N112 7 × 8
+16 de 18 giros
+TOQUES POR CELDA
+52 53 54 55×3 48×3 47
+40 26 13 12 3 4
+1
+B
+B
+M
+2 1
+P04 8.640 mon.
+N113 7 × 8
+16 de 18 giros
+TOQUES POR CELDA
+42 43 44 38 37×2 36
+22×3 23 25 18 11 12 13
+M
+2
+P04 8.780 mon.
+N114 7 × 8
+16 de 18 giros
+TOQUES POR CELDA
+50 43 35 30 22×3 15 8
+7 0×2 1 2 4 5
+1
+B
+B
+M
+P04 8.820 mon.
+N115 7 × 8
+17 de 19 giros
+TOQUES POR CELDA
+51 44 38×2 31 32×2 39
+40 47×3 48 34 27 20 13
+M
+2
+P04 8.960 mon.
+N116 7 × 8
+15 de 17 giros
+TOQUES POR CELDA
+50 51 45 46×2 53 48×2
+34 27 26 25 19 20 13
+2
+B 1
+B 1
+2 M
+P04 9.040 mon.
+N117 7 × 8
+19 de 21 giros
+TOQUES POR CELDA
+52×2 45 40 41×2 34
+33×3 26 19 20 13 11 10
+9×2 3
+M
+2
+3
+P04 9.080 mon.
+X09 EXTRA
+17 de 19 giros
+TOQUES POR CELDA
+59 52 38 37 30 32 40
+41 34 33×2 26 25 24 17
+10 4
+1
+B
+P04 9.060 mon.
+B 1
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 40 / 42
+
+===== PAGINA 41 =====
+RUTA 13 ATLAS / CAPÍTULO 10 / 1 DE 2 ÍNDICE / 02
+10 El último viaje
+La hermana anuncia tres paradas. La última luz que queda encendida es la de casa.
+M
+3
+N118 7 × 9
+13 de 15 giros
+TOQUES POR CELDA
+50 43 36 38 46 53 54
+47 33 32×2 25 11
+M
+N119 7 × 9
+14 de 16 giros
+TOQUES POR CELDA
+50 38 40 41 34 33 32
+31 26×3 19 11 5
+1 2
+2 3
+1
+B
+B
+2 3 M
+P04 9.200 mon.
+N120 7 × 9
+13 de 15 giros
+TOQUES POR CELDA
+57 59 52 45 39 40 41×2
+34 33 25 20 12
+M
+P04 9.180 mon.
+N121 7 × 9
+13 de 15 giros
+TOQUES POR CELDA
+57 58 50 43 30 31 32
+25 18×2 10 12 5
+3
+2
+1
+B 1
+B
+1 2 M
+3
+P04 9.320 mon.
+N122 7 × 9
+16 de 18 giros
+TOQUES POR CELDA
+56 42 28 21 14 15 8×3
+9 3 5 19 20×2 13
+M
+P04 9.460 mon.
+N123 7 × 9
+16 de 18 giros
+TOQUES POR CELDA
+57 59 60 61 62 55 41×3
+40 25 32×2 31 17 18
+3
+1 2
+B
+B
+P04 9.500 mon.
+P04 9.580 mon.
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+01 02 03 04 05 06 07 08 09 10
+< ANTERIOR SIGUIENTE >
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 41 / 42
+
+===== PAGINA 42 =====
+RUTA 13 ATLAS / CAPÍTULO 10 / 2 DE 2 10 El último viaje
+M
+N124 7 × 9
+15 de 17 giros
+TOQUES POR CELDA
+57 58 60 62 54×3 48 41
+34 20 13 5 4 10
+ÍNDICE / 02
+3 M
+3
+2
+2
+N125 7 × 9
+16 de 18 giros
+TOQUES POR CELDA
+28 22 15 8×2 2 9 10 3
+4 11 18 25×3 26
+1
+B
+1
+B
+3 M
+P04 9.560 mon.
+N126 7 × 9
+16 de 18 giros
+TOQUES POR CELDA
+50 58×3 59 61 62 53 45
+22 15 8 1 2 4 5
+M
+3
+2
+1
+P04 9.600 mon.
+N127 7 × 9
+15 de 17 giros
+TOQUES POR CELDA
+49 50 51 37 30 23 17
+18 26 27×2 20 11 10 3
+1 2
+B
+M 3
+2
+P04 9.740 mon.
+N128 7 × 9
+16 de 18 giros
+TOQUES POR CELDA
+42 35 28 21 22 10 11
+12 19 26 27×2 20 6×2 5
+B
+M 3 2
+P04 9.820 mon.
+N129 7 × 9
+18 de 20 giros
+TOQUES POR CELDA
+57 56×3 42 35×2 36 30
+23 16 17 24 25 26 19×2
+4
+1
+B
+1
+M
+3
+P04 9.860 mon.
+N130 7 × 9
+20 de 22 giros
+TOQUES POR CELDA
+35 36×3 29×3 30 31×2
+38 45 52 53 54 55 41
+34 27 13
+B
+M
+3
+2
+1
+P04 10.000 mon.
+X10 EXTRA
+22 de 24 giros
+TOQUES POR CELDA
+49 28 14 7 0 1 8 9 2 3
+4 11 12×3 26×2 27 20
+6×3
+2
+1
+B
+B
+P04 9.820 mon.
+Premio / Postal
+B indica el bus y M la meta. El borde amarillo señala las piezas móviles. Numera por filas desde 0, arriba a la
+izquierda. El signo × indica cuántas veces tocar. P04 muestra el saldo del perfil medio.
+< ANTERIOR 01 02 03 04 05 06 07 08 09 10
+EL ÚLTIMO VIAJE / DISEÑO Y PRODUCCIÓN 42 / 42

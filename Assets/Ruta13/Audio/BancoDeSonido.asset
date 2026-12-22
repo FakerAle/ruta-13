@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a90029a68c49b496eaf185bf2245856d, type: 3}
+  m_Name: BancoDeSonido
+  m_EditorClassIdentifier: Ruta13.Sonido::Ruta13.Sonido.BancoDeSonido
+  cuerdas: {fileID: 8300000, guid: 2598504d6378d4698ae257a20ee9e81a, type: 3}
+  pulso: {fileID: 8300000, guid: f1ac5ae2f881c4fa183f6adfc0d1a8ec, type: 3}
+  llamada: {fileID: 8300000, guid: 007ed3ea2f27d439786ee2ce3e7d7f57, type: 3}
+  tension: {fileID: 8300000, guid: 2ffb53fa890ee460a87f1da05d9ceeb9, type: 3}
+  cuerdasCosta: {fileID: 8300000, guid: 1e7ac439e3c1e4b44a7ba71110ca92a4, type: 3}
+  pulsoCosta: {fileID: 8300000, guid: 8219e68603cf9404a87ab8ba954c549c, type: 3}
+  llamadaCosta: {fileID: 8300000, guid: 3e676fe8d187c45aabe6f97bb72b2754, type: 3}
+  cuerdasParamo: {fileID: 8300000, guid: 69d92d2697e164efe92e48f45f643298, type: 3}
+  pulsoParamo: {fileID: 8300000, guid: 4a5254f81211d4724a7109c73849c893, type: 3}
+  llamadaParamo: {fileID: 8300000, guid: f1a985971475a4cb7bf8fd9bf8429c48, type: 3}
+  cuerdasDesierto: {fileID: 8300000, guid: 23abc6ade15674a969ed7d767471eeb4, type: 3}
+  pulsoDesierto: {fileID: 8300000, guid: 45eab4d1e6b5643209338b78367d119d, type: 3}
+  llamadaDesierto: {fileID: 8300000, guid: 0189f29c8c1bf43838c3502759307e8a, type: 3}
+  cuerdasCurva: {fileID: 8300000, guid: ecc3b57c6791b45bbae44b51d5fa92cd, type: 3}
+  pulsoCurva: {fileID: 8300000, guid: 45f2de23540234ee6a77a03d037816b7, type: 3}
+  llamadaCurva: {fileID: 8300000, guid: 12ddef0b9feda4a8594262df56602a44, type: 3}
+  tensionCurva: {fileID: 8300000, guid: dd15497039fa147a9b657025f0c17eac, type: 3}
+  cuerdasFuturo: {fileID: 8300000, guid: 76ddd151c81f94b6cbfa5772d145e2fb, type: 3}
+  pulsoFuturo: {fileID: 8300000, guid: 5e584bf26d0134966bb64a62019cb7bc, type: 3}
+  llamadaFuturo: {fileID: 8300000, guid: 8051cd33a92564be09b823bbe9797ea3, type: 3}
+  giro: {fileID: 8300000, guid: 13bbe85fe1b7a49dca148c54c3db46f3, type: 3}
+  conexion: {fileID: 8300000, guid: e45f3cc40c28942478d835d1230c79ef, type: 3}
+  tope: {fileID: 8300000, guid: b668a6c8293e64271ad60537a17707a6, type: 3}
+  parada: {fileID: 8300000, guid: 7b8807f5e67804b08a8d0a9c9148a1a2, type: 3}
+  radio: {fileID: 8300000, guid: c07156b835600466fbcd4ef81a70ed97, type: 3}
+  llegada: {fileID: 8300000, guid: a37e46010cc9d463e968d67e5e372ca2, type: 3}
+  suben1: {fileID: 8300000, guid: d63951dd1ad1e478bb888be6d2ac3ce7, type: 3}
+  suben2: {fileID: 8300000, guid: 3c48f24d47de441ada9035d4b31b3519, type: 3}
+  suben3: {fileID: 8300000, guid: d33295d66ad1a466eae115d181003841, type: 3}
+  cadena: {fileID: 8300000, guid: ddd6737e80c964336af39df4c58b3539, type: 3}
+  desliza: {fileID: 8300000, guid: 30a38677a2f0c4b34a5809d66aaabe7b, type: 3}
+  agrieta: {fileID: 8300000, guid: 79f55482a686449eb9ca1d866dbf7d66, type: 3}
+  rompe: {fileID: 8300000, guid: 61434883151ac494ca646fa773e6e9d5, type: 3}
+  hoja: {fileID: 8300000, guid: 50897239e5cc0445198d153340572d44, type: 3}
+  nota: {fileID: 8300000, guid: 5da4dc901fe0045ddb2a8c16057a289c, type: 3}
+  talanquera: {fileID: 8300000, guid: f94b45ebff9564fcc89d0add5dab8728, type: 3}
+  casete: {fileID: 8300000, guid: a37fe824228ac47eea67a4b6df4b570c, type: 3}
+  pierde: {fileID: 8300000, guid: f5fa191e8af5648a2aa411dc3a4f959c, type: 3}
+  hoyo: {fileID: 8300000, guid: a2e2b9bd2ca3440d28c7a95f5783c97e, type: 3}
+  lluvia: {fileID: 8300000, guid: 8a08b0a477f444ddca05e63170d3e84a, type: 3}
+  motor: {fileID: 8300000, guid: 0847d2c88e48344ab8ccb2c42803fa33, type: 3}
+  rio: {fileID: 8300000, guid: dc987d4f61ddb4bc9aca0e97d7b46e5e, type: 3}
+  mar: {fileID: 8300000, guid: e5bbb4101fa5c490db902dd58e2918ac, type: 3}
+  viento: {fileID: 8300000, guid: e3d7244066c51426eb7186df7c9feace, type: 3}
+  cinta: {fileID: 8300000, guid: 56817f1e472d14fddb3eb500e3db9db3, type: 3}
+  grillos: {fileID: 8300000, guid: 736f235b737d94a50b38d1b6023a6208, type: 3}
+  clic: {fileID: 8300000, guid: a405ef01137d042938929054fcd17b82, type: 3}
+  monedas: {fileID: 8300000, guid: f3d6e2a176cb4487291a5431895ff1a9, type: 3}
+  panel: {fileID: 8300000, guid: 2b77a6a6df5f142adbb14be4bfa2429a, type: 3}
+  desbloqueo: {fileID: 8300000, guid: b4ee01bddd992413280bbe074e183d54, type: 3}
+  compra: {fileID: 8300000, guid: 35ee68767137842d09cc94225be2f995, type: 3}
+  error: {fileID: 8300000, guid: 582ef450e291f45d0b501a5e09408689, type: 3}
+  perilla: {fileID: 8300000, guid: ec999723b7cb44f8688643bc01a0dc62, type: 3}
+  bocina: {fileID: 8300000, guid: 2e55becfa7eba4d4898df2db45c62cf6, type: 3}
+  puerta: {fileID: 8300000, guid: 66c4e94dc263a41ea9ff3798837c5ea8, type: 3}

@@ -1,0 +1,106 @@
+# «La curva 32», segunda parte (T101–T150): «De vuelta». Otra vibra: ya se dijeron los trece nombres y nadie tiene miedo. Empieza a amanecer.
+# Los del nocturno llegaron al pueblo, pero cada uno quiere pasar por su casa. Casimiro los lleva puerta por puerta y cada uno escribe, en las
+# cincuenta hojas que habían quedado en blanco, lo que encuentra. La hermana ya los oye. El último puesto es el de papá.
+# Casas: Eusebio T106, las mellizas T110, Marlén T118, Rosalba T120, Olmedo T123, Críspulo T126, Benilda T129, Arcadio T134, Plutarco T136,
+# Jairo T140, Casimiro T143 y Rubén T150 (Radio.HojaDeLaCasa).
+curva.11: Hojas en blanco | Al cuaderno le quedaban cincuenta hojas en blanco. Ya no.
+curva.12: La caja | Una novia, una costurera y un vestido que esperó treinta años.
+curva.13: El mapa bien puesto | El pueblo volvió al mapa. Está en lápiz, pero está.
+curva.14: Donde siempre | Una llave, tres golpes en la puerta y una luz azul.
+curva.15: El puesto de la puerta | Ya se bajaron todos. Falta uno, y ese vive cerca.
+@T101 entrada «De vuelta»
+tu: El cuaderno tiene cincuenta hojas más. Estaban en blanco.
+voz: Perdone, terminal. Es que se nos olvidó algo.
+tu: ¿No habían llegado ya?
+voz: Llegamos al pueblo. Pero uno no llega de verdad hasta que no pasa por la casa.
+tu: ¿Cuál casa?
+voz: Cada uno tiene la suya. ¿Nos dicta la ruta?
+@T111 entrada «Yo también los oigo»
+hermana: ¿Con quién hablas?
+tu: ¿Los oyes?
+hermana: Oigo a una señora peleando con una caja. ¿Desde cuándo están ahí?
+tu: Desde hace ciento diez curvas.
+hermana: ¿Y no me dijiste nada?
+voz: Buenas noches, señorita. Qué linda le queda la ruana.
+@T121 entrada «Clase de geografía»
+voz: Terminal, ¿tienen mapa ahí?
+tu: El de papá.
+voz: Ábralo. ¿Qué hay después de la curva treinta y una?
+tu: Había una mancha… Ya no. Hay una torre y una calle.
+voz: Santa Elvira, ciento cuatro personas. Sosténgalo derecho, que se riegan.
+@T131 entrada «Ya no llueve»
+tu: ¿Todavía llueve allá?
+voz: Paró cuando se bajó la partera. Dijo «ya estuvo bueno» y paró.
+hermana: ¿Cuántos quedan?
+voz: Tres y yo. El de la ventana dice que no tiene sueño. Está cabeceando.
+tu: No lo deje dormir todavía. Le falta poquito.
+@T141 entrada «Casimiro»
+voz: Terminal, aquí Casimiro. Nunca me había presentado.
+tu: Mucho gusto.
+voz: Su papá era buen ayudante. Cobraba bien y se reía duro.
+hermana: ¿Él va ahí?
+voz: Va arreglando la antena. Ya le dije que está buena.
+tu: ¿Nos oye?
+voz: Desde siempre.
+@T150 llegada «El último puesto»
+canal: Un motor viejo para frente a la terminal. Esta vez sí se ven las luces.
+hermana: Es él. Está en la ventana.
+tu: No se baja.
+voz: Dice que con verlos tiene.
+canal: Alguien silba cuatro notas. Desde la terminal le contestan.
+hermana: ¿Qué más dijo?
+voz: Que se acuesten ya. Que mañana hay que madrugar.
+canal: Dos pitos. Amanece.
+hoja.101: Esta hoja estaba en blanco. Perdone la letra: hace rato no escribíamos. Somos los del nocturno.
+hoja.102: El pueblo está bonito, quietico, con la torre puesta. Pero a cada uno le falta pasar por su puerta.
+hoja.103: Quedamos así: Casimiro nos lleva casa por casa y cada uno escribe su hoja antes de bajarse.
+hoja.104: Empieza el gallo, que no sabe escribir. Esta mancha es la pata.
+hoja.105: Eusebio. Mi casa ya no está, pero el palo de guayabas sí. El gallo se subió como si fuera ayer.
+hoja.106: Le dije al gallo: «Ahora sí». Y cantó. Eran las cinco en punto. Por fin le atinó a la hora.
+hoja.107: Tránsito. En nuestra casa viven ahora dos niñas. Se estaban peleando por la ventana.
+hoja.108: Visitación. Las niñas nos vieron y no se asustaron. Una dijo: «Mira, ellas también son dos».
+hoja.109: Tránsito otra vez. Les dejamos la pelea a ellas. La nuestra ya se acabó. Gané yo.
+hoja.110: Visitación otra vez. Mentira.
+hoja.111: Rosalba. Llevé esta caja en las rodillas toda la noche. Pesa lo que pesa una promesa.
+hoja.112: Marlén. Me dijeron que no mirara. Miré. Es mi vestido. Estuvo treinta años dos sillas más adelante.
+hoja.113: Rosalba. Le quedó perfecto. A una no se le olvidan las medidas.
+hoja.114: Marlén. En la iglesia había una señora barriendo. Me vio entrar de blanco y dejó quieta la escoba.
+hoja.115: Él sí vino esa mañana. Esperó hasta que se apagaron las velas. Lo dejó rayado en la banca, con la llave.
+hoja.116: Le contesté debajo, con la horquilla del pelo: «Había derrumbe. Ya voy».
+hoja.117: Rosalba. La acompañé hasta la puerta de él. Había luz en la cocina. Un señor canoso servía dos tazas.
+hoja.118: No me quedé a mirar. Hay cosas que se cosen por dentro.
+hoja.119: La señora de la iglesia encontró un alfiler en el piso y lo guardó. No supo por qué. Yo sí.
+hoja.120: En mi taller hay otra máquina y otra mujer trasnochada. Le enhebré la aguja. Ni cuenta se dio. Rosalba.
+hoja.121: Olmedo, profesor. La escuela sigue en pie. Entré por la ventana del salón, como hacían mis alumnos.
+hoja.122: En la pared hay un mapa. Faltaba el pueblo. Lo puse en lápiz, por si algún colega lo quiere discutir.
+hoja.123: Esta mañana un niño lo vio y lo repasó con tinta. Le pongo un cinco.
+hoja.124: Críspulo. Toqué las cuatro notas en la plaza. Una señora cerró los ojos y dijo: «Ese era mi papá».
+hoja.125: Se las toqué otra vez, más despacio. Ella puso la mano en el acordeón. No dijimos nada. Ya estaba dicho.
+hoja.126: Le dejé el acordeón recostado en la puerta. Una canción no es del que se la sabe. Es del que la sigue.
+hoja.127: Benilda, partera. Fui a ver mi casa y al lado estaban de parto, y sin quién ayudara. Qué puntería la mía.
+hoja.128: Dicen que las ayudó una señora de trenza que después nadie encontró. Nació a las cuatro. Tres kilos doscientos.
+hoja.129: Le pusieron Benilda. Yo no dije nada, se los juro.
+hoja.130: Donde estaba la curva treinta y dos ahora hay matas de mora. La gente para a cogerlas. Casimiro.
+hoja.131: Arcadio. Mi mamá ya no está. En la puerta sigue un papel: «Arcadio, la llave está donde siempre».
+hoja.132: La llave estaba donde siempre.
+hoja.133: Adentro estaba la mesa puesta, tapada con un mantel. Me senté y leí su carta una última vez. Ya podía.
+hoja.134: Cerré, dejé la llave donde siempre y quité el papel. Soldado Arcadio, de permiso para siempre.
+hoja.135: Plutarco, cartero. Mi saca quedó en el otro bus. No me afana: esas cartas están en buenas manos.
+hoja.136: Toqué en todas las puertas del pueblo, una sola vez. No llevaba carta. Era para decir que ya llegamos.
+hoja.137: Jairo. Esta es la letra mía. Casimiro me prestó el lápiz. Ya se ve la luz azul.
+hoja.138: Me dicen que duerma un ratico. No. Si me duermo se me pasa la casa.
+hoja.139: Es igualita a como la dibujé. Mi mamá está en la puerta. Se quedó dormida esperándome.
+hoja.140: Le puse la cobija y soplé el farol. Le dije pasito: «Mami, ya llegué. Siga durmiendo».
+hoja.141: Casimiro. Ya se bajaron todos. Queda mucha carretera y poquita gente. Así era que me gustaba manejar.
+hoja.142: Veinte años sin un rayón y una sola noche mala. Me la cobraron cara. Ya quedamos a paz y salvo.
+hoja.143: Nadie se pasó de su parada. Eso es todo lo que un chofer puede pedir.
+hoja.144: Le dije al muchacho: «Rubén, sigues tú». Se hizo el bobo y se puso a arreglar la antena.
+hoja.145: Le dije: «Esa antena está buena. Lleva treinta años buena».
+hoja.146: Rubén. Dije «ya vuelvo» y me bajé en la curva treinta y una. Me demoré un poquito.
+hoja.147: Me senté en mi puesto, al lado de la puerta. Nadie lo había tocado. La ruana huele a la casa.
+hoja.148: Casimiro me preguntó a dónde. Le dije: a una terminal. Hay alguien que nunca se duerme primero.
+hoja.149: No voy a entrar. Con ver la luz tengo. Qué bien se ve ese letrero desde la carretera.
+hoja.150: Muchachos: los trece llegamos. Ya pueden apagar el radio. O no. Rubén, su papá.
+postal.vuelta: Cada uno en su casa | Se bajaron todos. Nadie se pasó de su parada.
+terror.objetivo.vuelta: Lleva a cada uno a su casa.
+terror.en_casa: En su casa: {0} de 13

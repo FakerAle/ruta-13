@@ -1,0 +1,58 @@
+{
+  "inicio": 300,
+  "kit": [3, 3, 3],
+  "premio": 140,
+  "premio_terror": 200,
+  "premio_futuro": 160,
+  "cambio_nombre": 1000,
+  "costes": [100, 60, 100],
+  "deshacer_por_nivel": 3,
+  "energia": {"tope": 30, "jugar": 5, "ganar": 5, "minutos": 3, "video": 15, "videos_al_dia": 3, "compra": 15, "monedas": 300},
+  "videos": {"monedas": 300, "al_dia": 3, "bus_cada": 25, "sin_bus": 2000},
+  "regalo": {"minutos": 10, "monedas": 1000},
+  "paquete_monedas": [
+    ["oro5500", 5500, 4900],
+    ["oro13000", 13000, 9900],
+    ["oro30000", 30000, 19900]
+  ],
+  "retirados": [
+    ["monedas900", 5500],
+    ["monedas2000", 13000],
+    ["monedas4500", 30000]
+  ],
+  "morral": {"ayudas": [10, 30, 30]},
+  "mejoras": {"COP": 4900, "veces": 15, "monedas": 15000, "tope": 50, "giros": 2, "pistas": 2, "deshacer": 2, "repetir": 2},
+  "videos_libres": {"COP": 4900, "veces": 15, "giros": 2},
+  "peajes": [
+    [2, 0],
+    [3, 4900],
+    [4, 4900]
+  ],
+  "catalogo": [
+    ["Ruta 13", "base", 0],
+    ["Brisa", "nivel", 13],
+    ["Mirador", "monedas", 1800],
+    ["Lucero", "monedas", 2800],
+    ["Manigua", "monedas", 3500],
+    ["Niebla", "monedas", 4200],
+    ["Paletero", "monedas", 5000],
+    ["Carnaval", "monedas", 6000],
+    ["Trasnocho", "monedas", 7500],
+    ["Greca", "monedas", 9000],
+    ["Batiscafo", "monedas", 10500],
+    ["Rugido", "monedas", 12000],
+    ["Espanto", "terror", 50],
+    ["Tuerca", "futuro", 50],
+    ["Candela", "elementos", 0],
+    ["Aguacero", "elementos", 0],
+    ["Centella", "elementos", 0],
+    ["Chiva Cafetera", "COP", 9900],
+    ["Órbita 13", "COP", 14900]
+  ],
+  "elementos": {"COP": 19900},
+  "oferta": {
+    "nombre": "Dúo de carretera",
+    "COP": 19900,
+    "incluye": ["Chiva Cafetera", "Órbita 13"]
+  }
+}

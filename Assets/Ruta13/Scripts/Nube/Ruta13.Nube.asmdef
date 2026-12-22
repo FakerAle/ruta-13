@@ -1,0 +1,17 @@
+{
+    "name": "Ruta13.Nube",
+    "rootNamespace": "Ruta13.Nube",
+    "references": [
+        "Ruta13.Nucleo",
+        "Ruta13.Servicios",
+        "Unity.Services.Core",
+        "Unity.Services.Authentication",
+        "Unity.Services.Authentication.PlayerAccounts",
+        "Unity.Services.CloudSave",
+        "Unity.Services.Leaderboards",
+        "Unity.LevelPlay",
+        "Unity.Purchasing",
+        "Unity.Purchasing.Stores"
+    ],
+    "autoReferenced": true
+}

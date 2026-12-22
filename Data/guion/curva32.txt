@@ -1,0 +1,193 @@
+# «La curva 32» (T001–T100). Modo de terror: se abre al ganar N030, donde la hermana cuenta una curva de más.
+# Qué se busca: los trece nombres. Hace más de treinta años el nocturno entró a la carretera vieja con doce personas a bordo y no salió. Cada
+# octubre vuelve a pasar. Solo puede llegar cuando alguien diga por radio los nombres de todos. El cuaderno con la lista fue arrancado hoja por
+# hoja y el viento lo dejó en la carretera: una hoja por nivel. Quien escribe es el ayudante del nocturno, que se bajó en la curva 31 a enderezar
+# la antena. Es papá. Su nombre es el que falta. Por eso silbaba: las cuatro notas eran para que el nocturno encontrara el camino.
+# Tono: quieto, frío, hermoso. Nada de sangre ni sustos gritados. Lo que asusta es lo que se entiende tarde.
+# Los doce: Casimiro (chofer), Rosalba (costurera), Eusebio (y su gallo), Tránsito y Visitación (mellizas), Olmedo (profesor), Críspulo (músico),
+# Benilda (partera), Arcadio (soldado que volvía), Marlén (novia), Jairo (niño), Plutarco (cartero). El trece: Rubén.
+curva.1: La que sobra | Son treinta y una. Alguien contó treinta y dos.
+curva.2: El nocturno | Un bus sin letrero con las luces prendidas.
+curva.3: Octubre | Esa noche llovió como si alguien hubiera dejado abierto.
+curva.4: La voz | Contesta bajito. Contesta bien.
+curva.5: El pueblo borrado | Está en las cartas. No está en los mapas.
+curva.6: Los que esperan | Hay faroles que no son para alumbrar.
+curva.7: Contar al revés | Para salir de aquí hay que contar hacia atrás.
+curva.8: El renglón en blanco | La lista tiene trece renglones y doce nombres.
+curva.9: Cuatro notas | Alguien silbaba todas las noches. Ahora se sabe a quién.
+curva.10: Treinta y una | Dilos en voz alta. Despacio. Todos.
+@T001 entrada «Canal trece»
+voz: ¿Terminal?
+tu: Aquí terminal. ¿Quién habla?
+voz: El nocturno. Seguimos en la curva. ¿Falta mucho?
+tu: A esta hora no hay ningún nocturno.
+voz: Eso mismo dijeron anoche.
+@T011 entrada «Puestos ocupados»
+voz: ¿Nos ve? Tenemos las luces prendidas.
+tu: Veo un bus en el mapa. No tiene número.
+voz: Se le cayó. Íbamos despacio, de verdad.
+tu: ¿Cuántos van?
+voz: Ayúdenos a contar.
+@T021 entrada «Llueve»
+tu: Aquí no está lloviendo.
+voz: Aquí sí. Desde esa noche.
+tu: ¿Cuál noche?
+voz: Esta.
+@T031 entrada «Tu hermana no la oye»
+tu: ¿Tú oyes a alguien más en el canal?
+hermana: No. Solo a ti. ¿Por qué?
+voz: Ella no puede. Ella va en el otro.
+tu: …Por nada. Sigan.
+@T041 entrada «Santa Elvira»
+voz: ¿Ya se ve el pueblo? Debería verse la torre.
+tu: En el mapa no hay ningún pueblo.
+voz: ¿Y en el de antes?
+tu: En el de antes hay una mancha. Alguien lo borró con el dedo.
+@T051 entrada «El farol azul»
+voz: Hay una luz azul. Siempre hay una luz azul.
+tu: Es una casa, en la loma.
+voz: Es mi mamá.
+tu: ¿Quién habla? ¿Quién eres tú?
+voz: Yo soy el de la ventana.
+@T061 entrada «Al revés»
+tu: Les voy a dictar la salida. Curva treinta y dos.
+voz: Treinta y dos.
+tu: Treinta y una.
+voz: …Treinta y dos.
+tu: No. Treinta y una.
+voz: Es que aquí se acaba. Aquí siempre se acaba.
+@T071 entrada «Falta uno»
+tu: Tengo doce nombres.
+voz: Somos trece puestos.
+tu: El último renglón está en blanco.
+voz: Ese puesto lo venimos cuidando. Tiene la ruana encima.
+@T081 entrada «La ruana»
+tu: ¿De qué color es la ruana?
+voz: Gris. Con una quemadita en la punta.
+tu: Esa ruana… la tiene puesta mi hermana.
+voz: Entonces sí se bajó. Qué bueno. Qué bueno que se bajó.
+@T091 entrada «Antes de que aclare»
+efrain: Oí el canal. Yo también lo oigo. Todos los octubres.
+tu: ¿Usted sabía?
+efrain: Él me hizo prometer que no dijera. Y que si un día alguien los encontraba, lo ayudara a decirlo en voz alta.
+tu: Faltan diez hojas.
+efrain: Entonces siga. Yo aquí le sostengo el radio.
+@T100 llegada «Los trece»
+tu: Casimiro. Rosalba. Eusebio. Tránsito. Visitación. Olmedo.
+tu: Críspulo. Benilda. Arcadio. Marlén. Jairo. Plutarco.
+voz: Faltó uno.
+tu: Rubén. Se llamaba Rubén. Era mi papá.
+voz: Completo.
+canal: Un motor viejo pasa despacio frente a la terminal. Pita dos veces. No se ve nada.
+voz: Gracias, terminal. Ya se ve el pueblo.
+hermana: Oye, volví a contar las curvas. Son treinta y una.
+# ---- Las hojas (T001–T100): letra de papá, de joven ----
+hoja.1: Si alguien encuentra este cuaderno: no lo lea de noche. Y si ya es de noche, no pare.
+hoja.2: Son treinta y una curvas. Las conté de ida y de vuelta. Escríbalo en alguna parte, porque después va a dudar.
+hoja.3: La treinta y dos se parece a las otras. Tiene el mismo barranco, la misma piedra. Lo que no tiene es grillos.
+hoja.4: Si se callan los grillos, apague las luces y silbe.
+hoja.5: No sé si sirve silbar. Es lo único que se me ha ocurrido.
+hoja.6: No recoja a nadie en esa curva. Pero si le levantan la mano, salude.
+hoja.7: Anoche vi las luces abajo, donde no hay carretera. Iban despacio. Como buscando una dirección.
+hoja.8: Le conté a Efraín. No dijo que yo estaba loco. Eso fue lo peor.
+hoja.9: Empiezo por el principio, para que esto se entienda. Yo era el ayudante del nocturno.
+hoja.10: Y esta es la lista. La voy a escribir completa, un nombre por vez, porque me tiembla la mano.
+hoja.11: Uno. Casimiro, el chofer. Veinte años sin un rayón. Decía que la carretera lo conocía.
+hoja.12: El nocturno salía a las once. Esa noche salió a las once y diez porque Casimiro se devolvió por las gafas.
+hoja.13: Dos. Rosalba. Costurera. Llevaba un vestido ajeno en una caja y no dejó que nadie se la cargara.
+hoja.14: Le dije que la caja cabía arriba. Me dijo: «Joven, aquí adentro va una novia».
+hoja.15: Tres. Eusebio, con su gallo. El gallo pagó medio pasaje. Le puse silla junto a la ventana.
+hoja.16: El gallo cantó a las once y veinte. Todos nos reímos. Nadie miró el reloj.
+hoja.17: Cuatro y cinco. Tránsito y Visitación. Mellizas. Se sentaron separadas para poder pelear de lejos.
+hoja.18: Pasé cobrando. Las mellizas me pagaron la una el pasaje de la otra. Por molestar.
+hoja.19: Trece puestos tenía el nocturno. El número trece era el mío, al lado de la puerta.
+hoja.20: Dejé la ruana encima para que nadie se sentara. Dije: «Ya vuelvo».
+hoja.21: Llovía desde el martes. La montaña sonaba por dentro, como cuando uno tiene hambre.
+hoja.22: Seis. El profesor Olmedo. Iba a Santa Elvira a dictar una clase de geografía. Llevaba un mapa enrollado.
+hoja.23: Me pidió que le pusiera cuidado al mapa. Dijo: «Es el único donde el pueblo quedó bien puesto».
+hoja.24: Siete. Críspulo. Músico. Subió con el acordeón en el pecho, como quien carga a un niño dormido.
+hoja.25: Tocó una cosa corta, de cuatro notas. «Es para que el chofer no se duerma», dijo.
+hoja.26: Me la enseñó. Es fácil. Se silba en la última curva, antes de llegar a casa.
+hoja.27: Ocho. Doña Benilda. Partera. Había recibido a medio bus. Nos llamaba a todos por el peso.
+hoja.28: A las once y cuarenta se fue la señal del radio. La antena se había doblado con el agua.
+hoja.29: Casimiro paró en la curva treinta y una. «Rubén, bájate y la enderezas. Yo te espero más adelantico».
+hoja.30: Me bajé. Es lo único que hice esa noche. Bajarme.
+hoja.31: Desde arriba del techo del paradero se veía todo el bus, prendido. Parecía una casa.
+hoja.32: Nueve. Arcadio. Soldado. Volvía después de dos años. Tenía una carta de su mamá tan doblada que ya era tela.
+hoja.33: Me preguntó si el pueblo había cambiado. Le dije que no. Qué iba a saber yo.
+hoja.34: Enderecé la antena. Hablé. Me contestó Casimiro, clarito: «Ya te oigo. Súbele».
+hoja.35: Le dije: «Voy». Me contestó: «Aquí te esperamos».
+hoja.36: Después sonó la montaña. No fue un ruido. Fue como si se sentara.
+hoja.37: Caminé hasta la curva. No había curva. Había monte, quieto, como si siempre hubiera estado ahí.
+hoja.38: Llamé por el radio. Me contestaron.
+hoja.39: «¿Falta mucho?», dijo alguien. Era la voz de un niño.
+hoja.40: Diez. Jairo, siete años, junto a la ventana. Iba dibujando con el dedo en el vidrio empañado.
+hoja.41: Santa Elvira tenía una torre, una sola calle y ciento cuatro personas. Lo escribo porque ya nadie lo escribe.
+hoja.42: A la mañana siguiente fueron con mapas nuevos. Buscaron el pueblo y en los mapas nuevos no estaba.
+hoja.43: Dijeron que la montaña se había corrido. Que el pueblo ya se había ido antes, de a poquitos. Que no había ningún bus.
+hoja.44: Yo les mostré la lista. Me preguntaron por qué estaba escrita con mi letra.
+hoja.45: Once. Marlén. La novia. El vestido de la caja era de ella. Iba en la silla de atrás, sin saberlo.
+hoja.46: Rosalba le iba a dar la sorpresa al llegar. Me lo contó bajito. Yo fui el único que supo.
+hoja.47: En la carretera aparecen cosas. Un botón. Un anillo de mentiras. La hoja de un libro de geografía.
+hoja.48: Las recojo y las pongo en la curva. Al otro día no están. Me gusta pensar que se las dieron.
+hoja.49: El mapa del profesor apareció seco. Había llovido tres semanas y estaba seco.
+hoja.50: En ese mapa la carretera tiene treinta y dos curvas. La última llega al pueblo.
+hoja.51: En la loma hay una casa con un farol azul. La mamá de Jairo lo prendió esa noche.
+hoja.52: Me preguntó si lo había visto. Le dije que iba contento. Que iba dibujando.
+hoja.53: Me preguntó qué dibujaba. Le dije que una casa. No lo sé. Ojalá.
+hoja.54: Desde entonces no apaga el farol. Yo le llevo petróleo. No le digo quién soy.
+hoja.55: Doce. Plutarco, el cartero. Subió de último y sin la saca. Dijo que no cabía, que la había puesto en la trece.
+hoja.56: «Mañana la recojo», dijo. Todavía está en el portaequipajes. No he sido capaz de abrirla.
+hoja.57: Las familias fueron dejando de venir a la curva. No por olvido. Porque uno no puede esperar tanto de pie.
+hoja.58: Yo sí puedo. Yo conseguí trabajo en la Ruta 13.
+hoja.59: Cada octubre se oyen. Al principio me daba miedo. Ahora me da pena no tenerles una respuesta.
+hoja.60: Siempre preguntan lo mismo. Y yo siempre les digo: «Ya casi».
+hoja.61: Probé a guiarlos. Les dicté la carretera por el radio. Derecha, izquierda, derecho. Llegan hasta la última y se devuelven.
+hoja.62: Para salir hay que contar al revés. Treinta y dos, treinta y una, treinta. No lo logran.
+hoja.63: Creo que les falta algo. Como cuando uno sale de la casa y se devuelve desde la puerta.
+hoja.64: Esta noche contaron en voz alta. Iban bien. Al llegar a trece se quedaron callados.
+hoja.65: Ensayé con luces. Ensayé con la campana. Un año llevé al cura. Lo saludaron muy formales.
+hoja.66: Lo único que los acerca es el silbido. Oyen las cuatro notas y prenden la luz de adentro.
+hoja.67: Los vi. Iban todos. El gallo también. Nadie se ve cansado.
+hoja.68: Había un puesto vacío, junto a la puerta. Tenía mi ruana encima.
+hoja.69: Entonces entendí por qué no arrancan.
+hoja.70: Casimiro dijo que me esperaba más adelantico. Casimiro nunca faltó a su palabra.
+hoja.71: Hice la lista otra vez, desde el principio. Son doce. Siempre son doce.
+hoja.72: En el renglón trece no escribo nada. Lo miro y cierro el cuaderno.
+hoja.73: Si escribo mi nombre, es como decir que debí estar. Si no lo escribo, ellos no pueden irse.
+hoja.74: Hoy nació mi hija. Salí del hospital y me fui para la curva a contarles. Se oyeron aplausos.
+hoja.75: No les dije que por eso no puedo subirme.
+hoja.76: Nacieron los dos. Tengo dos. Uno no debería ser tan feliz con doce personas esperándolo.
+hoja.77: Les puse un juego para la carretera: contar curvas. «Son treinta y una. Si algún día les da treinta y dos, me avisan».
+hoja.78: Ella siempre cuenta bien. La otra mitad se me distrae mirando por la ventana.
+hoja.79: Arranqué esta página de la libreta de la ruta. Aquí no tiene que encontrarla nadie.
+hoja.80: Mentira. Ojalá la encuentre alguien. Ojalá alguien que sepa hablar por radio.
+hoja.81: A los de la casa les digo que silbo para que prendan la estufa.
+hoja.82: Es verdad. También es verdad.
+hoja.83: Uno silba en la última curva para avisar que ya llegó. Yo silbo para avisarles a ellos que ahí sigue habiendo alguien.
+hoja.84: Cada noche, cuatro notas. Van más de siete mil noches. Nunca he fallado ninguna.
+hoja.85: Una noche tuve fiebre. Silbó Efraín. Desafinado. Igual contestaron.
+hoja.86: Alma me preguntó qué tanto hacía con ese radio. No supe explicarle. Dejamos de hablarnos.
+hoja.87: Debí decirle. Uno cree que cuida a la gente callándose, y lo que hace es dejarla por fuera.
+hoja.88: Si algo me pasa, el radio es para quien se quede despierto.
+hoja.89: No les voy a contar a mis hijos. Les voy a enseñar a contar curvas. Con eso basta.
+hoja.90: No basta. Escribo esto a ver si basta.
+hoja.91: Estoy viejo. Ya no me oyen tan bien. O soy yo.
+hoja.92: La última vez que pasé, Jairo tenía el dedo en el vidrio. El dibujo sí era una casa.
+hoja.93: No quieren que me suba. Lo entendí anoche. Nunca quisieron que me subiera.
+hoja.94: Quieren que alguien diga que iban. Que eran trece puestos y que ninguno estaba vacío.
+hoja.95: Que el de la puerta tampoco. Que ese se bajó a enderezar la antena y por eso alguien puede contarlo.
+hoja.96: No soy capaz de decir mi nombre por ese radio. Treinta años y no soy capaz.
+hoja.97: A quien encuentre esto: usted no estuvo. Usted puede. Dígalos despacio, que son muchos años.
+hoja.98: No les diga adiós. Dígales que sigan. Que ya se ve el pueblo.
+hoja.99: Y si después de eso cuenta las curvas y le da treinta y una, hágame un favor: apague el farol azul. Con cuidado, que doña Ligia se durmió.
+hoja.100: Trece. Rubén, el ayudante. Me bajé en la curva treinta y una. Ya vuelvo.
+postal.curva: La última parada | Trece puestos. Ninguno vacío.
+# ---- Frases del modo ----
+terror.titulo: La curva 32
+terror.lema: Esta carretera tiene una curva de más.
+terror.objetivo: Encuentra las hojas del cuaderno y los trece nombres.
+terror.perdiste.1: El nocturno se devolvió.
+terror.perdiste.2: Otra vez la misma curva.
+terror.perdiste.3: Se callaron los grillos.
+terror.perdiste.4: «¿Falta mucho?»

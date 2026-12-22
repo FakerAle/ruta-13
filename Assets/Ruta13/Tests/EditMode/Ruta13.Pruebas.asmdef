@@ -1,0 +1,26 @@
+{
+    "name": "Ruta13.Pruebas",
+    "rootNamespace": "Ruta13.Pruebas",
+    "references": [
+        "Ruta13.Nucleo",
+        "Ruta13.Servicios",
+        "Ruta13.Sonido",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

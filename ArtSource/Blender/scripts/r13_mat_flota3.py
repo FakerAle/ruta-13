@@ -1,0 +1,80 @@
+# -*- coding: utf-8 -*-
+"""Materiales de la tercera entrega de la flota (lo llama r13_materiales.py al final)."""
+def suma(MATERIALES, m):
+    MATERIALES.update({
+     'M_OjoBlanco':      m('#FFFFFF', brillo=.92, emision='#C8D0E0', fuerza=.22),
+     'M_Pupila':         m('#17111F', brillo=.95),
+     # Manigua
+     'M_Manigua':        m('#FFFFFF', brillo=.62, textura='Manigua_C.png', emision='#FFFFFF', fuerza=.16, texturaEmision='Manigua_C.png'),
+     'M_MnPiel':         m('#FFFFFF', brillo=.60, textura='ManiguaPiel_C.png', mosaico=[2.5, 2.5], emision='#FFFFFF', fuerza=.14, texturaEmision='ManiguaPiel_C.png'),
+     'M_MnOro':          m('#FFB226', brillo=.62, emision='#7A3A00', fuerza=.20),
+     'M_MnSelva':        m('#0E6B47', brillo=.74, emision='#04291C', fuerza=.25),
+     'M_MnCrema':        m('#FFF0CF', brillo=.62, emision='#6A5630', fuerza=.12),
+     'M_MnTinta':        m('#33190F', brillo=.60, emision='#150804', fuerza=.15),
+     'M_MnRosa':         m('#FF8F8A', brillo=.55, emision='#5A1410', fuerza=.18),
+     'M_MnCoral':        m('#FF5A2E', brillo=.75, emision='#5A1200', fuerza=.22),
+     'M_MnMono':         m('#96532A', brillo=.35, emision='#2E1204', fuerza=.22),
+     'M_MnCara':         m('#FFD3A2', brillo=.45, emision='#5A3418', fuerza=.18),
+     # Trasnocho
+     'M_Trasnocho':      m('#FFFFFF', brillo=.50, textura='Trasnocho_C.png', emision='#FFFFFF', fuerza=.16, texturaEmision='Trasnocho_C.png'),
+     'M_TrPiel':         m('#9CC24A', brillo=.50, emision='#4E6A1A', fuerza=.22),
+     'M_TrAleta':        m('#6E9A38', brillo=.52, emision='#22380C', fuerza=.22),
+     'M_TrMorado':       m('#7A48B8', brillo=.55, emision='#2A0E5A', fuerza=.28),
+     'M_TrNoche':        m('#33203F', brillo=.60, emision='#140820', fuerza=.20),
+     'M_TrCrema':        m('#FFF4D6', brillo=.40, emision='#8A7A50', fuerza=.16),
+     'M_TrNaranja':      m('#FF8A2A', brillo=.70, emision='#5A2400', fuerza=.25),
+     'M_TrZombi':        m('#7CCFB4', brillo=.42, emision='#14463A', fuerza=.25),
+     'M_TrLengua':       m('#F28AAE', brillo=.70, emision='#5A1430', fuerza=.22),
+     'M_FaroTrasnocho':  m('#F4FFB0', brillo=.95, emision='#E8FF7A', fuerza=2.2),
+     # Greca
+     'M_Greca':          m('#FFFFFF', brillo=.66, textura='Greca_C.png', emision='#FFFFFF', fuerza=.16, texturaEmision='Greca_C.png'),
+     'M_GrCobre':        m('#E9814A', metal=.42, brillo=.84, emision='#8A3008', fuerza=.34),
+     'M_GrVino':         m('#8E1F2E', brillo=.76, emision='#34040C', fuerza=.26),
+     'M_GrRojo':         m('#D9362E', brillo=.72, emision='#4A0806', fuerza=.22),
+     'M_GrLaton':        m('#F2BC4E', metal=.50, brillo=.86, emision='#7A4A06', fuerza=.32),
+     'M_GrCrema':        m('#FFF1D2', brillo=.70, emision='#7A6236', fuerza=.14),
+     'M_GrTinto':        m('#4A2413', brillo=.90, emision='#1C0A04', fuerza=.20),
+     # Rugido
+     'M_Rugido':         m('#FFFFFF', brillo=.90, textura='Rugido_C.png', emision='#FFE6B8', fuerza=.70, texturaEmision='Rugido_C.png'),
+     'M_RuPiel':         m('#FFFFFF', brillo=.58, textura='RugidoPiel_C.png', mosaico=[2.2, 2.2], emision='#FFFFFF', fuerza=.14, texturaEmision='RugidoPiel_C.png'),
+     'M_RuTeal':         m('#128E92', brillo=.60, emision='#04343A', fuerza=.25),
+     'M_RuCrema':        m('#FFEBC0', brillo=.52, emision='#7A6030', fuerza=.16),
+     'M_RuCoral':        m('#FF7440', brillo=.62, emision='#8A2400', fuerza=.36),
+     'M_RuSol':          m('#FFC83A', brillo=.62, emision='#8A5800', fuerza=.32),
+     'M_RuBoca':         m('#8E1F3E', brillo=.62, emision='#2E0410', fuerza=.25),
+     'M_RuLengua':       m('#FF7F92', brillo=.70, emision='#5A1424', fuerza=.22),
+     'M_RuIris':         m('#FFB020', brillo=.90, emision='#B85A00', fuerza=.45),
+     # Batiscafo
+     'M_Batiscafo':      m('#FFFFFF', brillo=.56, textura='Batiscafo_C.png', emision='#FFFFFF', fuerza=.20, texturaEmision='Batiscafo_C.png'),
+     'M_BaVidrio':       m('#FFFFFF', brillo=.95, textura='Batiscafo_C.png', emision='#F4FFFF', fuerza=.62, texturaEmision='Batiscafo_C.png'),
+     'M_BaRojo':         m('#F2502E', brillo=.76, emision='#5A0E00', fuerza=.24),
+     'M_BaMarino':       m('#1E3F78', brillo=.72, emision='#081430', fuerza=.28),
+     'M_BaCrema':        m('#FFF1D6', brillo=.68, emision='#7A6236', fuerza=.14),
+     'M_BaPulpo':        m('#9A5CE8', brillo=.62, emision='#2E0A6A', fuerza=.30),
+     'M_BaVentosa':      m('#E8B8FF', brillo=.55, emision='#5A2A8A', fuerza=.20),
+     'M_BaPez':          m('#FFC62E', brillo=.72, emision='#7A4A00', fuerza=.26),
+     'M_BaAleta':        m('#19B0CC', brillo=.66, emision='#04404E', fuerza=.28),
+     # Paletero
+     'M_Paletero':       m('#FFFFFF', brillo=.60, textura='Paletero_C.png', emision='#FFFFFF', fuerza=.20, texturaEmision='Paletero_C.png'),
+     'M_PaLuz':          m('#FFFFFF', brillo=.80, textura='Paletero_C.png', emision='#FFE8C0', fuerza=.80, texturaEmision='Paletero_C.png'),
+     'M_PaCrema':        m('#FFF3DC', brillo=.66, emision='#7A6236', fuerza=.14),
+     'M_PaFresa':        m('#FF7FB0', brillo=.82, emision='#6A0E36', fuerza=.24),
+     'M_PaMenta':        m('#6FE0BE', brillo=.70, emision='#0A4A38', fuerza=.22),
+     'M_PaBarquillo':    m('#F5B354', brillo=.50, emision='#7A3E08', fuerza=.24),
+     'M_PaVainilla':     m('#FFEDB0', brillo=.52, emision='#8A6A20', fuerza=.26),
+     'M_PaChoco':        m('#74402A', brillo=.80, emision='#2A0E04', fuerza=.24),
+     'M_PaCereza':       m('#E8203A', brillo=.92, emision='#5A0008', fuerza=.28),
+     'M_PaCielo':        m('#4AC8E8', brillo=.76, emision='#06465A', fuerza=.26),
+     'M_PaPinguino':     m('#2E3A5E', brillo=.55, emision='#0E1430', fuerza=.25),
+     # Tuerca
+     'M_Tuerca':         m('#FFFFFF', brillo=.64, textura='Tuerca_C.png', emision='#FFFFFF', fuerza=.16, texturaEmision='Tuerca_C.png'),
+     'M_TuPantalla':     m('#FFFFFF', brillo=.94, textura='Tuerca_C.png', emision='#FFFFFF', fuerza=.95, texturaEmision='Tuerca_C.png'),
+     'M_TuBlanco':       m('#F6F2E8', brillo=.74, emision='#6A6450', fuerza=.12),
+     'M_TuNaranja':      m('#FF8A1E', brillo=.76, emision='#6A2800', fuerza=.24),
+     'M_TuCarbon':       m('#3A4460', brillo=.58, emision='#10162C', fuerza=.25),
+     'M_TuOro':          m('#FFC038', metal=.35, brillo=.84, emision='#8A4A00', fuerza=.34),
+     'M_TuAcero':        m('#C4D0E2', metal=.50, brillo=.84, emision='#4A586E', fuerza=.26),
+    })
+    for _b, _e in (('Manigua', '#FFE0A0'), ('Trasnocho', '#E8B0FF'), ('Greca', '#FFC880'), ('Paletero', '#FFD8E8')):
+        MATERIALES[f'M_{_b}Interior'] = m('#FFFFFF', brillo=.90, textura=f'BusInterior{_b}_C.png', emision=_e, fuerza=.95, texturaEmision=f'BusInterior{_b}_C.png')
+        MATERIALES[f'M_{_b}Frente'] = m('#FFFFFF', brillo=.92, textura=f'BusFrente{_b}_C.png', emision=_e, fuerza=.85, texturaEmision=f'BusFrente{_b}_C.png')

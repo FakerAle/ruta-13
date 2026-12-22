@@ -1,0 +1,9 @@
+ClaudeX, la cuenta de pruebas. Desde el 22 de diciembre de 2026 NO sale en el ranking (pedido del dueño).
+El robot de pruebas (Scripts/Pantallas/Robot.cs) jugo esta partida tocando la pantalla, del 20 de diciembre de 2026 a las 14:25 a las 15:15 (hora de Colombia):
+130 niveles de la historia, 9 rutas extra, 50 curvas y 50 saltos, sin saltarse ninguno y sin fallos. Detalle en niveles.csv.
+El 22 de diciembre de 2026 siguio jugando (el dueño: «la cuenta de claudex la dejas a mitad de los mapas»): va en 500 de 1.000 niveles, 75 de 150 curvas y 50 de 100 saltos, todos ganados dentro de los giros.
+
+Desde la 0.3.1 (20 dic 2026) ClaudeX es un jugador real del proyecto Ruta13 de Unity:
+- Jugador RxyOlQcR2rqxzK0ZIDSTB4QVbvpo. Su sesion vive en las PlayerPrefs del editor de esta Mac, perfil de autenticacion "claudex".
+- Sus tres filas se quitaron de las tablas el 22 de diciembre de 2026; el juego no deja que vuelva a mandar (RankingUnity.CuentaDePruebas).
+- Su partida (este perfil.json, ya con el nombre ClaudeX) esta en su Cloud Save, clave "partida".

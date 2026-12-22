@@ -1,0 +1,37 @@
+# Recorrido de la 0.2.0 para grabar. Se copia a la carpeta de datos del juego (compilacion de prueba).
+pantalla Inicio
+espera 3.2
+nivel N020
+espera 1.2
+juega 0.16
+viaje
+espera 3.4
+pantalla Mapa N131
+espera 2.6
+nivel N290
+espera 1
+juega 0.14 16
+espera 0.5
+nivel N880
+espera 1
+juega 0.14 14
+espera 0.5
+pantalla Curva
+espera 3
+nivel T006
+espera 1.4
+juega 0.75 3
+juega 0.28
+viaje
+espera 4.2
+pantalla Radio curva
+espera 2.6
+nombre Luna
+pantalla Ranking
+espera 2.6
+pantalla Garaje carnaval
+espera 2.6
+pantalla Garaje espanto
+espera 2.6
+pantalla Inicio
+espera 2.5

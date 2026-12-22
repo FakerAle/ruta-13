@@ -1,0 +1,76 @@
+// Pone a ClaudeX en las tablas reales con el código del juego (RankingUnity). Jugador propio: perfil de sesión «claudex».
+// Resultado en SessionState "r13.nube".
+using System;
+using System.Reflection;
+using System.Threading.Tasks;
+using Unity.Services.Core;
+using Unity.Services.Authentication;
+using Ruta13.Nucleo;
+using Ruta13.Servicios;
+using Ruta13.Nube;
+
+static void Pon(string s) => UnityEditor.SessionState.SetString("r13.nube", s);
+static void Mas(string s) => UnityEditor.SessionState.SetString("r13.nube", UnityEditor.SessionState.GetString("r13.nube", "") + "\n" + s);
+
+static void Fija(object o, string nombre, object valor)
+{
+    var t = o.GetType();
+    var p = t.GetProperty(nombre, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+    if (p != null) { p.SetValue(o, valor); return; }
+    t.GetField(nombre, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic).SetValue(o, valor);
+}
+
+static async void Corre()
+{
+    try
+    {
+        Pon("empezando");
+        if (UnityServices.State != ServicesInitializationState.Initialized) await UnityServices.InitializeAsync();
+        var auth = AuthenticationService.Instance;
+        if (auth.IsSignedIn) auth.SignOut();
+        auth.SwitchProfile("claudex");
+        await auth.SignInAnonymouslyAsync();
+        Mas("jugador " + auth.PlayerId + " perfil " + auth.Profile);
+
+        var cuenta = new CuentaUnity(UnityEngine.Application.temporaryCachePath + "/claudex_cuenta.json");
+        Fija(cuenta, "Vinculada", true);
+        Fija(cuenta, "jugador", auth.PlayerId);
+        var ranking = new RankingUnity(cuenta);
+
+        // La partida: se baja la que hay (deja el candado) y se sube la de Data/claudex.
+        string copia = System.IO.File.ReadAllText("/Users/alejo/Documents/Ruta13/Data/claudex/perfil.json");
+        var tb = new TaskCompletionSource<string>(); cuenta.Bajar((bien, c) => tb.TrySetResult(bien ? c ?? "" : null)); string habia = await tb.Task;
+        if (habia == null) Mas("partida: no se pudo bajar " + CuentaUnity.UltimoFallo);
+        else { var ts = new TaskCompletionSource<string>(); cuenta.Subir(copia, habia == "" ? null : habia, r => ts.TrySetResult(r.ToString())); Mas("partida: habia " + habia.Length + " letras, ahora " + copia.Length + " -> " + await ts.Task); }
+
+        var marcas = new (Viaje v, int g, DateTime l)[]
+        {
+            (Viaje.Historia, 500, new DateTime(2026, 12, 22, 6, 10, 15, DateTimeKind.Utc)),
+            (Viaje.Curva32, 75, new DateTime(2026, 12, 22, 6, 12, 12, DateTimeKind.Utc)),
+            (Viaje.Futuro, 50, new DateTime(2026, 12, 20, 20, 15, 15, DateTimeKind.Utc)),
+        };
+        foreach (var m in marcas)
+        {
+            var f = new FilaDeRanking();
+            Fija(f, "Nombre", "ClaudeX"); Fija(f, "Ganados", m.g); Fija(f, "Llego", m.l); Fija(f, "Vehiculo", Vehiculo.Tuerca); Fija(f, "SoyYo", true); Fija(f, "total", Viajes.Niveles(m.v));
+            var tcs = new TaskCompletionSource<bool>();
+            ranking.Enviar(m.v, "claudex", f, b => tcs.TrySetResult(b));
+            Mas(m.v + " enviar: " + await tcs.Task + " " + CuentaUnity.UltimoFallo);
+        }
+        foreach (var m in marcas)
+        {
+            var tcs = new TaskCompletionSource<TablaDeRanking>();
+            ranking.Pedir(m.v, "claudex", t => tcs.TrySetResult(t));
+            var t = await tcs.Task;
+            if (t == null) { Mas(m.v + " pedir: null " + CuentaUnity.UltimoFallo); continue; }
+            string filas = "";
+            foreach (var r in t.Filas) filas += " | #" + r.Puesto + " " + r.Nombre + " g" + r.Ganados + " nv" + r.Nivel + " " + r.Vehiculo + " " + r.Llego.ToString("u") + (r.SoyYo ? " (yo)" : "");
+            Mas(m.v + " pedir: " + t.Filas.Count + " filas" + filas + " · yo=" + (t.Yo == null ? "null" : "#" + t.Yo.Puesto) + " prueba=" + t.DePrueba);
+        }
+        Mas("FIN");
+    }
+    catch (Exception e) { Mas("ERROR " + e); }
+}
+
+Corre();
+return "lanzado";

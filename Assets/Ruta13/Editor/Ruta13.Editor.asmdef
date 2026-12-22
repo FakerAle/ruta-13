@@ -1,0 +1,7 @@
+{
+    "name": "Ruta13.Editor",
+    "rootNamespace": "Ruta13.Editor",
+    "references": ["Ruta13.Nucleo", "Ruta13.Servicios", "Ruta13.Sonido", "Ruta13.Juego", "Ruta13.Nube", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Editor"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

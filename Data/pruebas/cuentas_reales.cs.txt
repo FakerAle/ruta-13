@@ -1,0 +1,81 @@
+// Las reglas de cuentas contra Unity Authentication y Cloud Save de verdad, con jugadores anónimos desechables (perfiles qa1..qa3)
+// que se borran al final. No toca el perfil por defecto ni el ranking. Resultado en SessionState "r13.reales".
+using System;
+using System.IO;
+using System.Threading.Tasks;
+using System.Collections.Generic;
+using Unity.Services.Core;
+using Unity.Services.Authentication;
+using Ruta13.Nucleo;
+using Ruta13.Servicios;
+using Ruta13.Nube;
+
+static void Mas(string s) => UnityEditor.SessionState.SetString("r13.reales", UnityEditor.SessionState.GetString("r13.reales", "") + "\n" + s);
+static async Task<T> Espera<T>(Action<Action<T>> pide)
+{
+    var t = new TaskCompletionSource<T>(); pide(x => t.TrySetResult(x));
+    if (await Task.WhenAny(t.Task, Task.Delay(25000)) != t.Task) throw new Exception("no contestó en 25 s");
+    return t.Task.Result;
+}
+static void Gana(Progreso p, int hasta) { for (int i = p.Superados(Viaje.Historia) + 1; i <= hasta; i++) { var n = p.BuscarNivel(Progreso.IdHistoria(i)); p.RegistrarVictoria(n, n.Minimo); } }
+static int S(Progreso p) => p.Superados(Viaje.Historia);
+static int bien, mal;
+static void Es(string que, object quiero, object hay) { bool si = quiero.ToString() == hay.ToString(); if (si) bien++; else mal++; Mas((si ? "bien  " : "MAL   ") + que + ": " + hay + (si ? "" : "  (se esperaba " + quiero + ")")); }
+
+static async void Corre(string dir)
+{
+    bien = mal = 0; UnityEditor.SessionState.SetString("r13.reales", "empieza"); string defecto = null;
+    try
+    {
+        if (Directory.Exists(dir)) Directory.Delete(dir, true); Directory.CreateDirectory(dir);
+        if (UnityServices.State != ServicesInitializationState.Initialized) await UnityServices.InitializeAsync();
+        defecto = AuthenticationService.Instance.Profile;
+        var C = Central.Actual;
+        Progreso p = new Progreso(Progreso.Archivo(dir + "/a.json"), C.Economia, C.Catalogo); var cu = new CuentaUnity(dir + "/ca.json"); var v = new Vinculacion(p, cu);
+        Task<PasoDeVinculo> Entra(string quien) { CuentaUnity.PerfilDePrueba = quien; return Espera<PasoDeVinculo>(l => v.Vincular(Proveedor.Google, l)); }
+        Task<PasoDeSalida> Sale() => Espera<PasoDeSalida>(v.CerrarSesion);
+        var t0 = DateTime.Now;
+
+        Gana(p, 5); string viaje1 = p.Perfil.Id;
+        Es("invitado con 5 niveles entra a qa1", PasoDeVinculo.Subida, await Entra("qa1")); string j1 = cu.Jugador; Es("  es suyo", true, v.EsMia);
+        var a = Espera<PasoDeSalida>(v.CerrarSesion); var b = Espera<PasoDeSalida>(v.CerrarSesion);
+        Es("cierra sesión (dos toques)", "Lista Ocupada", await a + " " + await b); Es("  teléfono en cero", "0 300 False", S(p) + " " + p.Saldo + " " + cu.Vinculada);
+
+        Es("entra a qa2, vacía", PasoDeVinculo.Subida, await Entra("qa2")); string j2 = cu.Jugador; Es("  no trae nada de qa1", "0 True", S(p) + " " + (p.Perfil.Id != viaje1)); Es("  es otro jugador", true, j1 != j2);
+        Gana(p, 2); v.Latido(100); // empieza a guardar…
+        Es("  gana 2, guarda y cierra a la vez", PasoDeSalida.Lista, await Sale());
+
+        Gana(p, 1);
+        Es("invitado con 1 nivel entra a qa1", PasoDeVinculo.HayQueCambiar, await Entra("qa1")); Es("  la cuenta lleva", 5, v.Remota.Superados);
+        v.Dejar(); Es("  cancela: sigue lo suyo", "1 False", S(p) + " " + cu.Vinculada);
+        Es("  otra vez", PasoDeVinculo.HayQueCambiar, await Entra("qa1")); Es("  acepta", true, await Espera<bool>(v.Cambiar)); Es("  queda el de qa1", "5 True " + j1, S(p) + " " + (p.Perfil.Id == viaje1) + " " + p.Dueno);
+        Gana(p, 6); Es("  gana uno y cierra", PasoDeSalida.Lista, await Sale());
+
+        Es("sin estrenar entra a qa2", PasoDeVinculo.Cambiada, await Entra("qa2")); Es("  sus 2 niveles", "2 " + j2, S(p) + " " + p.Dueno);
+
+        // Cerrar el juego y abrirlo: misma sesión, mismo dueño.
+        p = new Progreso(Progreso.Archivo(dir + "/a.json"), C.Economia, C.Catalogo); cu = new CuentaUnity(dir + "/ca.json"); v = new Vinculacion(p, cu);
+        Es("al volver a abrir", "True 2", v.EsMia + " " + S(p)); Gana(p, 3); Es("  guarda", true, v.Reconciliar()); Es("  y cierra", PasoDeSalida.Lista, await Sale());
+
+        // Otro teléfono con qa1.
+        p = new Progreso(Progreso.Archivo(dir + "/b.json"), C.Economia, C.Catalogo); cu = new CuentaUnity(dir + "/cb.json"); v = new Vinculacion(p, cu);
+        Es("otro teléfono nuevo entra a qa1", PasoDeVinculo.Cambiada, await Entra("qa1")); Es("  sus 6 niveles", 6, S(p)); Es("  cierra", PasoDeSalida.Lista, await Sale());
+        Es("y a qa3, vacía", PasoDeVinculo.Subida, await Entra("qa3")); Es("  de cero", 0, S(p)); string j3 = cu.Jugador;
+        Mas("tiempo " + (int)(DateTime.Now - t0).TotalSeconds + " s · jugadores " + j1 + " " + j2 + " " + j3);
+
+        // Borrar los tres, que además prueba «Eliminar cuenta».
+        Es("eliminar qa3", true, await Espera<bool>(v.EliminarCuenta));
+        await Entra("qa1"); Es("eliminar qa1", true, await Espera<bool>(v.EliminarCuenta));
+        await Entra("qa2"); Es("  qa2 llevaba", 3, S(p)); Es("eliminar qa2", true, await Espera<bool>(v.EliminarCuenta));
+        Es("y al volver a entrar a qa1 es otro jugador", "Subida True", await Entra("qa1") + " " + (cu.Jugador != j1)); Es("  se borra también", true, await Espera<bool>(v.EliminarCuenta));
+    }
+    catch (Exception e) { mal++; Mas("FALLO " + e.GetType().Name + " " + e.Message + " · " + CuentaUnity.UltimoFallo); }
+    finally
+    {
+        CuentaUnity.PerfilDePrueba = null;
+        try { if (AuthenticationService.Instance.IsSignedIn) AuthenticationService.Instance.SignOut(false); AuthenticationService.Instance.SwitchProfile(defecto ?? "default"); } catch (Exception e) { Mas("perfil: " + e.Message); }
+        Mas("FIN " + bien + " bien, " + mal + " mal");
+    }
+}
+Corre("/private/tmp/claude-501/s/296821397236/scratchpad/r13/reales");
+return "va";

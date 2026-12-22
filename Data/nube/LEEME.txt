@@ -1,0 +1,6 @@
+Recetas para la nube de Ruta 13 (proyecto Ruta13 de Unity). Se corren con el editor abierto y en Play mode:
+  unity command script eval --project-path /Users/alejo/Documents/Ruta13 -- --file <receta>
+(copiarla antes a un .cs fuera de Assets). El resultado queda en SessionState.
+
+claudex_ranking.cs.txt  Retirada el 22 dic 2026: ClaudeX ya no va en el ranking (el juego no la deja mandar). Sirve de ejemplo para leer las tablas.
+quita_fila.cs.txt       Quita UNA fila de una tabla (jugador en SessionState "r13.borrado", tabla en "r13.tabla"). Solo para filas de prueba, nunca la de un jugador. Funciona con el juego en marcha o parado.

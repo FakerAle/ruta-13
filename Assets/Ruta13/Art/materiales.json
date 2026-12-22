@@ -1,0 +1,5489 @@
+{
+ "_nota": "color final = color x textura x AO (color de vertice, valor tal cual 0..1). 'color' en sRGB: con textura es un tinte. Claves opcionales: relieve = fuerza del normal; transparente = mezcla alfa con el alfa de la textura x 'alfa' (y x alfa del vertice si alfaVertice); dosCaras = sin descartar caras traseras; texturaEmision = multiplica a 'emision' x 'fuerza'; doble_cara = lo mismo que dosCaras y emision_textura = 1 si la emision debe multiplicarse por la textura (nombres que lee el importador); brilloEnAlfa = el alfa de la textura de color es el brillo (smoothness) por pixel, se multiplica por 'brillo'; uvCorre = [u,v] por segundo.",
+ "M_Hierba": {
+  "color": "#E4EAC8",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Hierba_C.png",
+  "normal": "Hierba_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.8,
+  "tonoA": "#C4F0B4",
+  "tonoB": "#FFF6A8"
+ },
+ "M_HierbaClara": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Hierba_C.png",
+  "normal": "Hierba_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.8,
+  "tonoA": "#D2F4BE",
+  "tonoB": "#FFF4AE"
+ },
+ "M_Tierra": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tierra_C.png",
+  "normal": "Tierra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Asfalto": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Asfalto_C.png",
+  "normal": "Asfalto_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.45,
+  "brilloEnAlfa": true
+ },
+ "M_Bordillo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Bordillo_C.png",
+  "normal": "Bordillo_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LineaVia": {
+  "color": "#FFDD8C",
+  "metal": 0,
+  "brillo": 0.25,
+  "emision": "#E8B866",
+  "fuerza": 0.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MarcoDorado": {
+  "color": "#E2A93B",
+  "metal": 0.75,
+  "brillo": 0.62,
+  "emision": "#6B3D08",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Concreto": {
+  "color": "#D8C9B4",
+  "metal": 0,
+  "brillo": 0.18,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Concreto_C.png",
+  "normal": "Concreto_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Contacto": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Contacto_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.75,
+  "transparente": true
+ },
+ "M_Agua": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.85,
+  "emision": "#0E3B52",
+  "fuerza": 0.25,
+  "textura": "Agua_C.png",
+  "normal": "Agua_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "uvCorre": [
+   0.12,
+   0
+  ]
+ },
+ "M_Piedra": {
+  "color": "#F6EADF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Piedra_C.png",
+  "normal": "Piedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Adoquin": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Adoquin_C.png",
+  "normal": "Adoquin_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "brilloEnAlfa": true
+ },
+ "M_Ladrillo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Ladrillo_C.png",
+  "normal": "Ladrillo_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Madera": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.25,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Madera_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MaderaOscura": {
+  "color": "#A08472",
+  "metal": 0,
+  "brillo": 0.25,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Madera_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Teja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Teja_C.png",
+  "normal": "Teja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Pared": {
+  "color": "#F3E3CC",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ZocaloRojo": {
+  "color": "#B4452F",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AzulColonial": {
+  "color": "#1F7D80",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VentanaLuz": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FFB65A",
+  "fuerza": 1.5,
+  "textura": "VentanaLuz_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "VentanaLuz_C.png",
+  "emision_textura": 1
+ },
+ "M_Hierro": {
+  "color": "#2A2420",
+  "metal": 0.4,
+  "brillo": 0.42,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FarolLuz": {
+  "color": "#FFE2A0",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FFB347",
+  "fuerza": 3.0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Hoja": {
+  "color": "#CFE0B8",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Hoja_C.png",
+  "normal": "Hoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B8F0C0",
+  "tonoB": "#FFF08C",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_HojaClara": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Hoja_C.png",
+  "normal": "Hoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B8F0C0",
+  "tonoB": "#FFF08C",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_Cereza": {
+  "color": "#D8141B",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#7A0408",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Rama": {
+  "color": "#6B4A2E",
+  "metal": 0,
+  "brillo": 0.15,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Flor": {
+  "color": "#FF4FB0",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#A0105E",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_FlorCentro": {
+  "color": "#FFD24A",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#B07A10",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Barro": {
+  "color": "#C5623B",
+  "metal": 0,
+  "brillo": 0.25,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Brizna": {
+  "color": "#7FA32A",
+  "metal": 0,
+  "brillo": 0.15,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B8F0C0",
+  "tonoB": "#FFF08C",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_BusAmarillo": {
+  "color": "#FFB91E",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#5A3200",
+  "fuerza": 0.12,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BusVerde": {
+  "color": "#17968F",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#00302E",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BusVidrio": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.88,
+  "emision": "#FFB765",
+  "fuerza": 0.75,
+  "textura": "VentanaBus_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "VentanaBus_E.png",
+  "emision_textura": 1
+ },
+ "M_BusParabrisas": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFC27A",
+  "fuerza": 0.5,
+  "textura": "Parabrisas_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Parabrisas_C.png",
+  "emision_textura": 1
+ },
+ "M_Cromo": {
+  "color": "#D9DCE2",
+  "metal": 0.9,
+  "brillo": 0.8,
+  "emision": "#2A2E38",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Caucho": {
+  "color": "#23211F",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Faro": {
+  "color": "#FFF3CF",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#FFE3A0",
+  "fuerza": 4.0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroRojo": {
+  "color": "#FF3A22",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#FF2A10",
+  "fuerza": 2.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroNaranja": {
+  "color": "#FF9A2A",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#FF7A10",
+  "fuerza": 1.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Letrero13": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFFFFF",
+  "fuerza": 0.9,
+  "textura": "Letrero13_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Letrero13_C.png",
+  "emision_textura": 1
+ },
+ "M_Cuero": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Cuero_C.png",
+  "normal": "Cuero_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Costal": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Costal_C.png",
+  "normal": "Costal_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Canasto": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.18,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Canasto_C.png",
+  "normal": "Canasto_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PinMenta": {
+  "color": "#4FDB8E",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#128A4E",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PinOscuro": {
+  "color": "#12352B",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Bandera": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#FFFFFF",
+  "fuerza": 0.12,
+  "textura": "Bandera_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Bandera_C.png",
+  "emision_textura": 1
+ },
+ "M_DiscoParada": {
+  "color": "#2A1A10",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#5A2A04",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BordeParada": {
+  "color": "#FFB53A",
+  "metal": 0.4,
+  "brillo": 0.6,
+  "emision": "#FF9A1E",
+  "fuerza": 1.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BarreraRoja": {
+  "color": "#D8412B",
+  "metal": 0,
+  "brillo": 0.35,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BarreraBlanca": {
+  "color": "#F2EADF",
+  "metal": 0,
+  "brillo": 0.35,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Espuma": {
+  "color": "#E6F7FC",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#5FA7C4",
+  "fuerza": 0.1,
+  "textura": "Espuma_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.42,
+  "transparente": true
+ },
+ "M_Cascada": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#2E6E90",
+  "fuerza": 0.35,
+  "textura": "Cascada_C.png",
+  "normal": "Cascada_N.png",
+  "mosaico": [
+   2.2,
+   0.8
+  ],
+  "alfa": 1,
+  "uvCorre": [
+   0,
+   -0.9
+  ]
+ },
+ "M_TroncoPalma": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.15,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Palma_C.png",
+  "normal": "Palma_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HojaPalma": {
+  "color": "#5E9340",
+  "metal": 0,
+  "brillo": 0.38,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B4F4B8",
+  "tonoB": "#FFF6A0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_Follaje": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Follaje_C.png",
+  "normal": "Follaje_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "tonoA": "#B4F0C8",
+  "tonoB": "#FFEE90",
+  "tonoEscala": 2.4
+ },
+ "M_FollajeClaro": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#4C7A14",
+  "fuerza": 0.1,
+  "textura": "Follaje_C.png",
+  "normal": "Follaje_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "tonoA": "#B4F0C8",
+  "tonoB": "#FFEE90",
+  "tonoEscala": 2.4
+ },
+ "M_HojaCafe": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "HojaCafe_C.png",
+  "normal": "HojaCafe_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B8F0C0",
+  "tonoB": "#FFF08C",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_LetreroAlta": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FFFFFF",
+  "fuerza": 1.0,
+  "textura": "LetreroAlta_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "LetreroAlta_C.png",
+  "emision_textura": 1
+ },
+ "M_BusInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInterior_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInterior_C.png",
+  "emision_textura": 1
+ },
+ "M_BusFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.8,
+  "textura": "BusFrente_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrente_C.png",
+  "emision_textura": 1
+ },
+ "M_Reloj": {
+  "color": "#FFF1CF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFD58A",
+  "fuerza": 0.8,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BalizaRoja": {
+  "color": "#FF3A22",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FF2410",
+  "fuerza": 5.0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BrisaMarfil": {
+  "color": "#FBECCB",
+  "metal": 0,
+  "brillo": 0.68,
+  "emision": "#4A3818",
+  "fuerza": 0.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BrisaTurquesa": {
+  "color": "#12B4B4",
+  "metal": 0,
+  "brillo": 0.68,
+  "emision": "#003A3C",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BrisaTecho": {
+  "color": "#FFFAEC",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#40382A",
+  "fuerza": 0.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Coral": {
+  "color": "#F4573C",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#4A0E04",
+  "fuerza": 0.12,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Espejo": {
+  "color": "#B8CCE8",
+  "metal": 0.95,
+  "brillo": 0.95,
+  "emision": "#24344E",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Paja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Paja_C.png",
+  "normal": "Paja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_Coco": {
+  "color": "#7A5228",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BrisaInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInteriorBrisa_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorBrisa_C.png",
+  "emision_textura": 1
+ },
+ "M_BrisaFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.8,
+  "textura": "BusFrenteBrisa_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteBrisa_C.png",
+  "emision_textura": 1
+ },
+ "M_MiradorInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInteriorMirador_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorMirador_C.png",
+  "emision_textura": 1
+ },
+ "M_MiradorFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.8,
+  "textura": "BusFrenteMirador_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteMirador_C.png",
+  "emision_textura": 1
+ },
+ "M_LuceroInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInteriorLucero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorLucero_C.png",
+  "emision_textura": 1
+ },
+ "M_LuceroFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.8,
+  "textura": "BusFrenteLucero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteLucero_C.png",
+  "emision_textura": 1
+ },
+ "M_NieblaInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInteriorNiebla_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorNiebla_C.png",
+  "emision_textura": 1
+ },
+ "M_NieblaFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.8,
+  "textura": "BusFrenteNiebla_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteNiebla_C.png",
+  "emision_textura": 1
+ },
+ "M_OrbitaInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusInteriorOrbita_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorOrbita_C.png",
+  "emision_textura": 1
+ },
+ "M_TablaCoral": {
+  "color": "#FF8A70",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tabla_C.png",
+  "normal": "Tabla_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TablaCielo": {
+  "color": "#66CCE4",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tabla_C.png",
+  "normal": "Tabla_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TablaAmarilla": {
+  "color": "#FFD05A",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tabla_C.png",
+  "normal": "Tabla_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TablaMenta": {
+  "color": "#8CE4B4",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tabla_C.png",
+  "normal": "Tabla_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HojaCoco": {
+  "color": "#78B83A",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#1E3A08",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#B4F4B8",
+  "tonoB": "#FFF6A0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_Caracol": {
+  "color": "#FFD2BC",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#5A3226",
+  "fuerza": 0.12,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_EstrellaMar": {
+  "color": "#FF7A3C",
+  "metal": 0,
+  "brillo": 0.25,
+  "emision": "#5A1C04",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Frailejon": {
+  "color": "#B4C898",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#2E3C28",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#C8F0D0",
+  "tonoB": "#FFF4B0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_FrailejonClaro": {
+  "color": "#E8F0C4",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#4A5434",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#C8F0D0",
+  "tonoB": "#FFF4B0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_FrailejonSeco": {
+  "color": "#94714A",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_Pino": {
+  "color": "#2E7A58",
+  "metal": 0,
+  "brillo": 0.24,
+  "emision": "#06241C",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#A8F0E0",
+  "tonoB": "#E4F8A0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_PinoClaro": {
+  "color": "#5CB078",
+  "metal": 0,
+  "brillo": 0.26,
+  "emision": "#0E3420",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "tonoA": "#A8F0E0",
+  "tonoB": "#E4F8A0",
+  "tonoEscala": 2.4,
+  "doble_cara": 1
+ },
+ "M_MuroPiedra": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "MuroPiedra_C.png",
+  "normal": "MuroPiedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TejaParamo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.36,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "TejaParamo_C.png",
+  "normal": "Teja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MusgoClaro": {
+  "color": "#BFD27E",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#1C2C08",
+  "fuerza": 0.15,
+  "textura": "Hierba_C.png",
+  "normal": "Hierba_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Cactus": {
+  "color": "#4CA05E",
+  "metal": 0,
+  "brillo": 0.36,
+  "emision": "#0A2E14",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "tonoA": "#B0F4D8",
+  "tonoB": "#F0F8A0",
+  "tonoEscala": 2.4
+ },
+ "M_CactusClaro": {
+  "color": "#8ACB66",
+  "metal": 0,
+  "brillo": 0.36,
+  "emision": "#1C3A0C",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "tonoA": "#B0F4D8",
+  "tonoB": "#F0F8A0",
+  "tonoEscala": 2.4
+ },
+ "M_Espina": {
+  "color": "#FFF6D8",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#6A5C3A",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_Tuna": {
+  "color": "#E8304E",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#5A0412",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RocaRoja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "RocaRoja_C.png",
+  "normal": "RocaRoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedAdobe": {
+  "color": "#E8A868",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedBlanca": {
+  "color": "#FFF6E6",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#3A3428",
+  "fuerza": 0.1,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VitralRojo": {
+  "color": "#FF6A4A",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FF3A1E",
+  "fuerza": 1.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VitralNaranja": {
+  "color": "#FFA23C",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FF8A1E",
+  "fuerza": 1.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VitralAmarillo": {
+  "color": "#FFE070",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFC83A",
+  "fuerza": 1.5,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VitralRosa": {
+  "color": "#FF8FB4",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FF5A8C",
+  "fuerza": 1.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CarnavalInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD9A0",
+  "fuerza": 0.95,
+  "textura": "BusInteriorCarnaval_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorCarnaval_C.png",
+  "emision_textura": 1
+ },
+ "M_CarnavalFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD9A0",
+  "fuerza": 0.85,
+  "textura": "BusFrenteCarnaval_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteCarnaval_C.png",
+  "emision_textura": 1
+ },
+ "M_EspantoInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFFFFF",
+  "fuerza": 1.15,
+  "textura": "BusInteriorEspanto_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorEspanto_C.png",
+  "emision_textura": 1
+ },
+ "M_EspantoFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFFFFF",
+  "fuerza": 1.15,
+  "textura": "BusFrenteEspanto_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteEspanto_C.png",
+  "emision_textura": 1
+ },
+ "M_Carnaval": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Carnaval_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Carnaval_C.png",
+  "dosCaras": true,
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_CarnavalPluma": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFFFFF",
+  "fuerza": 0.5,
+  "textura": "Carnaval_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Carnaval_C.png",
+  "dosCaras": true,
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_CvRosa": {
+  "color": "#F01E82",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#6A0030",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvNaranja": {
+  "color": "#FF6A14",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#6A1E00",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvAmarillo": {
+  "color": "#FFD01A",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#A86A00",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvVerde": {
+  "color": "#3CC83C",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#084A0A",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvTurquesa": {
+  "color": "#10BEBE",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#004A50",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvMorado": {
+  "color": "#7A2ED8",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#2A0866",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CvBlanco": {
+  "color": "#FFFBF0",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#B0A08A",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_EspantoNegro": {
+  "color": "#16223E",
+  "metal": 0.25,
+  "brillo": 0.86,
+  "emision": "#0A1A34",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_EspantoNoche": {
+  "color": "#24365E",
+  "metal": 0.3,
+  "brillo": 0.84,
+  "emision": "#0E2448",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_EspantoPlata": {
+  "color": "#A9C2CC",
+  "metal": 0.55,
+  "brillo": 0.82,
+  "emision": "#2A5A58",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_EspantoPanel": {
+  "color": "#FFFFFF",
+  "metal": 0.1,
+  "brillo": 0.8,
+  "emision": "#FFFFFF",
+  "fuerza": 1.15,
+  "textura": "Espanto_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Espanto_E.png",
+  "emision_textura": 1
+ },
+ "M_EspantoLuz": {
+  "color": "#9CFFCB",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#3CFF9C",
+  "fuerza": 1.9,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroEspanto": {
+  "color": "#E4FFF0",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#8CFFC2",
+  "fuerza": 2.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LetreroEspanto": {
+  "color": "#8CFFD0",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#4CFFB0",
+  "fuerza": 1.5,
+  "textura": "LetreroAlta_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "LetreroAlta_C.png",
+  "emision_textura": 1
+ },
+ "M_Bruma": {
+  "color": "#C4F5DC",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#2FC08A",
+  "fuerza": 0.55,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FlorLuna": {
+  "color": "#F2FFF4",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#7CE8B4",
+  "fuerza": 0.55,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaLuna": {
+  "color": "#3F7A6C",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#0E3A34",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_EspantoBaul": {
+  "color": "#5A4468",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#1C1030",
+  "fuerza": 0.3,
+  "textura": "Cuero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HierbaSeca": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "HierbaSeca_C.png",
+  "normal": "HierbaSeca_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.8
+ },
+ "M_Arena": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.16,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Arena_C.png",
+  "normal": "Arena_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.8,
+  "tonoA": "#FFF8E4",
+  "tonoB": "#FFDDA6"
+ },
+ "M_Paramo": {
+  "color": "#DCF6C4",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Paramo_C.png",
+  "normal": "Paramo_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.8,
+  "tonoA": "#A6E09A",
+  "tonoB": "#F2EFA6"
+ },
+ "M_TierraRoja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "TierraRoja_C.png",
+  "normal": "TierraRoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.9,
+  "tonoA": "#DDF2DC",
+  "tonoB": "#FFDCBC"
+ },
+ "M_MaderaSeca": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#1C2430",
+  "fuerza": 0.2,
+  "textura": "MaderaSeca_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TroncoSeco": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "TroncoSeco_C.png",
+  "normal": "TroncoSeco_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BarbaViejo": {
+  "color": "#9DB891",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#3C6A50",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PajaSeca": {
+  "color": "#A59C6A",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#2E3420",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_Musgo": {
+  "color": "#5B6B4C",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Follaje_C.png",
+  "normal": "Follaje_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PiedraMusgo": {
+  "color": "#DCE6DE",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "LosaPiedra_C.png",
+  "normal": "LosaPiedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedVieja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "ParedVieja_C.png",
+  "normal": "ParedVieja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TejaVieja": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "TejaVieja_C.png",
+  "normal": "Teja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaVieja": {
+  "color": "#7FB4AC",
+  "metal": 0,
+  "brillo": 0.16,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "MaderaSeca_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VentanaMuerta": {
+  "color": "#0F1C22",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#123A36",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VentanaSola": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FFA43C",
+  "fuerza": 2.4,
+  "textura": "VentanaLuz_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "VentanaLuz_C.png",
+  "emision_textura": 1
+ },
+ "M_FarolRojo": {
+  "color": "#FF5226",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FF2408",
+  "fuerza": 2.6,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Oxido": {
+  "color": "#FFFFFF",
+  "metal": 0.1,
+  "brillo": 0.18,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Oxido_C.png",
+  "normal": "Oxido_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BusViejo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "BusViejo_C.png",
+  "normal": "Oxido_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BusViejoFranja": {
+  "color": "#7FB0A8",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "BusViejo_C.png",
+  "normal": "Oxido_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VidrioSucio": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#2A5A50",
+  "fuerza": 0.22,
+  "textura": "VidrioSucio_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LetreroViejo": {
+  "color": "#8C9488",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#FFFFFF",
+  "fuerza": 0.12,
+  "textura": "Letrero13_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Letrero13_C.png",
+  "emision_textura": 1
+ },
+ "M_AguaNegra": {
+  "color": "#46644E",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#06201C",
+  "fuerza": 0.3,
+  "textura": "Agua_C.png",
+  "normal": "Agua_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "uvCorre": [
+   0.05,
+   0
+  ]
+ },
+ "M_Chiva": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#FFFFFF",
+  "fuerza": 0.1,
+  "textura": "Chiva_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Chiva_C.png",
+  "emision_textura": 1
+ },
+ "M_ChivaRojo": {
+  "color": "#C81E1E",
+  "metal": 0,
+  "brillo": 0.72,
+  "emision": "#3A0404",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ChivaAmarillo": {
+  "color": "#FFBC1E",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#4A2C00",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ChivaAzul": {
+  "color": "#1E56B8",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#04143A",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ChivaTecho": {
+  "color": "#FFE2A8",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#FFC466",
+  "fuerza": 1.5,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ChivaBanco": {
+  "color": "#E79A52",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#A04A14",
+  "fuerza": 0.8,
+  "textura": "Madera_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Bombillo": {
+  "color": "#FFF0C8",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFD27A",
+  "fuerza": 1.6,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Orbita": {
+  "color": "#FFFFFF",
+  "metal": 0.15,
+  "brillo": 0.82,
+  "emision": "#FFFFFF",
+  "fuerza": 0.45,
+  "textura": "Orbita_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Orbita_C.png",
+  "emision_textura": 1
+ },
+ "M_OrbitaCabina": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#FFFFFF",
+  "fuerza": 0.6,
+  "textura": "OrbitaCabina_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "OrbitaCabina_C.png",
+  "emision_textura": 1
+ },
+ "M_OrbitaPerla": {
+  "color": "#EFEBFA",
+  "metal": 0.05,
+  "brillo": 0.82,
+  "emision": "#4A4478",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_OrbitaOscuro": {
+  "color": "#2A2E54",
+  "metal": 0.8,
+  "brillo": 0.76,
+  "emision": "#0C0E28",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_OrbitaVioleta": {
+  "color": "#7C38EA",
+  "metal": 0.45,
+  "brillo": 0.8,
+  "emision": "#4410B4",
+  "fuerza": 0.55,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuzCian": {
+  "color": "#C8FCFF",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#22E2FF",
+  "fuerza": 2.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuzVioleta": {
+  "color": "#F2DCFF",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#A646FF",
+  "fuerza": 2.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroOrbita": {
+  "color": "#FFF3D0",
+  "metal": 0,
+  "brillo": 0.85,
+  "emision": "#FFDC8C",
+  "fuerza": 3.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroAmbar": {
+  "color": "#FFC04A",
+  "metal": 0,
+  "brillo": 0.85,
+  "emision": "#FF9A1E",
+  "fuerza": 1.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Chorro": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#36DEFF",
+  "fuerza": 1.2,
+  "textura": "Chorro_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.9,
+  "transparente": true,
+  "dosCaras": true,
+  "texturaEmision": "Chorro_C.png",
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_Cobre": {
+  "color": "#E08A4E",
+  "metal": 0.8,
+  "brillo": 0.78,
+  "emision": "#6A2A0A",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CobreClaro": {
+  "color": "#F6A468",
+  "metal": 0.35,
+  "brillo": 0.7,
+  "emision": "#8A3C10",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MiradorTeja": {
+  "color": "#BE4527",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#3A0C04",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MiradorCristal": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.94,
+  "emision": "#FFFFFF",
+  "fuerza": 0.5,
+  "textura": "Mirador_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Mirador_C.png",
+  "emision_textura": 1
+ },
+ "M_LuceroNoche": {
+  "color": "#1B2C7E",
+  "metal": 0.1,
+  "brillo": 0.86,
+  "emision": "#0A1450",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuceroCielo": {
+  "color": "#3D6BE0",
+  "metal": 0.1,
+  "brillo": 0.82,
+  "emision": "#10287A",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuceroOro": {
+  "color": "#FFD27A",
+  "metal": 0.35,
+  "brillo": 0.8,
+  "emision": "#A8680F",
+  "fuerza": 0.5,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuceroEstrella": {
+  "color": "#FFF2C0",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFD566",
+  "fuerza": 1.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Guitarra": {
+  "color": "#F0983E",
+  "metal": 0,
+  "brillo": 0.75,
+  "emision": "#4A1E04",
+  "fuerza": 0.3,
+  "textura": "Madera_C.png",
+  "normal": "Madera_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_NieblaVerde": {
+  "color": "#0F5A41",
+  "metal": 0.05,
+  "brillo": 0.78,
+  "emision": "#04291E",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_NieblaPlata": {
+  "color": "#DCE6EE",
+  "metal": 0.45,
+  "brillo": 0.82,
+  "emision": "#4A5A6C",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_NieblaPinos": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.78,
+  "emision": "#FFFFFF",
+  "fuerza": 0.22,
+  "textura": "Niebla_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Niebla_C.png",
+  "emision_textura": 1
+ },
+ "M_Canoa": {
+  "color": "#D8502E",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#4A1004",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Gente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Gente_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Gente_C.png",
+  "emision_textura": 1
+ },
+ "M_Engrane": {
+  "color": "#FFC24A",
+  "metal": 0.55,
+  "brillo": 0.72,
+  "emision": "#9A5A08",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_EngraneOscuro": {
+  "color": "#8A5A1E",
+  "metal": 0.6,
+  "brillo": 0.55,
+  "emision": "#2E1A04",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Cadena": {
+  "color": "#B4BECC",
+  "metal": 0.6,
+  "brillo": 0.75,
+  "emision": "#3C4A60",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LosaPiedra": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "LosaPiedra_C.png",
+  "normal": "LosaPiedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.9
+ },
+ "M_LosaCanto": {
+  "color": "#7C8488",
+  "metal": 0,
+  "brillo": 0.22,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Piedra_C.png",
+  "normal": "Piedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MarcoDoradoHierro": {
+  "color": "#7C8A90",
+  "metal": 0.65,
+  "brillo": 0.58,
+  "emision": "#24302E",
+  "fuerza": 0.35,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Grietas": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.05,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Grietas_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "transparente": true
+ },
+ "M_RielFlecha": {
+  "color": "#9CE8C4",
+  "metal": 0.1,
+  "brillo": 0.5,
+  "emision": "#3FCF96",
+  "fuerza": 0.5,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RielPlaca": {
+  "color": "#39444A",
+  "metal": 0.55,
+  "brillo": 0.45,
+  "emision": "#0E1616",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Lodo": {
+  "color": "#8E7C6E",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Tierra_C.png",
+  "normal": "Tierra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Charco": {
+  "color": "#24343C",
+  "metal": 0.05,
+  "brillo": 0.95,
+  "emision": "#1C3A48",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HojaCuaderno": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#FFE9B0",
+  "fuerza": 0.42,
+  "textura": "HojaCuaderno_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "HojaCuaderno_C.png",
+  "dosCaras": true,
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_ParedAmarilla": {
+  "color": "#FFC857",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedCoral": {
+  "color": "#F58A6A",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedCielo": {
+  "color": "#7CC6DC",
+  "metal": 0,
+  "brillo": 0.14,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaBlanca": {
+  "color": "#FFF6E4",
+  "metal": 0,
+  "brillo": 0.35,
+  "emision": "#4A4030",
+  "fuerza": 0.1,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaVerde": {
+  "color": "#1E8A5A",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#04281A",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaAzul": {
+  "color": "#2468C8",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#061C44",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaRoja": {
+  "color": "#D23A2A",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#3A0804",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LetreroPeaje": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFFFFF",
+  "fuerza": 0.85,
+  "textura": "LetreroPeaje_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "LetreroPeaje_C.png",
+  "emision_textura": 1
+ },
+ "M_SueloFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.12,
+  "emision": "#FFFFFF",
+  "fuerza": 0.55,
+  "textura": "SueloFuturo_C.png",
+  "normal": "SueloFuturo_N.png",
+  "mosaico": [
+   0.3333333333333333,
+   0.3333333333333333
+  ],
+  "alfa": 1,
+  "relieve": 0.7,
+  "texturaEmision": "SueloFuturo_E.png",
+  "uv_mundo": 1,
+  "emision_textura": 1
+ },
+ "M_SurcoFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.36,
+  "emision": "#1E4A78",
+  "fuerza": 0.22,
+  "textura": "FollajeFuturo_C.png",
+  "normal": "Follaje_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LosaFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "BaldosaFuturo_C.png",
+  "normal": "BaldosaFuturo_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.6
+ },
+ "M_LosaFuturoBase": {
+  "color": "#2B2760",
+  "metal": 0.35,
+  "brillo": 0.6,
+  "emision": "#120E3A",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LosaFuturoLuz": {
+  "color": "#9BEFF2",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#2FC9DA",
+  "fuerza": 0.85,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ViaFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "ViaFuturo_C.png",
+  "normal": "ViaFuturo_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "relieve": 0.35,
+  "brilloEnAlfa": true
+ },
+ "M_PerlaFuturo": {
+  "color": "#E6E4FB",
+  "metal": 0.05,
+  "brillo": 0.62,
+  "emision": "#3C3870",
+  "fuerza": 0.16,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuzVia": {
+  "color": "#D2FBFF",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#3FE0EA",
+  "fuerza": 0.42,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LineaFuturo": {
+  "color": "#FFC9F2",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#E86AD8",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Vacio": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFFFFF",
+  "fuerza": 0.95,
+  "textura": "Vacio_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Vacio_C.png",
+  "uvCorre": [
+   -0.05,
+   0
+  ],
+  "emision_textura": 1
+ },
+ "M_Estrellas": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#FFFFFF",
+  "fuerza": 0.8,
+  "textura": "Estrellas_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.95,
+  "transparente": true,
+  "texturaEmision": "Estrellas_C.png",
+  "uvCorre": [
+   -0.16,
+   0
+  ],
+  "emision_textura": 1
+ },
+ "M_RocaFuturo": {
+  "color": "#A79DE6",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#160E3C",
+  "fuerza": 0.25,
+  "textura": "Piedra_C.png",
+  "normal": "Piedra_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CristalTurquesa": {
+  "color": "#7FE9EC",
+  "metal": 0.05,
+  "brillo": 0.85,
+  "emision": "#128CA4",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CristalMagenta": {
+  "color": "#F39BE6",
+  "metal": 0.05,
+  "brillo": 0.85,
+  "emision": "#9A2690",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuzPuente": {
+  "color": "#3F92C4",
+  "metal": 0,
+  "brillo": 0.75,
+  "emision": "#1A6FA6",
+  "fuerza": 0.42,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_LuzOrilla": {
+  "color": "#B77BEA",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#8A3FD6",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AroAgujero": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFFFFF",
+  "fuerza": 0.55,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Remolino": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.15,
+  "emision": "#FFFFFF",
+  "fuerza": 0.55,
+  "textura": "Remolino_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "transparente": true,
+  "texturaEmision": "Remolino_C.png",
+  "emision_textura": 1
+ },
+ "M_NegroHoyo": {
+  "color": "#020108",
+  "metal": 0,
+  "brillo": 0.0,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HojaFuturo": {
+  "color": "#86C6E4",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#173A66",
+  "fuerza": 0.3,
+  "textura": "HojaFuturo_C.png",
+  "normal": "Hoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaFuturoClara": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#2A5C88",
+  "fuerza": 0.3,
+  "textura": "HojaFuturo_C.png",
+  "normal": "Hoja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_FlorFuturo": {
+  "color": "#FF8FE0",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#D23CB4",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_CerezaLuz": {
+  "color": "#FF5A8C",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#E01E5A",
+  "fuerza": 0.6,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_VidrioFuturo": {
+  "color": "#BFE9F6",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#3E8FB4",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.12,
+  "transparente": true
+ },
+ "M_AmbarFuturo": {
+  "color": "#FFD48A",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FF9E2E",
+  "fuerza": 1.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TejaFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "TejaFuturo_C.png",
+  "normal": "Teja_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ParedFuturo": {
+  "color": "#EDE3FA",
+  "metal": 0,
+  "brillo": 0.16,
+  "emision": "#4A3A78",
+  "fuerza": 0.14,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ZocaloFuturo": {
+  "color": "#B8357E",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#5A0E38",
+  "fuerza": 0.2,
+  "textura": "Revoque_C.png",
+  "normal": "Revoque_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaTurquesa": {
+  "color": "#25BDB8",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#0B5A60",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaMagenta": {
+  "color": "#E75AA6",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#6A1648",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PintaSol": {
+  "color": "#FFC24A",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#7A4606",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PalmaLuz": {
+  "color": "#48D2C6",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#0E7C8C",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_TroncoLuz": {
+  "color": "#CFC8FA",
+  "metal": 0,
+  "brillo": 0.3,
+  "emision": "#3A2F86",
+  "fuerza": 0.35,
+  "textura": "Palma_C.png",
+  "normal": "Palma_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CascadaFuturo": {
+  "color": "#A9EEFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#2A8CC8",
+  "fuerza": 0.55,
+  "textura": "Cascada_C.png",
+  "normal": "",
+  "mosaico": [
+   2.2,
+   0.8
+  ],
+  "alfa": 1,
+  "texturaEmision": "Cascada_C.png",
+  "uvCorre": [
+   0,
+   -0.45
+  ],
+  "emision_textura": 1
+ },
+ "M_Holograma": {
+  "color": "#8FF6F2",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#38D6DC",
+  "fuerza": 0.75,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.42,
+  "transparente": true,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HazFuturo": {
+  "color": "#8FF6F2",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#38C8DC",
+  "fuerza": 0.6,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.22,
+  "transparente": true,
+  "alfaVertice": true,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_LetreroHolo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#FFFFFF",
+  "fuerza": 0.95,
+  "textura": "LetreroHolo_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "transparente": true,
+  "texturaEmision": "LetreroHolo_C.png",
+  "dosCaras": true,
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_MapaHolo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#FFFFFF",
+  "fuerza": 0.8,
+  "textura": "MapaHolo_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "transparente": true,
+  "texturaEmision": "MapaHolo_C.png",
+  "dosCaras": true,
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_RuanaF": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.1,
+  "emision": "#FFFFFF",
+  "fuerza": 0.45,
+  "textura": "Ruana_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "texturaEmision": "Ruana_C.png",
+  "doble_cara": 1,
+  "emision_textura": 1
+ },
+ "M_HojaCafeFuturo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#14406A",
+  "fuerza": 0.25,
+  "textura": "HojaCafeFuturo_C.png",
+  "normal": "HojaCafe_N.png",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_DomoFuturo": {
+  "color": "#5AD0C8",
+  "metal": 0.1,
+  "brillo": 0.85,
+  "emision": "#148A90",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_OjoBlanco": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#C8D0E0",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Pupila": {
+  "color": "#17111F",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#000000",
+  "fuerza": 0,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Manigua": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Manigua_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Manigua_C.png",
+  "emision_textura": 1
+ },
+ "M_MnPiel": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFFFFF",
+  "fuerza": 0.14,
+  "textura": "ManiguaPiel_C.png",
+  "normal": "",
+  "mosaico": [
+   2.5,
+   2.5
+  ],
+  "alfa": 1,
+  "texturaEmision": "ManiguaPiel_C.png",
+  "emision_textura": 1
+ },
+ "M_MnOro": {
+  "color": "#FFB226",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#7A3A00",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnSelva": {
+  "color": "#0E6B47",
+  "metal": 0,
+  "brillo": 0.74,
+  "emision": "#04291C",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnCrema": {
+  "color": "#FFF0CF",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#6A5630",
+  "fuerza": 0.12,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnTinta": {
+  "color": "#33190F",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#150804",
+  "fuerza": 0.15,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnRosa": {
+  "color": "#FF8F8A",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#5A1410",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnCoral": {
+  "color": "#FF5A2E",
+  "metal": 0,
+  "brillo": 0.75,
+  "emision": "#5A1200",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnMono": {
+  "color": "#96532A",
+  "metal": 0,
+  "brillo": 0.35,
+  "emision": "#2E1204",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_MnCara": {
+  "color": "#FFD3A2",
+  "metal": 0,
+  "brillo": 0.45,
+  "emision": "#5A3418",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Trasnocho": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Trasnocho_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Trasnocho_C.png",
+  "emision_textura": 1
+ },
+ "M_TrPiel": {
+  "color": "#9CC24A",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#4E6A1A",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrAleta": {
+  "color": "#6E9A38",
+  "metal": 0,
+  "brillo": 0.52,
+  "emision": "#22380C",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrMorado": {
+  "color": "#7A48B8",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#2A0E5A",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrNoche": {
+  "color": "#33203F",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#140820",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrCrema": {
+  "color": "#FFF4D6",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#8A7A50",
+  "fuerza": 0.16,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrNaranja": {
+  "color": "#FF8A2A",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#5A2400",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrZombi": {
+  "color": "#7CCFB4",
+  "metal": 0,
+  "brillo": 0.42,
+  "emision": "#14463A",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TrLengua": {
+  "color": "#F28AAE",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#5A1430",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroTrasnocho": {
+  "color": "#F4FFB0",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#E8FF7A",
+  "fuerza": 2.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Greca": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Greca_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Greca_C.png",
+  "emision_textura": 1
+ },
+ "M_GrCobre": {
+  "color": "#E9814A",
+  "metal": 0.42,
+  "brillo": 0.84,
+  "emision": "#8A3008",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_GrVino": {
+  "color": "#8E1F2E",
+  "metal": 0,
+  "brillo": 0.76,
+  "emision": "#34040C",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_GrRojo": {
+  "color": "#D9362E",
+  "metal": 0,
+  "brillo": 0.72,
+  "emision": "#4A0806",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_GrLaton": {
+  "color": "#F2BC4E",
+  "metal": 0.5,
+  "brillo": 0.86,
+  "emision": "#7A4A06",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_GrCrema": {
+  "color": "#FFF1D2",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#7A6236",
+  "fuerza": 0.14,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_GrTinto": {
+  "color": "#4A2413",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#1C0A04",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Rugido": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFE6B8",
+  "fuerza": 0.7,
+  "textura": "Rugido_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Rugido_C.png",
+  "emision_textura": 1
+ },
+ "M_RuPiel": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#FFFFFF",
+  "fuerza": 0.14,
+  "textura": "RugidoPiel_C.png",
+  "normal": "",
+  "mosaico": [
+   2.2,
+   2.2
+  ],
+  "alfa": 1,
+  "texturaEmision": "RugidoPiel_C.png",
+  "emision_textura": 1
+ },
+ "M_RuTeal": {
+  "color": "#128E92",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#04343A",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuCrema": {
+  "color": "#FFEBC0",
+  "metal": 0,
+  "brillo": 0.52,
+  "emision": "#7A6030",
+  "fuerza": 0.16,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuCoral": {
+  "color": "#FF7440",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#8A2400",
+  "fuerza": 0.36,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuSol": {
+  "color": "#FFC83A",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#8A5800",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuBoca": {
+  "color": "#8E1F3E",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#2E0410",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuLengua": {
+  "color": "#FF7F92",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#5A1424",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_RuIris": {
+  "color": "#FFB020",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#B85A00",
+  "fuerza": 0.45,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Batiscafo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.56,
+  "emision": "#FFFFFF",
+  "fuerza": 0.2,
+  "textura": "Batiscafo_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Batiscafo_C.png",
+  "emision_textura": 1
+ },
+ "M_BaVidrio": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#F4FFFF",
+  "fuerza": 0.62,
+  "textura": "Batiscafo_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Batiscafo_C.png",
+  "emision_textura": 1
+ },
+ "M_BaRojo": {
+  "color": "#F2502E",
+  "metal": 0,
+  "brillo": 0.76,
+  "emision": "#5A0E00",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaMarino": {
+  "color": "#1E3F78",
+  "metal": 0,
+  "brillo": 0.72,
+  "emision": "#081430",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaCrema": {
+  "color": "#FFF1D6",
+  "metal": 0,
+  "brillo": 0.68,
+  "emision": "#7A6236",
+  "fuerza": 0.14,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaPulpo": {
+  "color": "#9A5CE8",
+  "metal": 0,
+  "brillo": 0.62,
+  "emision": "#2E0A6A",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaVentosa": {
+  "color": "#E8B8FF",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#5A2A8A",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaPez": {
+  "color": "#FFC62E",
+  "metal": 0,
+  "brillo": 0.72,
+  "emision": "#7A4A00",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_BaAleta": {
+  "color": "#19B0CC",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#04404E",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Paletero": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFFFFF",
+  "fuerza": 0.2,
+  "textura": "Paletero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Paletero_C.png",
+  "emision_textura": 1
+ },
+ "M_PaLuz": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#FFE8C0",
+  "fuerza": 0.8,
+  "textura": "Paletero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Paletero_C.png",
+  "emision_textura": 1
+ },
+ "M_PaCrema": {
+  "color": "#FFF3DC",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#7A6236",
+  "fuerza": 0.14,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaFresa": {
+  "color": "#FF7FB0",
+  "metal": 0,
+  "brillo": 0.82,
+  "emision": "#6A0E36",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaMenta": {
+  "color": "#6FE0BE",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#0A4A38",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaBarquillo": {
+  "color": "#F5B354",
+  "metal": 0,
+  "brillo": 0.5,
+  "emision": "#7A3E08",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaVainilla": {
+  "color": "#FFEDB0",
+  "metal": 0,
+  "brillo": 0.52,
+  "emision": "#8A6A20",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaChoco": {
+  "color": "#74402A",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#2A0E04",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaCereza": {
+  "color": "#E8203A",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#5A0008",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaCielo": {
+  "color": "#4AC8E8",
+  "metal": 0,
+  "brillo": 0.76,
+  "emision": "#06465A",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PaPinguino": {
+  "color": "#2E3A5E",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#0E1430",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Tuerca": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.64,
+  "emision": "#FFFFFF",
+  "fuerza": 0.16,
+  "textura": "Tuerca_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Tuerca_C.png",
+  "emision_textura": 1
+ },
+ "M_TuPantalla": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.94,
+  "emision": "#FFFFFF",
+  "fuerza": 0.95,
+  "textura": "Tuerca_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Tuerca_C.png",
+  "emision_textura": 1
+ },
+ "M_TuBlanco": {
+  "color": "#F6F2E8",
+  "metal": 0,
+  "brillo": 0.74,
+  "emision": "#6A6450",
+  "fuerza": 0.12,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TuNaranja": {
+  "color": "#FF8A1E",
+  "metal": 0,
+  "brillo": 0.76,
+  "emision": "#6A2800",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TuCarbon": {
+  "color": "#3A4460",
+  "metal": 0,
+  "brillo": 0.58,
+  "emision": "#10162C",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TuOro": {
+  "color": "#FFC038",
+  "metal": 0.35,
+  "brillo": 0.84,
+  "emision": "#8A4A00",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_TuAcero": {
+  "color": "#C4D0E2",
+  "metal": 0.5,
+  "brillo": 0.84,
+  "emision": "#4A586E",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_ManiguaInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFE0A0",
+  "fuerza": 0.95,
+  "textura": "BusInteriorManigua_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorManigua_C.png",
+  "emision_textura": 1
+ },
+ "M_ManiguaFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFE0A0",
+  "fuerza": 0.85,
+  "textura": "BusFrenteManigua_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteManigua_C.png",
+  "emision_textura": 1
+ },
+ "M_TrasnochoInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#E8B0FF",
+  "fuerza": 0.95,
+  "textura": "BusInteriorTrasnocho_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorTrasnocho_C.png",
+  "emision_textura": 1
+ },
+ "M_TrasnochoFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#E8B0FF",
+  "fuerza": 0.85,
+  "textura": "BusFrenteTrasnocho_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteTrasnocho_C.png",
+  "emision_textura": 1
+ },
+ "M_GrecaInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFC880",
+  "fuerza": 0.95,
+  "textura": "BusInteriorGreca_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorGreca_C.png",
+  "emision_textura": 1
+ },
+ "M_GrecaFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFC880",
+  "fuerza": 0.85,
+  "textura": "BusFrenteGreca_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrenteGreca_C.png",
+  "emision_textura": 1
+ },
+ "M_PaleteroInterior": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#FFD8E8",
+  "fuerza": 0.95,
+  "textura": "BusInteriorPaletero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusInteriorPaletero_C.png",
+  "emision_textura": 1
+ },
+ "M_PaleteroFrente": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.92,
+  "emision": "#FFD8E8",
+  "fuerza": 0.85,
+  "textura": "BusFrentePaletero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "BusFrentePaletero_C.png",
+  "emision_textura": 1
+ },
+ "M_Candela": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#FFFFFF",
+  "fuerza": 0.26,
+  "textura": "Candela_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Candela_C.png",
+  "emision_textura": 1
+ },
+ "M_CaLuz": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.7,
+  "emision": "#FFF0D0",
+  "fuerza": 1.05,
+  "textura": "Candela_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Candela_C.png",
+  "emision_textura": 1
+ },
+ "M_CaBrasa": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFD8B0",
+  "fuerza": 0.85,
+  "textura": "CandelaBrasa_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "CandelaBrasa_C.png",
+  "emision_textura": 1
+ },
+ "M_CaLlama": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#FFE0B0",
+  "fuerza": 1.05,
+  "textura": "CandelaLlama_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "CandelaLlama_C.png",
+  "uvCorre": [
+   -0.55,
+   0
+  ],
+  "emision_textura": 1
+ },
+ "M_CaCobre": {
+  "color": "#F08A4A",
+  "metal": 0.5,
+  "brillo": 0.86,
+  "emision": "#9A3408",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CaCarbon": {
+  "color": "#33191C",
+  "metal": 0.1,
+  "brillo": 0.62,
+  "emision": "#1C0608",
+  "fuerza": 0.25,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CaOro": {
+  "color": "#FFC23A",
+  "metal": 0.3,
+  "brillo": 0.8,
+  "emision": "#A85A00",
+  "fuerza": 0.42,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_Aguacero": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.84,
+  "emision": "#FFFFFF",
+  "fuerza": 0.2,
+  "textura": "Aguacero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Aguacero_C.png",
+  "emision_textura": 1
+ },
+ "M_AgLuz": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.94,
+  "emision": "#F0FFFF",
+  "fuerza": 0.66,
+  "textura": "Aguacero_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Aguacero_C.png",
+  "emision_textura": 1
+ },
+ "M_AgOla": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#D8F8FF",
+  "fuerza": 0.42,
+  "textura": "AguaceroOla_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "AguaceroOla_C.png",
+  "uvCorre": [
+   -0.32,
+   0
+  ],
+  "emision_textura": 1
+ },
+ "M_AgEspuma": {
+  "color": "#F4FEFF",
+  "metal": 0,
+  "brillo": 0.55,
+  "emision": "#7ACDE8",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AgPerla": {
+  "color": "#D6F4F2",
+  "metal": 0.18,
+  "brillo": 0.88,
+  "emision": "#3E98AC",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AgMar": {
+  "color": "#0C52A6",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#04224E",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AgCoral": {
+  "color": "#FF6A5E",
+  "metal": 0,
+  "brillo": 0.66,
+  "emision": "#7A1410",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_AgVidrio": {
+  "color": "#BFF2FF",
+  "metal": 0,
+  "brillo": 0.96,
+  "emision": "#5AC8EA",
+  "fuerza": 0.16,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 0.13,
+  "transparente": true
+ },
+ "M_Centella": {
+  "color": "#FFFFFF",
+  "metal": 0.12,
+  "brillo": 0.8,
+  "emision": "#FFFFFF",
+  "fuerza": 0.24,
+  "textura": "Centella_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Centella_C.png",
+  "emision_textura": 1
+ },
+ "M_CeLuz": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.9,
+  "emision": "#F0F4FF",
+  "fuerza": 0.85,
+  "textura": "Centella_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "Centella_C.png",
+  "emision_textura": 1
+ },
+ "M_CeRayo": {
+  "color": "#FFFFFF",
+  "metal": 0,
+  "brillo": 0.6,
+  "emision": "#FFF4C0",
+  "fuerza": 1.1,
+  "textura": "CentellaRayo_C.png",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "texturaEmision": "CentellaRayo_C.png",
+  "uvCorre": [
+   -1.1,
+   0
+  ],
+  "emision_textura": 1
+ },
+ "M_CeNoche": {
+  "color": "#3040B4",
+  "metal": 0.3,
+  "brillo": 0.86,
+  "emision": "#141E6A",
+  "fuerza": 0.42,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CeAcero": {
+  "color": "#AEBEEC",
+  "metal": 0.5,
+  "brillo": 0.88,
+  "emision": "#3E4C8A",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CeCobre": {
+  "color": "#F0905A",
+  "metal": 0.5,
+  "brillo": 0.88,
+  "emision": "#8A3A10",
+  "fuerza": 0.36,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CeVioleta": {
+  "color": "#7C56E6",
+  "metal": 0,
+  "brillo": 0.8,
+  "emision": "#2C1280",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_CeEsfera": {
+  "color": "#D8F8FF",
+  "metal": 0,
+  "brillo": 0.96,
+  "emision": "#6AE8FF",
+  "fuerza": 1.55,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_FaroCentella": {
+  "color": "#E8FBFF",
+  "metal": 0,
+  "brillo": 0.95,
+  "emision": "#9AF0FF",
+  "fuerza": 2.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HojaGuayacan": {
+  "color": "#FFAA00",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#A85A00",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaGuayacanClara": {
+  "color": "#FFE036",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#C08A00",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaOcobo": {
+  "color": "#E8479E",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#8A0C50",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaOcoboClara": {
+  "color": "#FFA0D4",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#B0407A",
+  "fuerza": 0.3,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaGualanday": {
+  "color": "#8E3FE0",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#3E0CA0",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaGualandayClara": {
+  "color": "#CB8CFF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#6A2CC8",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaAlmendro": {
+  "color": "#D8481C",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#6A1000",
+  "fuerza": 0.26,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaAlmendroClara": {
+  "color": "#FF9A2E",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#8A3600",
+  "fuerza": 0.28,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaTrupillo": {
+  "color": "#6FA83A",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#203E04",
+  "fuerza": 0.18,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaTrupilloClara": {
+  "color": "#A8CC4A",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#3E5406",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaPlatano": {
+  "color": "#3FA845",
+  "metal": 0,
+  "brillo": 0.46,
+  "emision": "#0C3A10",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaPlatanoClara": {
+  "color": "#7FD44A",
+  "metal": 0,
+  "brillo": 0.46,
+  "emision": "#1E4A0A",
+  "fuerza": 0.2,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaAgave": {
+  "color": "#5CC0A4",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#0C3C34",
+  "fuerza": 0.24,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HojaAgaveClara": {
+  "color": "#A6E6C4",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#1E5444",
+  "fuerza": 0.22,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloBlanco": {
+  "color": "#FFFDF4",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#9A9480",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloAmarillo": {
+  "color": "#FFD21E",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#B07400",
+  "fuerza": 0.36,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloNaranja": {
+  "color": "#FF7A1C",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#9A2E00",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloRojo": {
+  "color": "#FF2E2A",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#8A0008",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloRosa": {
+  "color": "#FF5CB4",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#A01060",
+  "fuerza": 0.32,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloLila": {
+  "color": "#A97AFF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#4A20C0",
+  "fuerza": 0.34,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloAzul": {
+  "color": "#4C86FF",
+  "metal": 0,
+  "brillo": 0.28,
+  "emision": "#1030B0",
+  "fuerza": 0.36,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_HongoLuz": {
+  "color": "#3FA89C",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#1C9C94",
+  "fuerza": 0.62,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_HongoPie": {
+  "color": "#A8C8C0",
+  "metal": 0,
+  "brillo": 0.2,
+  "emision": "#1C5A54",
+  "fuerza": 0.4,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1
+ },
+ "M_PetaloLuz": {
+  "color": "#6FD4E6",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#1890B8",
+  "fuerza": 0.65,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ },
+ "M_PetaloNeon": {
+  "color": "#FF8AE4",
+  "metal": 0,
+  "brillo": 0.4,
+  "emision": "#E0209A",
+  "fuerza": 0.9,
+  "textura": "",
+  "normal": "",
+  "mosaico": [
+   1,
+   1
+  ],
+  "alfa": 1,
+  "dosCaras": true,
+  "doble_cara": 1
+ }
+}

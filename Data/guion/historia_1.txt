@@ -1,0 +1,93 @@
+# Temporada 1, «El último viaje». Mensajes que se SUMAN a los que ya hay (casi uno cada dos niveles) y cambios al final.
+# @nivel momento suelta            → una frase por encima del tablero
+# @nivel momento «Título»          → llamada que detiene el juego
+@N003 entrada suelta
+hermana: Hay un señor en el paradero. Dice que solo va hasta la curva, pero que quiere montarse la última vez.
+@N005 entrada suelta
+hermana: De esa casita nos hacen señas con un trapo. Pasa por ahí, que es doña Rosa.
+@N006 entrada suelta
+hermana: Doña Rosa pagó con un canasto de mangos. Don Efraín no le recibió la plata, pero sí los mangos.
+@N008 entrada suelta
+hermana: El agua viene alta. Donde veas puente, por ahí es.
+@N009 entrada suelta
+tu: ¿Y toda esa gente a estas horas?
+@N011 entrada suelta
+hermana: Corrió la voz de que mañana lo guardan. Nadie se quiere quedar sin dar la última vuelta.
+@N012 entrada suelta
+hermana: En la otra casa hay un niño en pijama. La mamá dice que lo lleve una cuadrita y lo devuelva.
+@N015 entrada suelta
+hermana: El niño timbró siete veces. Don Efraín lo dejó.
+@N018 entrada suelta
+hermana: Llegamos a la glorieta. Papá siempre le daba dos vueltas y decía que era para no marearse.
+@N022 entrada suelta
+hermana: Aquí la carretera pasa dos veces por el mismo lado. Papá le decía «el paso doble».
+@N025 entrada suelta
+tu: Acabo de encontrar su libreta. Tiene anotada cada casa y a qué hora apagan la luz.
+@N026 llegada suelta
+hermana: Desde el alto se ve la quebrada. Suena a que por abajo no hay paso.
+@N030 llegada suelta
+hermana: Raro. Papá decía que en la carretera vieja había treinta y una curvas. Yo acabo de contar treinta y dos.
+@N031 entrada suelta
+hermana: Debí contar mal. Sigamos por el río.
+@N034 entrada suelta
+hermana: Un pescador nos alumbró el puente con su linterna hasta que pasamos. No quiso subir. Solo quería ver pasar el bus.
+@N038 entrada suelta
+hermana: Se bajaron los últimos. Quedamos don Efraín y yo. El bus suena distinto cuando va vacío.
+@N043 entrada suelta
+hermana: Don Anselmo reparte pan en cada parada. A este paso no llega ni una miga a la terminal.
+@N047 entrada suelta
+tu: ¿Cuántos van?
+@N048 entrada suelta
+hermana: Ni idea. Suben, saludan al bus, se bajan dos casas más allá. Parece una visita.
+@N052 llegada suelta
+hermana: En la cartelera de la plaza todavía está el horario. Alguien le puso encima una flor.
+@N055 entrada suelta
+hermana: Hay dos losas amarradas con cadena. Si mueves una, se mueve la otra. Como nosotros de chiquitos.
+@N058 entrada suelta
+tu: ¿Te acuerdas cuando me dejaste en el paradero equivocado?
+@N061 entrada suelta
+hermana: Me devolví corriendo. Tú estabas encima de la maleta, contando buses.
+@N065 llegada suelta
+hermana: Me faltó decirte algo ese día. Te lo digo cuando llegue.
+@N068 entrada suelta
+tu: Sigo aquí. Aunque no me oigas, sigo aquí.
+@N071 entrada suelta
+tu: Papá anotó: «Seis de la antena: el radio se muere. Seguir por las luces».
+@N075 entrada suelta
+tu: Prendí todas las luces de la terminal. A ver si se ven desde arriba.
+@N078 llegada suelta
+hermana: …luces… se ven… se ven desde aquí…
+@N081 entrada suelta
+hermana: En la loma la gente sacó los faroles a la puerta. Nadie les dijo. Los sacaron.
+@N084 entrada suelta
+hermana: Subió una pareja con un radio viejo. Dicen que nos vienen oyendo desde la finca.
+@N087 entrada suelta
+tu: ¿Nos oyen? Entonces buenas noches a todos.
+@N091 llegada suelta
+hermana: Se oyeron como diez voces. «Buenas noches, terminal». Me dio risa y después otra cosa.
+@N094 entrada suelta
+hermana: Esta es la carretera vieja. Voy a contar las curvas. Una… dos…
+@N097 entrada suelta
+hermana: …treinta, treinta y una. Sí eran treinta y una. ¿Entonces qué conté antes?
+@N100 entrada suelta
+tu: No sé. Pero en la libreta esa página está arrancada.
+@N103 entrada suelta
+hermana: Don Efraín se quitó la gorra al pasar por la curva. No quiso decir por qué.
+@N107 entrada suelta
+hermana: El río se llevó la mitad del camino. La otra mitad somos tú y yo.
+@N110 entrada suelta
+hermana: Nubia hizo turno de vigilar a don Efraín. Cada diez minutos le pregunta cómo se llama.
+@N113 entrada suelta
+tu: ¿Y qué contesta?
+@N114 entrada suelta
+hermana: «Efraín, chofer de la trece». Como si le preguntaran el apellido.
+@N117 llegada suelta
+hermana: Pasamos. Ya no hay más agua. De aquí para arriba es casa.
+@N122 entrada suelta
+hermana: Se subió un señor con una silla. Dice que si no hay puesto, él trae el suyo.
+@N125 entrada suelta
+hermana: Doña Rosa volvió a aparecer. En otra parada. No le preguntes cómo.
+
+# ---- Cambios a frases que ya estaban ----
+= radio.c07.4: Con ella ya somos cuatro hasta el final. Esto parece un bus de verdad.
+= tutorial.fijas: Solo giran las losas con borde amarillo. Y hay que usarlas todas.

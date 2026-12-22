@@ -1,0 +1,16 @@
+{
+    "name": "Ruta13.Servicios",
+    "rootNamespace": "Ruta13.Servicios",
+    "references": [
+        "Ruta13.Nucleo"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

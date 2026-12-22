@@ -1,0 +1,177 @@
+# Temporada 2, «Hasta el mar» (N131–N300). Capítulos 11 a 20, de 17 niveles.
+# Papá guardó detrás del radio un sobre con un mapa al mar y dos casetes. La hermana, don Efraín, Anselmo y Nubia salen el sábado; hay que
+# devolver el bus el lunes. Tú guías desde la terminal. Papá tenía una hermana, Alma, con la que dejó de hablarse por una bobada.
+capitulo.11: El sobre | Detrás del radio había un sobre. Tiene un mapa hecho a mano y una sola palabra: mar.
+capitulo.12: Lado A | El primer casete empieza con lluvia. Después, papá se ríe.
+capitulo.13: Tierra caliente | Se acabó la neblina. En cada casa hay alguien que conocía el bus.
+capitulo.14: El planchón | El río es tan ancho que el bus lo cruza montado en una balsa.
+capitulo.15: Dos puestos reservados | Papá pasaba por aquí cada diciembre. Solo. Con dos puestos guardados.
+capitulo.16: Lado B | El segundo casete tiene un nombre escrito a lápiz: Alma.
+capitulo.17: La ciénaga | Llueve de lado. La carretera se confunde con el agua.
+capitulo.18: La recta | Cuarenta kilómetros sin una curva. Don Efraín se durmió y alguien tiene que manejar.
+capitulo.19: La Trece | Una posada de madera con trece sillas en la puerta.
+capitulo.20: El mar | La última carretera termina en arena.
+@N131 entrada «El sobre»
+hermana: Fui a limpiar el radio de papá y detrás había un sobre. Dice: «Para cuando ya no haya afán».
+tu: ¿Qué trae?
+hermana: Un mapa hecho a mano. Y dos casetes. El camino termina en una raya azul.
+tu: «Algún día, la Ruta 13 hasta el mar».
+hermana: El bus hay que entregarlo el lunes. Hoy es sábado.
+@N134 entrada suelta
+hermana: Don Efraín ya estaba en el bus, con la camisa planchada. Creo que sabía.
+@N137 entrada suelta
+hermana: Anselmo trajo pan para dos días. Nubia pidió permiso por primera vez en nueve años.
+@N140 entrada suelta
+tu: Yo me quedo con el mapa. Alguien tiene que contestar el radio.
+@N144 entrada suelta
+hermana: En el mapa papá dibujó hasta las vacas.
+@N147 llegada suelta
+hermana: Se acabaron las curvas que conozco. De aquí en adelante solo las conoce él.
+@N148 entrada «Lado A»
+hermana: Encontramos una grabadora. Voy a poner el primero. Acerca el oído.
+papa: Uno, dos… ¿Esto graba? Bueno. Si están oyendo esto es porque por fin salieron.
+papa: Vayan despacio. Donde vean una ceiba grande, saluden. Ella no contesta, pero se acuerda.
+tu: Ponlo otra vez.
+hermana: Van tres veces.
+@N151 entrada suelta
+papa: En la bomba de la bajada, pidan tinto. No es bueno. Es por la señora.
+@N154 entrada suelta
+hermana: Pedimos el tinto. Es malísimo. La señora lloró cuando vio el bus.
+@N158 entrada suelta
+hermana: La ceiba existe. Don Efraín pitó. Yo también la saludé, qué pena.
+@N161 entrada suelta
+papa: Si vienen peleando, siéntense juntos. Es regla de la empresa.
+@N164 llegada suelta
+hermana: ¿Tú tenías rabia conmigo?
+@N165 entrada «Tierra caliente»
+tu: Un poquito. Te fuiste sin avisar.
+hermana: Te avisé. Dejé una nota en la nevera.
+tu: Decía «vuelvo el jueves». No decía de qué año.
+hermana: Don Efraín dice que hace calor. Que hablemos con las ventanas abiertas.
+@N168 entrada suelta
+hermana: Cuarenta grados. Anselmo dice que el pan se volvió a hornear solo.
+@N171 entrada suelta
+hermana: En esta casa tienen una foto de papá en la pared. Entre el Corazón de Jesús y un ciclista.
+@N175 entrada suelta
+hermana: Dicen que pasaba cada diciembre. Que almorzaba aquí y que siempre pedía tres platos.
+@N178 entrada suelta
+tu: ¿Tres? Si él nos decía que se iba a revisar el motor.
+@N181 llegada suelta
+hermana: Se comía uno. Los otros dos los dejaba servidos.
+@N182 entrada «El planchón»
+hermana: No hay puente. Hay una balsa con motor y un señor que se llama Wilson.
+tu: ¿Cabe el bus?
+hermana: Wilson dice que una vez pasó un circo.
+hermana: Vamos montados. El bus está flotando. No mires. Bueno, no puedes mirar. Yo tampoco.
+@N185 entrada suelta
+hermana: Un bagre del tamaño de Anselmo acaba de pasar por debajo.
+@N188 entrada suelta
+papa: Aquí nos tocó devolvernos una vez, por una fiebre. Quien la tuvo que no se sienta mal.
+@N191 entrada suelta
+tu: Yo me acuerdo de esa fiebre. Me acuerdo del techo del bus.
+@N194 entrada suelta
+hermana: Veníamos para acá. Estábamos a mitad de camino y yo te eché la culpa toda la vida.
+@N198 llegada suelta
+tu: Ya se me pasó la fiebre. Sigan.
+@N199 entrada «Dos puestos reservados»
+hermana: Los dos puestos de adelante tienen una plaquita por debajo. Con nuestros nombres.
+tu: Nunca la vi.
+hermana: Porque nunca nos sentamos. Papá decía que esos estaban reservados.
+efrain: Todos los diciembres me decía lo mismo. «El otro año vienen, Efraín».
+@N202 entrada suelta
+efrain: Yo le decía que los llamara. Él decía que uno no llama a un hijo para quitarle tiempo.
+@N205 entrada suelta
+nubia: Yo tengo a mi mamá a dos paradas de esta. Voy a bajarme cinco minutos.
+@N208 entrada suelta
+hermana: Nubia volvió con su mamá, una gallina y tres sillas. Va para largo.
+@N212 entrada suelta
+anselmo: Vendí todo el pan. Es la primera vez que me pasa a propósito.
+@N215 llegada suelta
+hermana: En la marca del mapa dice «La Trece». Y al lado, borrado, un nombre.
+@N216 entrada «Lado B»
+papa: Este lado es más corto, porque me da pena.
+papa: Alma es mi hermana. Dejamos de hablarnos por un radio. Por quién se quedaba con él.
+papa: Yo gané. Tengo el radio. Y hace treinta años no tengo con quién hablar.
+hermana: ¿Tú sabías que teníamos una tía?
+tu: No. Estoy mirando el radio y no sé qué decirle.
+@N219 entrada suelta
+hermana: Por eso los dos puestos. No era para pasear. Era para no llegar solo.
+@N222 entrada suelta
+efrain: Cada diciembre llegaba hasta la última curva, veía la casa y se devolvía.
+@N225 entrada suelta
+tu: Treinta años y no tocó la puerta.
+@N228 entrada suelta
+hermana: Nosotros duramos cuatro. Y vivíamos a once horas.
+@N232 llegada suelta
+hermana: Oye. Cuando lleguemos, yo toco.
+@N233 entrada «La ciénaga»
+hermana: Está lloviendo de lado. No se ve la carretera, se ve el agua encima.
+tu: Papá puso aquí una nota: «Si llueve, sigan los postes. Los postes no se mojan por dentro».
+hermana: ¿Eso qué quiere decir?
+tu: Que los sigan, creo. Yo los voy contando contigo.
+@N236 entrada suelta
+hermana: Nos quedamos. La llanta de atrás está pensando.
+@N239 entrada suelta
+hermana: Salió gente de todas las casas. En chanclas. Están empujando el bus veinte personas y un burro.
+@N242 entrada suelta
+tu: ¿Ya?
+@N243 entrada suelta
+hermana: Ya. El burro cobró en pan.
+@N246 entrada suelta
+nubia: Mi mamá dice que así no se seca uno. Puso a todo el mundo a cantar.
+@N249 llegada suelta
+hermana: Escampó. Huele distinto. Huele a sal.
+@N250 entrada «La recta»
+hermana: Don Efraín se durmió. Sentado, con las manos en las rodillas.
+tu: ¿Y quién va manejando?
+hermana: Adivina.
+tu: No sabes manejar eso.
+hermana: Papá me enseñó a los quince, en la cancha. Me dijo que no te contara para que no pidieras turno.
+@N253 entrada suelta
+hermana: Es una sola recta. Lo difícil es no acelerar.
+@N257 entrada suelta
+tu: Cuarenta kilómetros. Te voy a acompañar sin hablar, si quieres.
+@N260 entrada suelta
+hermana: No. Habla. De lo que sea.
+@N263 entrada suelta
+efrain: Yo no estaba dormido. Estaba viendo si le daba miedo. Maneja igualito a él.
+@N266 llegada suelta
+hermana: Se ve una casa con luces de colores. Y sillas afuera.
+@N267 entrada «La Trece»
+hermana: Toqué.
+alma: Llegan treinta años tarde. ¿Ya comieron?
+hermana: ¿Cómo supo que éramos nosotros?
+alma: Ese motor lo oigo cada diciembre. Llega hasta la curva, se queda un rato y se devuelve.
+alma: Yo salía a la puerta. Él nunca prendió las luces.
+@N270 entrada suelta
+alma: Trece sillas, porque uno nunca sabe cuántos vienen. Siéntense.
+@N273 entrada suelta
+hermana: Te puso un plato a ti también. Le dije que estabas en la terminal. Dijo que eso no es excusa.
+@N277 entrada suelta
+alma: ¿Ese es el radio? Páseme la terminal.
+@N280 entrada suelta
+alma: Aló. Soy tu tía. Tienes la misma respiración de él antes de hablar.
+@N283 llegada suelta
+tu: No supe qué decirle. Se rió. Dijo que igualito.
+@N284 entrada «Antes de que aclare»
+hermana: Falta un pedacito. Alma viene adelante, en uno de los puestos reservados.
+tu: ¿Y en el otro?
+hermana: Nadie. Es el tuyo.
+alma: Que la terminal no se demore, que esa silla se empolva.
+@N287 entrada suelta
+hermana: Ya no hay pavimento. Es arena. Don Efraín le bajó aire a las llantas como si le quitara los zapatos.
+@N290 entrada suelta
+papa: Ya casi. Apaguen la música.
+@N294 entrada suelta
+tu: Yo también la apagué aquí.
+@N297 entrada suelta
+hermana: Última curva. Todos de pie. Hasta la gallina.
+@N300 llegada «El mar»
+papa: Ahora sí. Apaguen el motor y oigan.
+canal: Se oye el mar.
+hermana: ¿Lo oyes?
+tu: Lo oigo.
+hermana: Alma le está contando a papá todo lo de estos treinta años. Le habla al bus.
+efrain: Niña. Al bajar las maletas salió esto del portaequipajes. Pesa.
+hermana: Es una saca de correo. Está cosida. Y está llena.
+postal.mar: El mar | Llegamos. Ya sé que no contesta, pero se acuerda.
